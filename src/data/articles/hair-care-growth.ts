@@ -340,7 +340,7 @@ export const HAIR_CARE_GROWTH_ARTICLES: Article[] = [
     htmlContent: `
       <section id="trichoptilosis-anatomy">
         <h2>The Anatomy of Cuticle Fracture (Trichoptilosis)</h2>
-        <p>Hair fibers are protected by 6 to 8 overlapping layers of flattened keratin cuticle scales. When heat styling, chemical bleaching, and mechanical combing strip the protective 18-MEA lipid layer, cuticles lift and chip away. Exposed inner cortex keratin fibrils fray apart, forming split ends.</p>
+        <p>Hair fibers are protected by 6 to 8 overlapping layers of flattened keratin cuticle scales. When <a href="/hair-care/aloe-vera-heat-protectant-limitations/">unsafe high-heat styling</a>, chemical bleaching, and mechanical combing strip the protective 18-MEA lipid layer, cuticles lift and chip away. Exposed inner cortex keratin fibrils fray apart, forming split ends.</p>
       </section>
       <section id="how-polysaccharides-seal-scales">
         <h2>How Aloe Polysaccharides Smooth Lifted Cuticles</h2>

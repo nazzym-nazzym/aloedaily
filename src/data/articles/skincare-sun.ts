@@ -91,7 +91,7 @@ export const SKINCARE_SUN_ARTICLES: Article[] = [
       <section id="aloe-hydration-protocol">
         <h2>The Desquamation Hydration Protocol</h2>
         <p>Managing the peeling phase demands strict hands-off discipline. Resist every urge to peel, roll, or pick at shedding epidermal sheets. Tearing loose skin prematurely rips into newly forming basal layers, creating raw micro-fissures that invite bacterial infection and post-inflammatory hyperpigmentation.</p>
-        <p>Instead, apply generous, cooling layers of cold-pressed, <a href="/audits/clear-vs-green-aloe-vera-gel-artificial-dye-audit/">dye-free aloe vera gel</a> four times daily across all peeling areas. The natural glucomannans soften dried, ragged keratin margins, keeping the dead skin supple so it sloughs away effortlessly during your daily lukewarm shower. If dry peeling edges snag on clothing, carefully snip the loose translucent edge using sanitized manicure scissors—never pull downward.</p>
+        <p>Instead, apply generous, cooling layers of cold-pressed, <a href="/audits/clear-vs-green-aloe-vera-gel-artificial-dye-audit/">dye-free aloe vera gel</a> four times daily across all peeling areas (the same barrier-safe approach used in <a href="/skincare/aloe-vera-chemical-peel-post-care/">post-chemical-peel soothing care</a>). The natural glucomannans soften dried, ragged keratin margins, keeping the dead skin supple so it sloughs away effortlessly during your daily lukewarm shower. If dry peeling edges snag on clothing, carefully snip the loose translucent edge using sanitized manicure scissors—never pull downward.</p>
       </section>
     `,
     scientificCitations: [

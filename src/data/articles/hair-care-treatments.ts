@@ -92,7 +92,7 @@ export const HAIR_CARE_TREATMENTS_ARTICLES: Article[] = [
       <section id="step-by-step-mixing">
         <h2>Step-by-Step Spray Preparation & Use</h2>
         <p>Creating your own leave-in conditioning mist allows you to eliminate sticky synthetic fixatives and heavy dimethicones. In a clean 100 ml amber glass mist bottle, combine 60 ml of pure decolorized aloe vera juice, 38 ml of distilled water, and 2 ml (approximately 40 drops) of pure cold-pressed golden jojoba oil. Jojoba is biologically unique because it is a liquid wax ester identical to human scalp sebum.</p>
-        <p>Because this formulation contains no synthetic chemical solubilizers, shake the bottle vigorously for 5 seconds before every use to temporarily emulsify the micro-droplets. Mist lightly over damp hair after washing, or spray across dry 2nd-day curls from 8 inches away to reactivate coil memory, extinguish static, and impart radiant shine without adding grease.</p>
+        <p>Because this formulation contains no synthetic chemical solubilizers, shake the bottle vigorously for 5 seconds before every use to temporarily emulsify the micro-droplets. Mist lightly over damp hair after washing (keeping in mind <a href="/hair-care/aloe-vera-heat-protectant-limitations/">aloe vera's heat-protectant limits</a> before hot-iron styling), or spray across dry 2nd-day curls from 8 inches away to reactivate coil memory, extinguish static, and impart radiant shine without adding grease.</p>
       </section>
     `,
     scientificCitations: [
@@ -219,10 +219,10 @@ export const HAIR_CARE_TREATMENTS_ARTICLES: Article[] = [
     slug: 'aloe-vera-flaxseed-gel-styling-comparison',
     pillar: 'hair-care',
     title: 'Aloe Vera vs. Flaxseed Gel for Curls: Holding Power, Slip & Flake Comparison',
-    metaTitle: 'Aloe Vera vs Flaxseed Gel for Curls | Hold, Slip & Flake Review',
-    metaDescription: 'Comparing DIY flaxseed gel with pure aloe vera for curly hair. Discover which natural styler offers stronger curl definition, better slip, and zero flaking.',
+    metaTitle: 'Flaxseed Gel vs Aloe Vera Gel for Hair Compared',
+    metaDescription: 'Flaxseed gel vs. aloe vera gel for hair: compare hold, slip, flaking, and best fit by curl type and porosity, plus how to layer or blend both.',
     publishedAt: '2025-02-26',
-    updatedAt: '2025-02-22',
+    updatedAt: '2026-12-10',
     readTimeMinutes: 7,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
@@ -232,6 +232,7 @@ export const HAIR_CARE_TREATMENTS_ARTICLES: Article[] = [
       { id: 'botanical-mucilage-comparison', title: 'Molecular Architecture: Acemannan vs. Flax Mucilage', level: 2 },
       { id: 'holding-power-and-crunch', title: 'Holding Power, Cast Hardness & Flaking Comparison', level: 2 },
       { id: 'head-to-head-table', title: 'Head-to-Head Comparison Matrix', level: 2 },
+      { id: 'hair-type-porosity-fit', title: 'Which Should You Choose by Hair Type & Porosity?', level: 2 },
       { id: 'the-hybrid-super-gel', title: 'The Aloe-Flaxseed Hybrid Super-Gel Recipe', level: 2 },
       { id: 'faqs', title: 'Frequently Asked Questions', level: 2 },
     ],
@@ -241,7 +242,7 @@ export const HAIR_CARE_TREATMENTS_ARTICLES: Article[] = [
         <p>Flaxseed gel relies on arabinoxylans and rhamnogalacturonans extracted from flaxseed hulls through heat decoction. Pure aloe vera contains cold-extracted acetylated mannans (acemannan). While flax provides high structural film-forming hold, aloe excels in biological skin biocompatibility and scalp health.</p>
       </section>
       <section id="holding-power-and-crunch">
-        <h2>Holding Power, Cast Hardness & Flaking Comparison</h2>
+        <h2>Holding Power, Cast Hardness &amp; Flaking Comparison</h2>
         <p>Flaxseed gel produces a firm, glassy cast that locks curls against high wind and humidity. Aloe vera yields a soft, touchable, low-crunch cast that allows natural bounce and effortless re-styling.</p>
       </section>
       <section id="head-to-head-table">
@@ -256,13 +257,23 @@ export const HAIR_CARE_TREATMENTS_ARTICLES: Article[] = [
               </tr>
             </thead>
             <tbody>
-              <tr><td class="p-2 border font-medium">Preparation Time</td><td class="p-2 border text-emerald-800">Instant (zero cooking)</td><td class="p-2 border">20 min (boiling & straining)</td></tr>
+              <tr><td class="p-2 border font-medium">Preparation Time</td><td class="p-2 border text-emerald-800">Instant (zero cooking)</td><td class="p-2 border">20 min (boiling &amp; straining)</td></tr>
               <tr><td class="p-2 border font-medium">Hold Level</td><td class="p-2 border">Light to Medium</td><td class="p-2 border text-emerald-800">Medium to Firm</td></tr>
+              <tr><td class="p-2 border font-medium">Detangling Slip</td><td class="p-2 border text-emerald-800 font-bold">Very High</td><td class="p-2 border">High (slippery mucilage)</td></tr>
+              <tr><td class="p-2 border font-medium">Humidity Resistance</td><td class="p-2 border">Moderate (best sealed with oil)</td><td class="p-2 border text-emerald-800">High (stronger cast film)</td></tr>
               <tr><td class="p-2 border font-medium">Scalp Health Benefit</td><td class="p-2 border text-emerald-800 font-bold">High (Anti-inflammatory/Enzymatic)</td><td class="p-2 border">Moderate</td></tr>
-              <tr><td class="p-2 border font-medium">Flaking Tendency</td><td class="p-2 border text-emerald-800">Zero flakes</td><td class="p-2 border">Zero flakes</td></tr>
+              <tr><td class="p-2 border font-medium">Flaking Tendency</td><td class="p-2 border text-emerald-800">Zero flakes (pure inner fillet)</td><td class="p-2 border">Zero flakes</td></tr>
             </tbody>
           </table>
         </div>
+      </section>
+      <section id="hair-type-porosity-fit">
+        <h2>Which Should You Choose by Hair Type &amp; Porosity?</h2>
+        <ul>
+          <li><strong>Fine Waves (Type 2A–2C) &amp; Low-Porosity Hair:</strong> Choose <strong>pure aloe vera gel</strong>. It hydrates weightlessly without overloading tight cuticles or dragging down loose wave patterns.</li>
+          <li><strong>Loose-to-Medium Curls (Type 3A–3C) in High Humidity:</strong> Choose <strong>flaxseed gel</strong> (or a 1:1 hybrid blend) when you need multi-day frizz control and a scrunchable cast.</li>
+          <li><strong>Coily &amp; 4C Hair:</strong> Layer <strong>aloe vera first</strong> as a high-slip, pH-balancing moisture primer, then glaze <strong>flaxseed gel over top</strong> to lock curl clumps in place with zero white residue.</li>
+        </ul>
       </section>
       <section id="the-hybrid-super-gel">
         <h2>The Aloe-Flaxseed Hybrid Super-Gel Recipe</h2>
@@ -282,6 +293,8 @@ export const HAIR_CARE_TREATMENTS_ARTICLES: Article[] = [
       { question: 'How long does homemade flaxseed-aloe gel last?', answer: 'Without preservatives, store in the refrigerator and use within 10 to 14 days, or freeze in ice cube trays for multi-month storage.' },
       { question: 'Will this hybrid gel leave my hair white or crunchy?', answer: 'Both gels are 100% water-soluble and clear, drying into a glassy, non-flaking cast that scrunches out into soft curls.' },
       { question: 'Can I use this gel for slicked-back buns?', answer: 'Yes! Smoothing this hybrid gel with a boar bristle brush creates a sleek, shiny, flyaway-free bun that washes out with plain water.' },
+      { question: 'Which is better for fine or low-porosity hair: aloe vera or flaxseed gel?', answer: 'Pure aloe vera gel is usually better for fine or low-porosity hair because its water-thin polysaccharides deliver slip and light definition without heavy mucilage buildup.' },
+      { question: 'Should I apply aloe vera or flaxseed gel first when layering?', answer: 'Always apply pure aloe vera gel first to damp hair as your hydrating base layer, then smooth flaxseed gel on top to seal moisture and set a longer-lasting curl cast.' },
     ],
     relatedSlugs: ['aloe-vera-4c-natural-curls-definition', 'aloe-vera-frizz-humidity-protection-shield', 'aloe-vera-leave-in-hair-spray-recipe']
   },
@@ -289,10 +302,10 @@ export const HAIR_CARE_TREATMENTS_ARTICLES: Article[] = [
     slug: 'aloe-vera-heat-protectant-limitations',
     pillar: 'hair-care',
     title: 'Can Aloe Vera Protect Against Heat Styling? The 450°F Blowout Truth',
-    metaTitle: 'Can Aloe Vera Protect Against Heat Styling? Heat Limit Review',
-    metaDescription: 'Can aloe vera replace chemical heat protectants for flat irons and curling wands? Discover the biological thermal limit of aloe before hair burns.',
+    metaTitle: 'Aloe Vera Gel as a Heat Protectant: Safe Limits',
+    metaDescription: 'Can you use aloe vera gel as a heat protectant? Safe as a low-heat blow-dry primer under 212°F, but never for 350°F–450°F flat irons or curling wands.',
     publishedAt: '2025-02-27',
-    updatedAt: '2025-02-22',
+    updatedAt: '2026-12-10',
     readTimeMinutes: 6,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
@@ -301,18 +314,40 @@ export const HAIR_CARE_TREATMENTS_ARTICLES: Article[] = [
     tableOfContents: [
       { id: 'thermal-damage-mechanics', title: 'Keratin Denaturation & "Bubble Hair" Pathology', level: 2 },
       { id: 'aloe-thermal-buffering-limit', title: 'Where Aloe Works: Low-Heat Blowout Buffering', level: 2 },
+      { id: 'tool-temperature-safety-table', title: 'Tool & Temperature Safety Table: When Aloe Is Safe vs. Unsafe', level: 2 },
       { id: 'the-flat-iron-hazard', title: 'Why Flat Ironing Over Aloe Destroys Hair', level: 2 },
       { id: 'safe-heat-protocol', title: 'The Safe Thermal Styling Protocol', level: 2 },
       { id: 'faqs', title: 'Frequently Asked Questions', level: 2 },
     ],
     htmlContent: `
       <section id="thermal-damage-mechanics">
-        <h2>Keratin Denaturation & "Bubble Hair" Pathology</h2>
+        <h2>Keratin Denaturation &amp; "Bubble Hair" Pathology</h2>
         <p>Hair keratin denatures at temperatures between 390°F and 450°F (200°C–232°C). When high-heat metal plates touch damp hair, trapped water boils instantaneously into steam. Expanding steam pockets explode within the cortex, creating microscopic cavities known clinically as <strong>bubble hair</strong> deformity.</p>
       </section>
       <section id="aloe-thermal-buffering-limit">
         <h2>Where Aloe Works: Low-Heat Blowout Buffering</h2>
         <p>For diffused blow-drying (operating below 212°F/100°C), aloe vera provides protective polysaccharide film integrity, slowing down moisture evaporation so cuticles dry smoothly without scorching.</p>
+      </section>
+      <section id="tool-temperature-safety-table">
+        <h2>Tool &amp; Temperature Safety Table: When Aloe Is Safe vs. Unsafe</h2>
+        <div class="overflow-x-auto my-4">
+          <table class="w-full text-left border border-emerald-200">
+            <thead class="bg-emerald-50 text-emerald-900">
+              <tr>
+                <th class="p-2 border">Styling Tool</th>
+                <th class="p-2 border">Typical Temp</th>
+                <th class="p-2 border">Aloe Gel Safe Alone?</th>
+                <th class="p-2 border">Recommended Protection</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="p-2 border font-medium">Diffuser / Hooded Dryer (Low–Med)</td><td class="p-2 border">110°F–175°F</td><td class="p-2 border text-emerald-800 font-bold">Yes (Blow-Dry Primer)</td><td class="p-2 border">Aloe gel on damp hair keeps cuticles hydrated</td></tr>
+              <tr><td class="p-2 border font-medium">Blow-Dry Brush / High Blow-Dryer</td><td class="p-2 border">200°F–250°F</td><td class="p-2 border">Partial Only</td><td class="p-2 border">Pair aloe primer with a thermal spray</td></tr>
+              <tr><td class="p-2 border font-medium">Curling Wand / Thermal Rollers</td><td class="p-2 border">325°F–400°F</td><td class="p-2 border text-red-800 font-bold">No (Steam Risk)</td><td class="p-2 border">Dry 100% first, then mist silicone/copolymer protectant</td></tr>
+              <tr><td class="p-2 border font-medium">Flat Iron / Hair Straightener</td><td class="p-2 border">350°F–450°F</td><td class="p-2 border text-red-800 font-bold">Never</td><td class="p-2 border">Certified 450°F thermal protectant on bone-dry hair only</td></tr>
+            </tbody>
+          </table>
+        </div>
       </section>
       <section id="the-flat-iron-hazard">
         <h2>Why Flat Ironing Over Aloe Destroys Hair</h2>
@@ -337,6 +372,8 @@ export const HAIR_CARE_TREATMENTS_ARTICLES: Article[] = [
       { question: 'What is the highest temperature aloe vera can safely tolerate?', answer: 'Aloe vera provides safe hydration buffering up to roughly 212°F (100°C), making it suitable for blow-drying but dangerous for 400°F+ hot styling tools.' },
       { question: 'Can I spray aloe vera on dry hair before curling it?', answer: 'Never! Spraying water-based aloe on dry hair right before applying a curling iron causes immediate steam-induced cuticle blistering.' },
       { question: 'Is silicone heat protectant bad for hair?', answer: 'No. Modern cosmetic silicones are scientifically proven to be the most effective agents for spreading heat evenly and preventing catastrophic keratin thermal degradation.' },
+      { question: 'Can I use aloe vera gel before straightening my hair?', answer: 'Only during the blow-dry prep phase—never directly under a flat iron. Blow-dry aloe-primed hair until 100% dry, apply a dedicated heat protectant spray, and keep straightener plates below 375°F.' },
+      { question: 'Can you layer aloe vera under a commercial heat protectant?', answer: 'Yes. Apply a small amount of pure aloe gel to damp hair first for slip and moisture, wait until hair is dry (or mostly dry), and mist your polymer/silicone heat protectant evenly on top before heat styling.' },
     ],
     relatedSlugs: ['aloe-vera-split-ends-cuticle-tensile-strength', 'aloe-vera-leave-in-hair-spray-recipe', 'aloe-vera-fine-hair-volume-without-weighdown']
   },
@@ -344,25 +381,31 @@ export const HAIR_CARE_TREATMENTS_ARTICLES: Article[] = [
     slug: 'aloe-vera-overnight-scalp-treatment-safety',
     pillar: 'hair-care',
     title: 'Can You Leave Aloe Vera on Your Scalp Overnight? Safety & Follicle Guidelines',
-    metaTitle: 'Can You Leave Aloe Vera on Scalp Overnight? Safety Guidelines',
-    metaDescription: 'Is it safe to sleep with aloe vera on your scalp and hair? Learn about nocturnal enzyme action, pillow staining, and how to avoid fungal trapping.',
+    metaTitle: 'Leaving Aloe Vera on Hair & Scalp Overnight',
+    metaDescription: 'Can you sleep with aloe vera on your hair and scalp? Yes—if applied properly and air-dried first. Learn the safe overnight routine and side effects to avoid.',
     publishedAt: '2025-02-28',
-    updatedAt: '2025-02-22',
+    updatedAt: '2026-12-10',
     readTimeMinutes: 6,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
     badge: 'Clinical Protocol',
-    directAnswer: 'Yes, leaving pure aloe vera gel on your scalp overnight is safe, hydrating, and beneficial for most hair types. During nocturnal hours, proteolytic enzymes gently break down dead scalp skin cells and sebum plugs without friction. However, you must ensure the aloe has dried into a non-sticky layer before sleeping, and avoid wrapping wet hair tightly in plastic overnight, which can create a fungal breeding ground.',
+    directAnswer: 'Yes, leaving pure aloe vera gel on your hair and scalp overnight is safe, hydrating, and beneficial for most hair types. During nocturnal hours, proteolytic enzymes gently break down dead scalp skin cells and sebum plugs without friction. However, you must ensure the aloe has dried into a non-sticky layer before sleeping, and avoid wrapping wet hair tightly in plastic overnight, which can create a fungal breeding ground.',
     tableOfContents: [
       { id: 'nocturnal-scalp-physiology', title: 'Nocturnal Scalp Physiology & Enzymatic Uptake', level: 2 },
+      { id: 'hair-lengths-vs-scalp', title: 'Sleeping with Aloe on Hair Strands vs. Scalp', level: 2 },
       { id: 'the-wet-wrap-fungal-hazard', title: 'The Wet-Wrap Hazard: Why You Must Never Sleep in Plastic', level: 2 },
       { id: 'the-safe-overnight-ritual', title: 'The Safe Overnight Scalp Treatment Ritual', level: 2 },
+      { id: 'overnight-side-effects-checklist', title: 'Overnight Safety & Side-Effects Checklist', level: 2 },
       { id: 'faqs', title: 'Frequently Asked Questions', level: 2 },
     ],
     htmlContent: `
       <section id="nocturnal-scalp-physiology">
-        <h2>Nocturnal Scalp Physiology & Enzymatic Uptake</h2>
+        <h2>Nocturnal Scalp Physiology &amp; Enzymatic Uptake</h2>
         <p>Scalp cell division and repair peak during sleep. Applying pure aloe vera gel prior to bedtime supplies continuous humectant hydration, soothing irritated nerve endings and gently dissolving dead keratin cells.</p>
+      </section>
+      <section id="hair-lengths-vs-scalp">
+        <h2>Sleeping with Aloe on Hair Strands vs. Scalp</h2>
+        <p>While the scalp benefits from enzymatic follicle clearing, sleeping with aloe vera on <strong>hair mid-lengths and ends</strong> acts as an overnight moisture mask. High-porosity, bleached, or coily strands absorb the water-phase acemannan cleanly, whereas very <strong>low-porosity hair</strong> needs only a pea-sized veil diluted with water so dried polysaccharides do not feel stiff by morning.</p>
       </section>
       <section id="the-wet-wrap-fungal-hazard">
         <h2>The Wet-Wrap Hazard: Why You Must Never Sleep in Plastic</h2>
@@ -372,6 +415,14 @@ export const HAIR_CARE_TREATMENTS_ARTICLES: Article[] = [
         <h2>The Safe Overnight Scalp Treatment Ritual</h2>
         <p>Sleeping with a treatment in your hair can be restorative, but doing it incorrectly is a recipe for fungal infections. The number one mistake is sleeping with wet hair tightly sealed inside a plastic shower cap: that creates an airtight, 98°F humid greenhouse that triggers massive nocturnal proliferation of dandruff-causing <em>Malassezia</em> yeast.</p>
         <p>Instead, apply 1 to 2 tablespoons of pure, cold-pressed aloe vera gel to exposed scalp part lines 30 minutes before climbing into bed. Massage gently with the pads of your fingers and leave your hair open to the air for 20 minutes so the gel absorbs into an invisible, non-tacky film. Sleep on a clean, breathable 100% mulberry silk or satin pillowcase. The aloe's natural enzymes work silently all night to digest dead flakes, waking you up to a calm, flake-free scalp that rinses clean in seconds.</p>
+      </section>
+      <section id="overnight-side-effects-checklist">
+        <h2>Overnight Safety &amp; Side-Effects Checklist</h2>
+        <ul>
+          <li><strong>Avoid Alcohol &amp; Triethanolamine Gels:</strong> Drugstore after-sun gels containing SD alcohol, artificial green dyes, or triethanolamine can cause nocturnal scalp dryness, itching, or contact dermatitis.</li>
+          <li><strong>Watch for Hygral Fatigue on Fine Hair:</strong> Never saturate fine strands soaking wet and tie them tight overnight; wet hair stretches and snaps against pillows.</li>
+          <li><strong>Strain Raw Leaf Gel Thoroughly:</strong> If using fresh inner fillet, blend and strain through fine mesh so dried pulp bits do not flake onto your scalp by morning.</li>
+        </ul>
       </section>
     `,
     scientificCitations: [
@@ -387,6 +438,8 @@ export const HAIR_CARE_TREATMENTS_ARTICLES: Article[] = [
       { question: 'Will aloe vera stain my pillowcase overnight?', answer: 'Pure, dye-free aloe vera dries clear and contains zero oils; it will not stain cotton, silk, or linen pillowcases.' },
       { question: 'Do I have to shampoo my hair the next morning?', answer: 'No. Pure aloe vera absorbs cleanly into the scalp; if your hair feels slightly stiff at the roots, brushing or rinsing with water is sufficient.' },
       { question: 'Can I do this overnight treatment every night?', answer: '2 to 3 nights per week is optimal for dry or itchy scalps; daily use is acceptable for severe flaking.' },
+      { question: 'Is it okay to sleep with aloe vera gel on hair lengths overnight?', answer: 'Yes—as long as your hair is air-dried before lying down and you use pure, alcohol-free aloe gel (or dilute 1:1 with water for low-porosity hair) without sealing wet strands under plastic.' },
+      { question: 'What are the side effects of leaving aloe vera on hair overnight?', answer: 'Potential side effects only occur with improper use: scalp itching or yeast flare-ups from trapping wet hair under a plastic cap, dryness from alcohol-laden commercial gels, or mild stiffness/flaking if raw leaf pulp is not strained.' },
     ],
     relatedSlugs: ['aloe-vera-for-hair-growth-science', 'aloe-vera-itchy-scalp-ph-balancing', 'aloe-vera-seborrheic-dermatitis-scalp-soak']
   }

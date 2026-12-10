@@ -32,7 +32,7 @@ export const SKINCARE_BARRIER_ARTICLES: Article[] = [
       </section>
       <section id="recovery-routine">
         <h2>The 7-Day Barrier Rescue Protocol</h2>
-        <p>When the epidermal barrier is compromised, the first imperative is an immediate cessation of all chemical exfoliants (AHA, BHA), physical scrubs, and active retinoids. During this 7-day reset, cleanse exclusively with lukewarm water or a gentle surfactant-free emulsion. Pat your face lightly, leaving a fine sheen of water on the surface.</p>
+        <p>When the epidermal barrier is compromised—whether from retinoid overuse or <a href="/skincare/aloe-vera-chemical-peel-post-care/">recovery after a chemical peel</a>—the first imperative is an immediate cessation of all chemical exfoliants (AHA, BHA), physical scrubs, and active retinoids. During this 7-day reset, cleanse exclusively with lukewarm water or a gentle surfactant-free emulsion. Pat your face lightly, leaving a fine sheen of water on the surface.</p>
         <p>Immediately press a nickel-sized portion of cold-pressed <a href="/skincare/aloe-vera-skin-ph-acid-mantle-balance/">pH-balanced aloe vera gel</a> into the damp stratum corneum. Within 30 seconds, while the skin is still cool and dewy, massage a pea-sized amount of a 3:1:1 physiological ceramide cream (containing ceramides NP/AP/EOP, free fatty acids, and plant cholesterol) directly over top. This creates an impenetrable lipid blanket that traps the acemannan hydrogel, accelerating corneocyte desmosome repair and cutting trans-epidermal water loss by over 80% within 48 hours.</p>
       </section>
     `,

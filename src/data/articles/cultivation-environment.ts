@@ -125,7 +125,7 @@ export const CULTIVATION_ENVIRONMENT_ARTICLES: Article[] = [
 
       <section id="soak-and-dry-method">
         <h2>The Proper "Soak and Dry" Irrigation Technique</h2>
-        <p>Never give frequent sips of water. Drench the soil evenly until water cascades out of the drainage holes. Empty the saucer within 15 minutes to prevent bottom-up capillary saturation.</p>
+        <p>Never give frequent sips of water. Provided your plant is potted in a <a href="/cultivation/best-soil-mix-for-aloe-vera-drainage-formula/">coarse 3:2:1 succulent drainage mix</a>, drench the soil evenly until water cascades out of the drainage holes. Empty the saucer within 15 minutes to prevent bottom-up capillary saturation.</p>
       </section>
     `,
     scientificCitations: [

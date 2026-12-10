@@ -139,7 +139,7 @@ export const HAIR_CARE_TYPES_ARTICLES: Article[] = [
       <section id="the-botanical-wash-and-go">
         <h2>The 4C Botanical Wash-and-Go Technique</h2>
         <p>Achieving a defined, clumped, and moisturized wash-and-go on 4C coily hair without white flakes requires one essential rule: hair must be soaking, dripping wet. In the shower, divide your hair into 6 to 8 workable sections. Smooth a palmful of pure aloe vera gel through each section from roots to tips, using smoothing "prayer hands" followed by gentle raking motions.</p>
-        <p>The natural slip of the aloe causes adjacent tight coils to effortlessly clump together without manual pulling. Do not touch or manipulate the hair once clumped; sit under a warm hooded dryer or diffuse on low speed for 25 minutes. Aloe dries into a soft, flexible, crystalline botanical cast that defines your coils with zero flaking or crunch.</p>
+        <p>The natural slip of the aloe causes adjacent tight coils to effortlessly clump together without manual pulling (if you want a firmer multi-day cast, see our <a href="/hair-care/aloe-vera-flaxseed-gel-styling-comparison/">flaxseed gel vs. aloe vera hair comparison</a>). Do not touch or manipulate the hair once clumped; sit under a warm hooded dryer or diffuse on low speed for 25 minutes. Aloe dries into a soft, flexible, crystalline botanical cast that defines your coils with zero flaking or crunch.</p>
       </section>
       <section id="twist-out-definition-guide">
         <h2>Twist-Out & Braid-Out Definition Protocol</h2>
@@ -343,7 +343,7 @@ export const HAIR_CARE_TYPES_ARTICLES: Article[] = [
       <section id="application-styling-protocol">
         <h2>The Anti-Frizz Application & Sealing Protocol</h2>
         <p>Humidity-induced frizz occurs when outdoor relative humidity exceeds 60%: moisture vapor penetrates lifted cuticles, breaking internal hydrogen bonds and causing straight hair to wave and curly hair to expand into a puffy cloud. Preventing frizz requires filling the cortex's moisture reservoirs before stepping outside.</p>
-        <p>Apply a quarter-sized amount of pure aloe vera gel through soaking wet hair directly after showering. Comb through with a wide-tooth comb to ensure every fiber is coated in a micro-thin polysaccharide film. Immediately follow by pressing 2 drops of pure argan or squalane oil over the top. The aloe supplies complete cortical hydration, while the oil forms a hydrophobic seal that deflects humid atmospheric vapor all day long.</p>
+        <p>Apply a quarter-sized amount of pure aloe vera gel (or blend 1:1 per our <a href="/hair-care/aloe-vera-flaxseed-gel-styling-comparison/">flaxseed vs. aloe vera styling guide</a> for stronger humidity hold) through soaking wet hair directly after showering. Comb through with a wide-tooth comb to ensure every fiber is coated in a micro-thin polysaccharide film. Immediately follow by pressing 2 drops of pure argan or squalane oil over the top. The aloe supplies complete cortical hydration, while the oil forms a hydrophobic seal that deflects humid atmospheric vapor all day long.</p>
       </section>
     `,
     scientificCitations: [

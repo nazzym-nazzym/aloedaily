@@ -33,7 +33,7 @@ export const CULTIVATION_PROPAGATION_ARTICLES: Article[] = [
       </section>
       <section id="step-by-step-division">
         <h2>Step-by-Step Division & Potting Protocol</h2>
-        <p>Dividing succulent offsets requires gentle root manipulation and surgical precision to avoid traumatic vascular damage to both the pup and parent crown. Gently tip the mother plant onto its side and ease the root mass from the container, brushing aside loose potting soil until the rigid underground stolon connecting the pup to the main stem is fully visible. Using a sterilized bypass pruner or scalpel, slice directly through the connecting runner roughly a quarter-inch from the parent stem, ensuring the pup retains whatever exploratory root threads it has already produced. Set the divided plantlet on dry, unbleached paper towels in bright indirect light for 48 hours to suberize the incision before potting it into a snug, unglazed clay container filled with gritty mineral mix.</p>
+        <p>Dividing succulent offsets requires gentle root manipulation and surgical precision to avoid traumatic vascular damage to both the pup and parent crown. Gently tip the mother plant onto its side and ease the root mass from the container, brushing aside loose potting soil until the rigid underground stolon connecting the pup to the main stem is fully visible. Using a sterilized bypass pruner or scalpel, slice directly through the connecting runner roughly a quarter-inch from the parent stem, ensuring the pup retains whatever exploratory root threads it has already produced. Set the divided plantlet on dry, unbleached paper towels in bright indirect light for 48 hours to suberize the incision before potting it into a snug, unglazed clay container filled with <a href="/cultivation/best-soil-mix-for-aloe-vera-drainage-formula/">gritty mineral aloe soil</a>.</p>
       </section>
       <section id="the-critical-first-water">
         <h2>The Critical First Watering Rule (Wait 10 Days)</h2>
@@ -60,10 +60,10 @@ export const CULTIVATION_PROPAGATION_ARTICLES: Article[] = [
     slug: 'best-soil-mix-for-aloe-vera-drainage-formula',
     pillar: 'cultivation',
     title: 'The Best Soil Mix for Aloe Vera: The 3:2:1 Grit Drainage Formulation',
-    metaTitle: 'The Best Soil Mix for Aloe Vera | 3:2:1 Drainage Recipe',
-    metaDescription: 'Standard potting soil kills aloe vera with root rot. Learn the horticultural 3:2:1 recipe using coarse perlite, sand, and organic potting mix for rapid drainage.',
+    metaTitle: 'Best Soil for Aloe Vera: 3:2:1 Drainage Mix',
+    metaDescription: 'The best soil for aloe vera is a 3:2:1 mix: 3 parts potting soil, 2 parts perlite or pumice, and 1 part coarse sand. See ratios and bag-mix fixes.',
     publishedAt: '2025-02-09',
-    updatedAt: '2025-02-22',
+    updatedAt: '2026-12-10',
     readTimeMinutes: 7,
     authorId: 'horticulture-desk',
     reviewedById: 'botanical-research-desk',
@@ -73,6 +73,7 @@ export const CULTIVATION_PROPAGATION_ARTICLES: Article[] = [
       { id: 'why-standard-soil-kills-aloe', title: 'Why Standard Peat Potting Soil Kills Succulents', level: 2 },
       { id: 'particle-size-physics', title: 'Soil Physics: Hydraulic Conductivity & Aeration Porosity', level: 2 },
       { id: 'the-3-2-1-formulation', title: 'The DIY 3:2:1 Horticultural Soil Recipe', level: 2 },
+      { id: 'bag-mix-amendments', title: 'How to Fix Store-Bought Cactus & Succulent Bag Mixes', level: 2 },
       { id: 'ingredients-to-avoid', title: 'Ingredients to Strictly Avoid (Fine Play Sand & Vermiculite)', level: 2 },
       { id: 'faqs', title: 'Frequently Asked Questions', level: 2 },
     ],
@@ -80,33 +81,39 @@ export const CULTIVATION_PROPAGATION_ARTICLES: Article[] = [
       <section id="why-standard-soil-kills-aloe">
         <h2>Why Standard Peat Potting Soil Kills Succulents</h2>
         <p>Commercial all-purpose potting soils are engineered for tropical moisture-loving foliage plants (monstera, pothos). They rely on fine Canadian sphagnum peat moss and moisture-retaining polymers that remain soggy for weeks in indoor conditions, guaranteeing root rot for desert xerophytes.</p>
+        <p>Warning signs your current aloe soil is too dense include soil staying dark or cool 7 days after watering, a white fungal crust on the surface, water pooling on top before sinking in, or soft, yellowing lower leaves despite infrequent watering.</p>
       </section>
       <section id="particle-size-physics">
-        <h2>Soil Physics: Hydraulic Conductivity & Aeration Porosity</h2>
-        <p>In arid desert soils, water drains almost instantly through coarse gravel. Succulent roots require large soil pore fractions (macropores) to allow oxygen to penetrate root hairs immediately after watering.</p>
+        <h2>Soil Physics: Hydraulic Conductivity &amp; Aeration Porosity</h2>
+        <p>In arid desert soils, water drains almost instantly through coarse gravel. Succulent roots require large soil pore fractions (macropores) to allow oxygen to penetrate root hairs immediately after watering. Pair fast-draining soil with an <a href="/cultivation/terracotta-vs-plastic-pots-for-aloe-vera/">unglazed terracotta pot with a drainage hole</a> so excess moisture evaporates through the clay walls as well.</p>
       </section>
       <section id="the-3-2-1-formulation">
         <h2>The DIY 3:2:1 Horticultural Soil Recipe</h2>
+        <p>Use any consistent scoop size (such as a 1-cup measure for a 6-inch pot, or a 1-quart scoop for multiple pots). Blend dry components thoroughly before potting:</p>
         <div class="overflow-x-auto my-4">
           <table class="w-full text-left border border-emerald-200">
             <thead class="bg-emerald-50 text-emerald-900">
               <tr>
                 <th class="p-2 border">Ingredient</th>
-                <th class="p-2 border">Ratio</th>
+                <th class="p-2 border">Ratio (6-Inch Pot)</th>
                 <th class="p-2 border">Horticultural Function</th>
               </tr>
             </thead>
             <tbody>
-              <tr><td class="p-2 border font-medium">Organic Potting Soil</td><td class="p-2 border">3 Parts (50%)</td><td class="p-2 border">Supplies nutrients & basal water retention</td></tr>
-              <tr><td class="p-2 border font-medium">Horticultural Perlite or Pumice</td><td class="p-2 border">2 Parts (33%)</td><td class="p-2 border">Creates large macropores & prevents compaction</td></tr>
-              <tr><td class="p-2 border font-medium">Coarse Silica Sand or Grit</td><td class="p-2 border">1 Part (17%)</td><td class="p-2 border">Enhances drainage speed & adds root ballast</td></tr>
+              <tr><td class="p-2 border font-medium">Organic Potting Soil (bark-based, low peat)</td><td class="p-2 border">3 Parts / 50% (3 cups)</td><td class="p-2 border">Supplies trace nutrients &amp; brief basal moisture</td></tr>
+              <tr><td class="p-2 border font-medium">Horticultural Perlite or Pumice (3–6 mm)</td><td class="p-2 border">2 Parts / 33% (2 cups)</td><td class="p-2 border">Creates oxygen macropores &amp; prevents compaction</td></tr>
+              <tr><td class="p-2 border font-medium">Coarse Silica Sand, Chicken Grit, or Lava Rock</td><td class="p-2 border">1 Part / 17% (1 cup)</td><td class="p-2 border">Accelerates drainage &amp; anchors top-heavy rosettes</td></tr>
             </tbody>
           </table>
         </div>
       </section>
+      <section id="bag-mix-amendments">
+        <h2>How to Fix Store-Bought Cactus &amp; Succulent Bag Mixes</h2>
+        <p>Most mass-market "Cactus, Palm &amp; Citrus" potting bags are still 70–80% fine peat or forest humus, which compacts after three waterings indoors. To make a store-bought succulent bag safe for indoor aloe vera, amend it using a simple <strong>2:1 bag-to-grit ratio</strong>: blend 2 parts bagged cactus soil with 1 part coarse pumice or perlite. For humid rooms or plastic containers, shift to a 1:1 split so roots dry completely within 3 to 5 days.</p>
+      </section>
       <section id="ingredients-to-avoid">
-        <h2>Ingredients to Strictly Avoid (Fine Play Sand & Vermiculite)</h2>
-        <p>Never use fine children's play sand or beach sand; fine grains pack tightly like concrete, suffocating roots. Never use vermiculite, which expands and holds moisture excessively.</p>
+        <h2>Ingredients to Strictly Avoid (Fine Play Sand &amp; Vermiculite)</h2>
+        <p>Never use fine children's play sand or beach sand; fine grains pack tightly like concrete, suffocating roots. Never use vermiculite or water-absorbing hydrogel crystals, which expand and hold moisture excessively around sensitive aloe crowns.</p>
       </section>
     `,
     scientificCitations: [
@@ -122,6 +129,8 @@ export const CULTIVATION_PROPAGATION_ARTICLES: Article[] = [
       { question: 'Is bag "Cactus and Succulent Mix" good enough without amending?', answer: 'Most commercial big-box succulent soils still contain too much fine peat; adding 30% additional coarse perlite or pumice significantly reduces root rot risks.' },
       { question: 'Should I put rocks or gravel at the bottom of the pot for drainage?', answer: 'Never! Placing gravel at the bottom creates a "perched water table"—raising water higher into the root zone and worsening root rot.' },
       { question: 'What is the ideal soil pH for aloe vera?', answer: 'Aloe vera thrives in slightly acidic to neutral soil between pH 6.0 and 7.2.' },
+      { question: 'What can I plant aloe vera in if I do not have perlite?', answer: 'Pumice (3–6 mm), crushed granite poultry grit, lava scoria, or expanded shale are actually superior to perlite because they do not float to the surface during watering or crush over time.' },
+      { question: 'Is indoor vs. outdoor aloe vera soil different?', answer: 'Indoor aloes receive less airflow and evaporation, so they need the full 50% mineral grit (3:2:1 formula). Outdoor aloes in hot, dry climates can tolerate slightly more organic matter (up to 60%) if planted in raised beds or terracotta.' },
     ],
     relatedSlugs: ['terracotta-vs-plastic-pots-for-aloe-vera', 'coarse-sand-perlite-pumice-for-aloe-soil-mix', 'how-often-to-water-aloe-vera-seasonal-schedule']
   },
@@ -210,7 +219,7 @@ export const CULTIVATION_PROPAGATION_ARTICLES: Article[] = [
       </section>
       <section id="drainage-hole-mandate">
         <h2>The Drainage Hole Mandate: Zero Exceptions</h2>
-        <p>Never plant an aloe in a pot without a bottom drainage hole. No amount of decorative gravel or rocks can compensate for the lack of a true drainage opening.</p>
+        <p>Never plant an aloe in a pot without a bottom drainage hole. No amount of decorative gravel or rocks can compensate for the lack of a true drainage opening, and even breathable terracotta must be filled with a <a href="/cultivation/best-soil-mix-for-aloe-vera-drainage-formula/">fast-draining 3:2:1 aloe vera soil mix</a> so water clears the root zone in seconds.</p>
       </section>
       <section id="head-to-head-matrix">
         <h2>Terracotta vs. Plastic Comparison Matrix</h2>

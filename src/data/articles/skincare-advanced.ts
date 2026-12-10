@@ -265,10 +265,10 @@ export const SKINCARE_ADVANCED_ARTICLES: Article[] = [
     slug: 'aloe-vera-chemical-peel-post-care',
     pillar: 'skincare',
     title: 'Aloe Vera After a Chemical Peel: Safe Post-Procedure Healing Guidelines',
-    metaTitle: 'Aloe Vera After a Chemical Peel: Safe Post-Procedure Care',
-    metaDescription: 'Undergone a glycolic, salicylic, or TCA chemical peel? Learn when it is safe to apply pure aloe vera to soothe burning, redness, and peeling skin.',
+    metaTitle: 'Aloe Vera After a Chemical Peel: Safe Timeline',
+    metaDescription: 'Can you use aloe vera after a chemical peel? Learn the exact safe post-peel window, day-by-day soothing protocol, and gel ingredients to avoid.',
     publishedAt: '2025-03-05',
-    updatedAt: '2025-02-22',
+    updatedAt: '2026-12-10',
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
@@ -279,6 +279,7 @@ export const SKINCARE_ADVANCED_ARTICLES: Article[] = [
       { id: 'when-to-apply-aloe', title: 'The Exact Post-Peel Application Window', level: 2 },
       { id: 'aloe-epithelial-support', title: 'How Aloe Promotes Epidermal Regeneration', level: 2 },
       { id: 'post-peel-routine', title: 'The 5-Day Chemical Peel Recovery Protocol', level: 2 },
+      { id: 'when-not-to-apply-aloe', title: 'When NOT to Apply Aloe Vera After a Peel', level: 2 },
       { id: 'faqs', title: 'Frequently Asked Questions', level: 2 },
     ],
     htmlContent: `
@@ -288,7 +289,23 @@ export const SKINCARE_ADVANCED_ARTICLES: Article[] = [
       </section>
       <section id="when-to-apply-aloe">
         <h2>The Exact Post-Peel Application Window</h2>
-        <p>Never apply anything until the chemical peel solution has been fully neutralized by your aesthetician. Once home, pure sterile aloe vera can be applied liberally to keep the desquamating skin hydrated and reduce burning sensations.</p>
+        <p>Never apply anything until the chemical peel solution has been fully neutralized and rinsed by your clinician or according to peel instructions. Once home, chilled, pure sterile aloe vera can be applied liberally to keep desquamating skin hydrated and calm burning sensations:</p>
+        <div class="overflow-x-auto my-4">
+          <table class="w-full text-left border border-emerald-200">
+            <thead class="bg-emerald-50 text-emerald-900">
+              <tr>
+                <th class="p-2 border">Recovery Phase</th>
+                <th class="p-2 border">Skin State</th>
+                <th class="p-2 border">Safe Aloe Vera Protocol</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td class="p-2 border font-medium">Hours 0–24 (Neutralized)</td><td class="p-2 border">Tight, flushed, heat sensation</td><td class="p-2 border">Press thin layer of pure, chilled decolorized aloe gel 2–3x; follow with bland petrolatum or ceramide balm if advised</td></tr>
+              <tr><td class="p-2 border font-medium">Days 2–3 (Active Peeling)</td><td class="p-2 border">Cracking, sheet desquamation</td><td class="p-2 border">Reapply pure aloe 3–4x daily to soften dry flake edges; never pull or scrub detaching skin</td></tr>
+              <tr><td class="p-2 border font-medium">Days 4–7 (Re-epithelialization)</td><td class="p-2 border">Pink, fragile new epidermis</td><td class="p-2 border">Layer aloe under fragrance-free ceramide moisturizer + broad-spectrum mineral SPF 50+</td></tr>
+            </tbody>
+          </table>
+        </div>
       </section>
       <section id="aloe-epithelial-support">
         <h2>How Aloe Promotes Epidermal Regeneration</h2>
@@ -296,8 +313,17 @@ export const SKINCARE_ADVANCED_ARTICLES: Article[] = [
       </section>
       <section id="post-peel-routine">
         <h2>The 5-Day Chemical Peel Recovery Protocol</h2>
-        <p>A clinical chemical peel deliberately abletes the outer stratum corneum, creating a controlled superficial wound. For the first 48 to 72 hours, the skin barrier is completely missing, leaving raw tissue vulnerable to intense dehydration, erythema, and infection. Once the peel has been neutralized and rinsed at your clinic, recovery requires strict protection.</p>
-        <p>Gently press pure, sterile, cold-pressed aloe vera gel onto the sensitized skin four times daily to replace lost water and deliver wound-healing acemannan. Over top of the aloe, apply a sheer layer of medical-grade petrolatum ointment to prevent evaporation. Never pick or pull at peeling sheets of skin as they detach; allow the hydrating aloe matrix to soften dead margins until they rinse away naturally during gentle lukewarm face washes.</p>
+        <p>A clinical chemical peel deliberately ablates the outer stratum corneum, creating a controlled superficial wound. For the first 48 to 72 hours, the skin barrier is completely missing, leaving raw tissue vulnerable to intense dehydration, erythema, and infection. Once the peel has been neutralized and rinsed at your clinic, recovery requires strict protection.</p>
+        <p>Gently press pure, sterile, cold-pressed aloe vera gel onto the sensitized skin four times daily to replace lost water and deliver wound-healing acemannan. Over top of the aloe, apply a sheer layer of medical-grade petrolatum ointment or a bland <a href="/skincare/aloe-vera-ceramides-barrier-repair/">ceramide barrier cream</a> to prevent evaporation. Never pick or pull at peeling sheets of skin as they detach; allow the hydrating aloe matrix to soften dead margins until they rinse away naturally during gentle lukewarm face washes.</p>
+      </section>
+      <section id="when-not-to-apply-aloe">
+        <h2>When NOT to Apply Aloe Vera After a Peel</h2>
+        <p>Skip botanical topicals temporarily and follow your dermatologist's medical ointment protocol if any of the following apply:</p>
+        <ul>
+          <li><strong>Unneutralized or Active Acid on Skin:</strong> Applying water-based aloe over an active peel can reactivate or drive unneutralized acid deeper.</li>
+          <li><strong>Open Weeping, Blistering, or Deep Phenol/TCA Peels:</strong> Broken dermal tissue requires sterile petrolatum or physician-prescribed wound ointments only.</li>
+          <li><strong>Commercial Drugstore Gels with Irritants:</strong> Avoid any green-dyed gel containing SD alcohol, fragrance, menthol, lidocaine, or triethanolamine, which trigger severe contact stinging on peeled skin.</li>
+        </ul>
       </section>
     `,
     scientificCitations: [
@@ -313,6 +339,8 @@ export const SKINCARE_ADVANCED_ARTICLES: Article[] = [
       { question: 'Why does aloe vera sting for 10 seconds after a peel?', answer: 'When the stratum corneum is chemically removed, exposed nerve endings in the upper dermis register any water-based solution as a transient prickle; it should resolve into a cooling sensation within 30 seconds.' },
       { question: 'Can I pick off the peeling skin if I soften it with aloe?', answer: 'Never pull or pick peeling skin! Forcing peeling skin off causes post-inflammatory hyperpigmentation and scarring. Let the dead skin slough naturally.' },
       { question: 'Can I use aloe vera after a deep TCA peel?', answer: 'For medium-to-deep TCA peels, follow your physician\'s exact occlusive ointment instructions (such as medical petrolatum) before introducing any botanical topicals.' },
+      { question: 'How soon after a glycolic or salicylic acid peel can I apply aloe vera?', answer: 'Wait until the acid has been completely neutralized and rinsed off (immediately post-rinse for mild home AHA/BHA peels, or 12–24 hours later for medium clinical peels if your provider recommends plain petrolatum on night one).' },
+      { question: 'Is fresh raw aloe vera leaf safe right after a chemical peel?', answer: 'No—freshly cut raw leaves harbor surface bacteria and trace yellow aloin latex that can cause severe contact irritation or infection on compromised post-peel skin. Use only sterile, preservative-stabilized, decolorized commercial inner-fillet gel.' },
     ],
     relatedSlugs: ['aloe-vera-peeling-skin-treatment', 'aloe-vera-ceramides-barrier-repair', 'aloe-vera-sunburn-healing-timeline']
   },

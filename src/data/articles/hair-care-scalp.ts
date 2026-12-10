@@ -183,7 +183,7 @@ export const HAIR_CARE_SCALP_ARTICLES: Article[] = [
       <section id="instant-calm-protocol">
         <h2>The 10-Minute Immediate Itch Relief Protocol</h2>
         <p>When scalp pruritus strikes, the sensory nerve endings in your upper dermis are firing continuous alarm signals. Applying tap water often makes it worse because municipal water is alkaline (pH 7.5 to 8.5) and strips remaining acid mantle lipids. Pure aloe vera gel acts as an immediate physical and chemical reset.</p>
-        <p>Store a squeeze bottle of pure aloe gel in your refrigerator at 38°F (3°C). Part your hair directly over the most intense itch hot-spots and squeeze a stream of cold gel onto the skin. Gently press (do not scratch) the gel into the roots. The cold temperature numbs overactive unmyelinated C-nerve fibers within 60 seconds, while aloe's natural pH of 4.8 realigns the acid mantle, closing lifted cuticle scales and restoring profound, long-lasting comfort.</p>
+        <p>Store a squeeze bottle of pure aloe gel in your refrigerator at 38°F (3°C). Part your hair directly over the most intense itch hot-spots and squeeze a stream of cold gel onto the skin. Gently press (do not scratch) the gel into the roots—if you plan to leave it on until morning, follow our <a href="/hair-care/aloe-vera-overnight-scalp-treatment-safety/">overnight aloe scalp safety guide</a> so it air-dries cleanly first. The cold temperature numbs overactive unmyelinated C-nerve fibers within 60 seconds, while aloe's natural pH of 4.8 realigns the acid mantle, closing lifted cuticle scales and restoring profound, long-lasting comfort.</p>
       </section>
     `,
     scientificCitations: [
