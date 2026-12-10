@@ -591,6 +591,17 @@ async function runTests() {
     assert(artBody.includes('Primary Peer-Reviewed Sources') && artBody.includes('International Aloe Science Council'), 'Audit article resolves previously broken IASC citation key');
   }
 
+  // Test 47: Article SVG Card Renders Valid XML Without Undefined HTML Entities
+  {
+    const svgRes = await worker.fetch(new Request('https://aloedaily.com/assets/cards/best-soil-mix-for-aloe-vera-drainage-formula.svg'), env, mockCtx);
+    const svgBody = await svgRes.text();
+    const svgNoComments = svgBody.replace(/<!--[\s\S]*?-->/g, '');
+    assert(svgRes.status === 200, 'Article card SVG returns 200 OK');
+    assert(svgRes.headers.get('Content-Type')?.includes('image/svg+xml') === true, 'Article card SVG served as image/svg+xml');
+    assert(!svgNoComments.includes('&bull;') && !svgNoComments.includes('&nbsp;'), 'Article card SVG contains zero undefined HTML named entities');
+    assert(/&(?!amp;|lt;|gt;|quot;|apos;|#\d+;|#x[0-9a-fA-F]+;)/.test(svgNoComments) === false, 'Article card SVG has zero unescaped ampersands');
+  }
+
   console.log(`\nTEST SUMMARY: ${passed} Passed, ${failed} Failed`);
   if (failed > 0) process.exit(1);
 }

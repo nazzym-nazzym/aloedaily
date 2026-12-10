@@ -49,8 +49,8 @@ export function generateOpenGraphSvg(article: Article): string {
     .join('');
 
   const badgeText = article.badge
-    ? `${pillar.shortTitle.toUpperCase()} &bull; ${article.badge.toUpperCase()}`
-    : `${pillar.shortTitle.toUpperCase()} AUTHORITY PROTOCOL`;
+    ? `${escapeXml(pillar.shortTitle.toUpperCase())} &#8226; ${escapeXml(article.badge.toUpperCase())}`
+    : `${escapeXml(pillar.shortTitle.toUpperCase())} AUTHORITY PROTOCOL`;
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
   <defs>
@@ -117,7 +117,7 @@ export function generateOpenGraphSvg(article: Article): string {
       🛡️ Vetted by ${escapeXml(deskName)}
     </text>
     <text x="0" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="rgba(255,255,255,0.7)">
-      Peer-Reviewed Clinical Literature &bull; PubMed Verified Evidence
+      Peer-Reviewed Clinical Literature &#8226; PubMed Verified Evidence
     </text>
 
     <!-- Right: Read Time & Domain -->
