@@ -45,6 +45,15 @@ export const CULTIVATION_BOTANY_ARTICLES: Article[] = [
       <section id="culinary-and-medicinal-applications">
         <h2>Gel Extraction Yields: Processing Comparison</h2>
         <p>For home filleting and topical use, <em>Aloe barbadensis Miller</em> is vastly superior. A single mature leaf yields 150 to 300 grams of clear, demulcent gel fillet, whereas <em>A. arborescens</em> yields thin ribbons that are difficult to separate from the bitter, laxative aloin latex layer.</p>
+        <table>
+          <thead><tr><th>Botanical Trait</th><th>Aloe barbadensis Miller</th><th>Aloe arborescens</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Growth Habit</strong></td><td>Compact stemless rosette</td><td>Woody, branching shrub (up to 6–9 ft)</td></tr>
+            <tr><td><strong>Flower Color</strong></td><td>Tubular canary yellow</td><td>Vibrant orange-scarlet spikes</td></tr>
+            <tr><td><strong>Gel Fillet Yield</strong></td><td>High (thick, fleshy inner core)</td><td>Low (narrower, thinner leaves)</td></tr>
+            <tr><td><strong>Indoor Suitability</strong></td><td>Excellent windowsill succulent</td><td>Outgrows most indoor pots rapidly</td></tr>
+          </tbody>
+        </table>
       </section>
     `,
     scientificCitations: [
@@ -65,7 +74,7 @@ export const CULTIVATION_BOTANY_ARTICLES: Article[] = [
     relatedSlugs: [
       'how-to-identify-edible-aloe-vera-vs-toxic-aloes',
       'anatomy-of-aloe-vera-leaf-rind-sap-fillet',
-      'indoor-aloe-vera-care-light-watering-soil'
+      'best-soil-mix-for-aloe-vera-drainage-formula'
     ]
   },
   {
@@ -135,7 +144,7 @@ export const CULTIVATION_BOTANY_ARTICLES: Article[] = [
       }
     ],
     relatedSlugs: [
-      'aloe-vera-juice-vs-gel-internal-safety',
+      'decolorized-vs-whole-leaf-aloe-vera-juice',
       'anatomy-of-aloe-vera-leaf-rind-sap-fillet',
       'aloe-barbadensis-miller-vs-aloe-arborescens-species'
     ]
@@ -179,6 +188,15 @@ export const CULTIVATION_BOTANY_ARTICLES: Article[] = [
       <section id="the-parenchymal-inner-gel-fillet">
         <h2>Layer 3: The Hydrenchyma (Inner Acemannan Hydrogel)</h2>
         <p>The central core comprises hexagonal parenchymal cells filled with transparent, viscous hydrogel. Over 99% of this layer is structured water, suspended within an extracellular matrix of long-chain β-(1,4)-acetylated polymannans (acemannan), vitamins, amino acids, and trace zinc and copper.</p>
+        <table>
+          <thead><tr><th>Anatomical Layer</th><th>Primary Compounds</th><th>Safe for Skin / Oral Use?</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Outer Green Rind (Exocarp)</strong></td><td>Cutin wax, chlorophyll, cellulose</td><td>No — fibrous &amp; irritating</td></tr>
+            <tr><td><strong>Pericyclic Vascular Bundles</strong></td><td>Aloin / barbaloin anthraquinone latex</td><td>No — irritant &amp; laxative; must flush</td></tr>
+            <tr><td><strong>Inner Gel Core (Hydrenchyma)</strong></td><td>Water (~99%), acemannan, vitamins, amino acids</td><td>Yes — primary soothing hydrogel</td></tr>
+          </tbody>
+        </table>
+        <p>When filleting at home, trim both serrated edges and slide your blade strictly inside the translucent green border to leave the pericyclic yellow-sap channel attached to the discarded rind before performing a cold-water rinse.</p>
       </section>
     `,
     scientificCitations: [
@@ -199,7 +217,7 @@ export const CULTIVATION_BOTANY_ARTICLES: Article[] = [
     relatedSlugs: [
       'how-to-identify-edible-aloe-vera-vs-toxic-aloes',
       'how-to-freeze-preserve-fresh-aloe-vera-fillets',
-      'aloe-vera-juice-vs-gel-internal-safety'
+      'decolorized-vs-whole-leaf-aloe-vera-juice'
     ]
   },
   {
@@ -246,6 +264,7 @@ export const CULTIVATION_BOTANY_ARTICLES: Article[] = [
       <section id="storage-longevity-and-thawing">
         <h2>Thawing Guidelines and Preserving Acemannan Chains</h2>
         <p>Frozen aloe cubes remain bioactive for 6 to 8 months. For skincare, rub a frozen cube directly over sunburns or inflamed skin for instant cryo-soothing relief. For smoothies, toss frozen cubes directly into the blender without pre-thawing.</p>
+        <p><strong>Safe Handling &amp; Labeling Tip:</strong> Always seal frozen trays inside an airtight, odor-blocking freezer bag labeled with the harvest date and "Aloin-Flushed Inner Fillet." Never thaw and refreeze the same cube repeatedly—each freeze-thaw cycle ruptures residual cellular matrices, triggers faster enzymatic browning, and increases microbial contamination risk.</p>
       </section>
     `,
     scientificCitations: [
@@ -265,7 +284,7 @@ export const CULTIVATION_BOTANY_ARTICLES: Article[] = [
     relatedSlugs: [
       'anatomy-of-aloe-vera-leaf-rind-sap-fillet',
       'how-to-identify-edible-aloe-vera-vs-toxic-aloes',
-      'aloe-vera-ice-cubes-for-face-cryo-benefits'
+      'aloe-vera-under-eyes-dark-circles-puffiness'
     ]
   },
   {
@@ -326,7 +345,7 @@ export const CULTIVATION_BOTANY_ARTICLES: Article[] = [
     relatedSlugs: [
       'indoor-aloe-vera-sunlight-requirements-lux-levels',
       'grow-lights-for-aloe-vera-ppfd-spectrum-guide',
-      'indoor-aloe-vera-care-light-watering-soil'
+      'best-soil-mix-for-aloe-vera-drainage-formula'
     ]
   },
   {
@@ -373,6 +392,7 @@ export const CULTIVATION_BOTANY_ARTICLES: Article[] = [
       <section id="harvesting-limits-to-prevent-stunting">
         <h2>The One-Third Rule: How Many Leaves Can You Take?</h2>
         <p>Never harvest more than one-third (33%) of the plant's total leaf count in a single season. Harvesting too many leaves deprives the root system of photosynthetic energy, severely stunting future growth.</p>
+        <p><strong>Seasonal Timing Matters:</strong> Schedule routine leaf harvesting during active spring and summer growth rather than deep winter dormancy. Warm temperatures and longer daylight hours allow the mother plant to seal the cut wound rapidly into a waterproof callus and replace photosynthetic surface area without stalling.</p>
       </section>
     `,
     scientificCitations: [
@@ -445,6 +465,7 @@ export const CULTIVATION_BOTANY_ARTICLES: Article[] = [
       <section id="plants-to-never-pair-with-aloe">
         <h2>Incompatible Plants: Tropicals, Ferns & High-Feeders</h2>
         <p>Never plant aloe vera in the same pot as peace lilies, monstera, pothos, or ferns. The frequent watering required by tropical houseplants will saturate the soil and cause rapid fungal root rot in aloe within weeks.</p>
+        <p><strong>Container Spacing &amp; Maintenance Rule:</strong> Leave at least 2 to 3 inches of open mineral top-dressing between neighboring succulent crowns so airflow can sweep across basal leaves and prevent trapped moisture. When arranging species with slightly different summer sunlight tolerance (such as softer-leaved Haworthia alongside aloe), orient the higher-light plant toward the window side of the dish.</p>
       </section>
     `,
     scientificCitations: [
@@ -462,8 +483,8 @@ export const CULTIVATION_BOTANY_ARTICLES: Article[] = [
       }
     ],
     relatedSlugs: [
-      'best-pot-type-for-aloe-terra-cotta-vs-plastic',
-      'indoor-aloe-vera-care-light-watering-soil',
+      'terracotta-vs-plastic-pots-for-aloe-vera',
+      'best-soil-mix-for-aloe-vera-drainage-formula',
       'how-often-to-water-aloe-vera-seasonal-schedule'
     ]
   }

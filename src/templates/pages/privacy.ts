@@ -54,7 +54,7 @@ export function renderPrivacyPage(): string {
 
         <h2>4. Affiliate Referrals &amp; Outbound Links</h2>
         <p>
-          ${SITE_CONFIG.name} participates in select affiliate referral programs. When you click an outbound link (routed through our <code>/out/</code> redirection paths) to purchase reviewed aloe products, we may earn a referral commission from the retailer at no additional cost to you. Outbound partner sites operate under their own independent privacy policies, and we encourage you to review their terms before completing transactions.
+          <strong>As an Amazon Associate I earn from qualifying purchases.</strong> ${SITE_CONFIG.name} participates in select affiliate referral programs. When you click an outbound link (routed through our <code>/out/</code> redirection paths) to purchase reviewed aloe products, we may earn a referral commission from the retailer at no additional cost to you. Outbound partner sites operate under their own independent privacy policies, and we encourage you to review their terms before completing transactions.
         </p>
 
         <h2>5. Consent Management (EEA / UK / Switzerland) &amp; CCPA / CPRA Rights</h2>

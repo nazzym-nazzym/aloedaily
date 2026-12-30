@@ -1,5 +1,6 @@
 import { Article } from '../types';
 import { TESTED_PRODUCTS } from '../products';
+import { CLINICAL_STUDIES } from '../studies';
 import { AUDITS_FORMULATIONS_ARTICLES } from './audits-formulations';
 import { AUDITS_TESTS_ARTICLES } from './audits-tests';
 import { AUDITS_REVIEWS_ARTICLES } from './audits-reviews';
@@ -60,7 +61,10 @@ const CORE_AUDIT_ARTICLES: Article[] = [
         </ul>
       </section>
     `,
-    scientificCitations: [],
+    scientificCitations: [
+      CLINICAL_STUDIES['iasc-standards-monograph-2020'],
+      CLINICAL_STUDIES['acemannan-polysaccharides-femenia-1999'],
+    ],
     purityScorecard: TESTED_PRODUCTS['seven-minerals-pure-gel'],
     howToSteps: [
       {
@@ -134,7 +138,10 @@ const CORE_AUDIT_ARTICLES: Article[] = [
         <p>For individuals seeking a clean conductive gel for microcurrent facial tools or gua sha facial massage, Sky Organics delivers an excellent clean formula. It incorporates a minimal concentration of natural food-grade xanthan gum to provide silky topical glide that resists premature evaporation without clogging pores.</p>
       </section>
     `,
-    scientificCitations: [],
+    scientificCitations: [
+      CLINICAL_STUDIES['iasc-standards-monograph-2020'],
+      CLINICAL_STUDIES['acemannan-polysaccharides-femenia-1999'],
+    ],
     purityScorecard: TESTED_PRODUCTS['seven-minerals-pure-gel'],
     faqs: [
       {

@@ -167,8 +167,20 @@ export const SPANISH_ARTICLES: Article[] = [
         <h2>Protocolo de Emergencia: Cirugía con Canela en 4 Pasos</h2>
         <p>No esperes a que la tierra se seque dentro de la maceta. Ejecuta este procedimiento de rescate de inmediato:</p>
       </section>
+
+      <section id="receta-sustrato">
+        <h2>La Mezcla Mineral 3:2:1 Ideal para Sábila</h2>
+        <p>El sustrato comercial para cactus suele retener demasiada turba y compactarse con los riegos. Para replicar el drenaje rápido de zonas áridas y evitar una nueva pudrición radicular, prepara esta mezcla abierta y oxigenada:</p>
+        <ul>
+          <li><strong>3 partes de piedra pómez o perlita gruesa:</strong> Crea macroporos permanentes para que el oxígeno llegue a las raíces.</li>
+          <li><strong>2 partes de gravilla mineral o arcilla calcinada:</strong> Acelera el escurrimiento del agua y aporta peso estable a la maceta.</li>
+          <li><strong>1 parte de sustrato orgánico tamizado:</strong> Aporta nutrientes básicos sin formar barro ni encharcar el fondo.</li>
+        </ul>
+      </section>
     `,
-    scientificCitations: [],
+    scientificCitations: [
+      CLINICAL_STUDIES['botanical-cam-winter-2008'],
+    ],
     howToSteps: [
       { name: 'Paso 1: Sacar de la Maceta de Inmediato', text: 'Extrae la sábila de su contenedor y sacude suavemente la tierra húmeda adherida a las raíces.' },
       { name: 'Paso 2: Podar Raíces Negras y Podridas', text: 'Con tijeras desinfectadas con alcohol, corta todas las raíces marrones, huecas o gelatinosas hasta llegar a tejido blanco y firme.' },
@@ -215,6 +227,7 @@ export const SPANISH_ARTICLES: Article[] = [
       <section id="protocolo-mascarilla">
         <h2>La Mascarilla Capilar Purificante en 3 Pasos</h2>
         <p>Aplica este tratamiento pre-lavado 1 o 2 veces por semana:</p>
+        <p><strong>Consejo de Aplicación Segura:</strong> Realiza siempre una prueba de sensibilidad en la parte interna del antebrazo antes de aplicar sábila fresca en el cuero cabelludo. Asegúrate de drenar por completo el látex amarillo (aloína) antes de licuar el cristal, ya que los residuos de aloína pueden causar picor, irritación o enrojecimiento en pieles sensibles. Si presentas caspa severa persistente, utiliza la sábila como calmante complementario junto a un champú antifúngico indicado por tu dermatólogo.</p>
       </section>
     `,
     scientificCitations: [

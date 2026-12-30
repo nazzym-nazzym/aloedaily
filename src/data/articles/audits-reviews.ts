@@ -223,7 +223,7 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
       processingMethod: 'Cold-Pressed Inner Fillet',
       iascCertified: true,
       verdict: 'High polysaccharide potency via Aloesorb™, but docked points for relying on synthetic carbomers and triethanolamine for gel viscosity.',
-      affiliateUrl: '/out/lily-of-the-desert-gelly',
+      affiliateUrl: '#',
       pros: [
         'Proprietary Aloesorb technology enriches high molecular weight acemannan',
         'Official IASC certified facilities and organically grown Rio Grande aloe',
@@ -395,7 +395,7 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
       processingMethod: 'Cold-Pressed Inner Fillet',
       iascCertified: false,
       verdict: 'Superior K-Beauty sensory formulation with fermented Jeju aloe and Centella Asiatica. Docked points for synthetic fragrance and PEG emulsifiers.',
-      affiliateUrl: '/out/holika-holika-aloe-gel',
+      affiliateUrl: '#',
       pros: [
         'Fermented Jeju aloe vera base enhances nutrient penetration',
         'Enriched with Centella Asiatica, lotus flower, and bamboo shoots',
@@ -464,6 +464,7 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
       <section id="final-score-and-recommendations">
         <h2>Final Formulation Score &amp; Best Safe Use Cases</h2>
         <p>Scoring 68/100 on The AloeDaily Purity Index™, Nature Republic's tub is best reserved for intact body skin—such as cooling legs after outdoor heat or mixing into rinse-off DIY body scrubs—rather than compromised facial barriers, broken sunburns, or acne-prone skin.</p>
+        <p>If you want a genuinely soothing daily facial aloe without volatile alcohol, fragrance, or finger-dipped jar exposure, choose an alcohol-free inner-fillet gel in a sealed squeeze tube or pump dispenser and store it refrigerated for natural physical cooling.</p>
       </section>
     `,
     scientificCitations: [
@@ -479,7 +480,7 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
       processingMethod: 'Spray-Dried Reconstituted Powder',
       iascCertified: false,
       verdict: 'Cult K-Beauty favorite with certified organic California aloe, but heavily penalized for high Alcohol Denat content, synthetic parfum, and open wide-mouth tub packaging.',
-      affiliateUrl: '/out/nature-republic-aloe-gel',
+      affiliateUrl: '#',
       pros: [
         'Huge 300ml volume at very economical pricing',
         'California CCOF certified organic aloe leaf extract base',
@@ -550,6 +551,7 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
       <section id="buyer-beware-aloe-drinks-packed-with-sugar">
         <h2>Buyer Beware: Convenience Store "Aloe Drinks" Loaded with Sugar</h2>
         <p>Commercial sweet aloe vera drinks in green ribbed plastic bottles are sugary soft drinks, containing up to 30 grams of high-fructose corn syrup per bottle and less than 8% actual aloe vera pulp. Drink exclusively 100% pure unsweetened organic aloe juice for digestive health.</p>
+        <p><strong>Label Audit Tip:</strong> Before pouring any ingestible aloe beverage, verify three markers on the Nutrition Facts and Supplement panel: zero added sugars, explicit disclosure of purified inner-leaf or decolorized whole-leaf processing, and an aloin limit statement below 10 ppm (preferably IASC certified).</p>
       </section>
     `,
     scientificCitations: [
@@ -566,7 +568,7 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
       processingMethod: 'Cold-Pressed Inner Fillet',
       iascCertified: true,
       verdict: 'Premier food-grade ingestible aloe benchmark. Aloin purified to <1 ppm, certified organic, zero added sugar, and exceptional digestive tolerance.',
-      affiliateUrl: '/out/georges-aloe-juice',
+      affiliateUrl: '#',
       pros: [
         'Aloin anthraquinone levels verified under 1 ppm via HPLC testing',
         'Tastes clean and neutral like fresh water without intense bitterness',
@@ -589,8 +591,8 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
       }
     ],
     relatedSlugs: [
-      'aloe-vera-juice-vs-gel-internal-safety',
-      'aloe-vera-for-acid-reflux-gerd-protocol',
+      'decolorized-vs-whole-leaf-aloe-vera-juice',
+      'aloe-vera-juice-for-acid-reflux-gerd',
       'how-to-spot-fake-aloe-vera-gel'
     ]
   },
@@ -638,6 +640,7 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
       <section id="top-tested-device-compatible-aloe-gels">
         <h2>Top 2 Device-Compatible Aloe Formulations</h2>
         <p>Based on INCI conductivity, zero-oil composition, and polymer safety, our formulation desk recommends <strong>Sky Organics USDA Organic Aloe Gel</strong> (for sustained slip via natural xanthan gum during microcurrent sessions) and <strong>Seven Minerals Organic Aloe Gel</strong> (for rapid, residue-free post-procedure hydration).</p>
+        <p><strong>Device Safety Reminder:</strong> Always cleanse skin completely before applying conductive aloe, apply in small working sections so the gel never dries mid-glide, and wipe metal probes clean with a slightly damp microfiber cloth immediately after finishing. For deeper clinical microneedling (&gt;0.5 mm needle depth), consult a licensed dermatologist regarding sterile medical-grade hyaluronic acid serums rather than cosmetic retail bottles.</p>
       </section>
     `,
     scientificCitations: [
@@ -653,7 +656,7 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
       processingMethod: 'Cold-Pressed Inner Fillet',
       iascCertified: true,
       verdict: 'The ideal natural alternative to costly branded microcurrent primers. High electrical conductivity, silky non-drag glide, and zero synthetic polymers or oils.',
-      affiliateUrl: '/out/sky-organics-conductive-aloe',
+      affiliateUrl: '/out/sky-organics-aloe-gel',
       pros: [
         'Natural electrolyte profile delivers excellent electrical microcurrent conductivity',
         'Natural xanthan gum prevents needle friction and microcurrent drag',

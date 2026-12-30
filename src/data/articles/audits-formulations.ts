@@ -41,6 +41,16 @@ export const AUDITS_FORMULATIONS_ARTICLES: Article[] = [
       <section id="how-to-spot-reconstituted-aloe-labels">
         <h2>How to Identify Reconstituted Formulations on INCI Labels</h2>
         <p>Check the ingredient listing. If you see <em>"Aloe Barbadensis Leaf Juice Powder"</em> listed after Water/Aqua, or if water is listed as the very first ingredient followed by aloe powder, it is reconstituted. Genuine fresh cold-pressed aloe lists <em>"Organic Aloe Barbadensis Leaf Juice"</em> as the primary first ingredient.</p>
+        <table>
+          <thead><tr><th>Quality Dimension</th><th>Cold-Pressed Inner Fillet</th><th>Reconstituted Spray-Dried Powder</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Processing Temperature</strong></td><td>Under 80°F (minimal thermal load)</td><td>140°F–200°F cyclone drying</td></tr>
+            <tr><td><strong>Typical Acemannan Size</strong></td><td>High-molecular-weight (1,000+ kDa)</td><td>Fragmented (&lt;50–100 kDa)</td></tr>
+            <tr><td><strong>First INCI Ingredient</strong></td><td>Aloe Barbadensis Leaf Juice</td><td>Aqua / Water (followed by powder)</td></tr>
+            <tr><td><strong>Opened Shelf Life</strong></td><td>6–12 months (chilled recommended)</td><td>2–3 years at room temperature</td></tr>
+            <tr><td><strong>Primary Use Case</strong></td><td>Post-sun, compromised barrier, scalp care</td><td>Basic cosmetic base hydration</td></tr>
+          </tbody>
+        </table>
       </section>
     `,
     scientificCitations: [
@@ -112,6 +122,7 @@ export const AUDITS_FORMULATIONS_ARTICLES: Article[] = [
           <li><strong>Methylparaben & Propylparaben:</strong> Endocrine-disrupting synthetic esters that mimic estrogens.</li>
           <li><strong>Methylisothiazolinone (MIT):</strong> A potent sensitizer banned in leave-on cosmetics in the European Union.</li>
         </ul>
+        <p><strong>Quick Buyer Audit:</strong> Always pair a gentle preservative check with the finished product's pH window and packaging type. Food-grade organic acid salts (potassium sorbate and sodium benzoate) require an acidic formula (below pH 5.0) to remain active against mold and bacteria. If a product promises zero preservatives in a high-water bottle without airless packaging or refrigeration guidance, treat it as a microbial safety risk rather than a clean upgrade.</p>
       </section>
     `,
     scientificCitations: [
@@ -249,6 +260,11 @@ export const AUDITS_FORMULATIONS_ARTICLES: Article[] = [
       <section id="how-to-verify-authentic-certification">
         <h2>How to Audit and Verify Certified Brands Online</h2>
         <p>Rogue brands frequently print fake or expired IASC logos on bottles. Verify certifications directly through the publicly searchable IASC Certified Facilities and Products Directory (iasc.org) before purchasing.</p>
+        <ol>
+          <li><strong>Match the Exact Entity:</strong> Confirm the legal brand or parent manufacturer listed on the bottle back matches an active entry in the registry (expired certificates remain common on older retail stock).</li>
+          <li><strong>Check Product vs. Raw Material Scope:</strong> Some brands buy certified raw aloe concentrate but dilute or heavily alter the finished formula; verify whether the finished SKU itself carries certification.</li>
+          <li><strong>Pair with Recent COA Checks:</strong> For ingestible juices, look for brands willing to share batch-specific aloin HPLC results (&lt;10 ppm, ideally &lt;1 ppm) and total solids data.</li>
+        </ol>
       </section>
     `,
     scientificCitations: [
@@ -310,6 +326,17 @@ export const AUDITS_FORMULATIONS_ARTICLES: Article[] = [
       <section id="skin-feel-flaking-and-pore-clogging">
         <h2>Skin Feel, Balling/Pilling & Comedogenicity Audit</h2>
         <p>When layered under sunscreen or makeup, synthetic acrylates frequently "pill" and roll into unsightly little balls. Xanthan-thickened aloe integrates seamlessly into existing skincare routines, offering superior compatibility with facial serums and hydrators.</p>
+        <table>
+          <thead><tr><th>Property</th><th>Bio-Fermented Xanthan Gum</th><th>Synthetic Acrylates / Carbomer</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Origin</strong></td><td>Microbial fermentation of plant sugars</td><td>Petroleum-derived acrylic acid polymer</td></tr>
+            <tr><td><strong>Neutralizer Needed</strong></td><td>None (stable across pH 4–6)</td><td>Triethanolamine (TEA) or NaOH</td></tr>
+            <tr><td><strong>Fungal Acne Safe</strong></td><td>Yes (lipid-free carbohydrate)</td><td>Usually, but neutralizers can irritate</td></tr>
+            <tr><td><strong>Flaking / Pilling</strong></td><td>Minimal at 0.2%–0.4% load</td><td>Common under SPF and silicone primers</td></tr>
+            <tr><td><strong>Biodegradability</strong></td><td>Readily biodegradable</td><td>Poorly biodegradable microplastic film</td></tr>
+          </tbody>
+        </table>
+        <p><strong>Label Check Tip:</strong> Look for <em>Xanthan Gum</em> near the bottom half of the INCI list (indicating a light 0.2%–0.5% rheology load) paired with food-grade acid preservatives rather than triethanolamine.</p>
       </section>
     `,
     scientificCitations: [
@@ -371,6 +398,7 @@ export const AUDITS_FORMULATIONS_ARTICLES: Article[] = [
       <section id="true-thermal-dissipation-alternatives">
         <h2>Safe Cooling Alternatives (Chilled Aloe + Peptides)</h2>
         <p>True thermal dissipation should be physical, not chemical. Store genuine, unadulterated cold-pressed aloe vera gel in your refrigerator (approx. 38°F / 3°C). Applying naturally chilled aloe reduces dermal temperature and calms erythema without lipid-stripping solvent alcohols.</p>
+        <p><strong>Safe After-Sun Label Checklist:</strong> Before applying any gel to UV-stressed skin, confirm the first three ingredients contain zero <em>Alcohol Denat</em>, <em>SD Alcohol 40</em>, <em>Isopropyl Alcohol</em>, synthetic fragrance (<em>Parfum</em>), or anesthetic additives like benzocaine/lidocaine that can mask heat injury or trigger delayed allergic sensitization. Follow chilled aloe with a bland ceramide moisturizer once skin heat subsides to lock water inside repairing keratinocytes.</p>
       </section>
     `,
     scientificCitations: [
@@ -437,6 +465,11 @@ export const AUDITS_FORMULATIONS_ARTICLES: Article[] = [
       <section id="how-to-verify-organic-claims">
         <h2>Verification Checklist: How to Audit an "Organic" Aloe Label</h2>
         <p>Before purchasing, check the back panel for the certifying agent name (e.g., <em>"Certified Organic by Ecocert"</em>, <em>"CCOF"</em>, or <em>"QAI"</em>). Legitimate organic products always identify their certifying body underneath the manufacturer distribution block.</p>
+        <ol>
+          <li><strong>Verify Seal Placement:</strong> Only "100% Organic" and "Organic (95%+)" products may carry the official USDA Organic emblem on the front label.</li>
+          <li><strong>Inspect the Non-Organic 30%:</strong> On "Made with Organic" bottles, scrutinize the remaining ingredients for carbomers, TEA, artificial colors, or synthetic fragrance.</li>
+          <li><strong>Distinguish Organic vs. Cold-Pressed:</strong> Organic farming eliminates synthetic pesticides, while cold-processing protects heat-sensitive acemannan chains—look for both claims verified together.</li>
+        </ol>
       </section>
     `,
     scientificCitations: [

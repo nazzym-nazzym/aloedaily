@@ -8,11 +8,11 @@ export function renderContactPage(): string {
     if (!author) return '';
     return `
       <div style="background: #ffffff; border: 1px solid #e7e5e4; border-radius: 0.75rem; padding: 1.25rem; display: flex; align-items: center; gap: 1rem;">
-        <img src="${author.avatarUrl}" alt="${author.name}" style="width: 3.5rem; height: 3.5rem; border-radius: 9999px; object-fit: cover; border: 2px solid #059669;" />
+        <img src="${author.avatarUrl}" alt="${author.name}" width="56" height="56" loading="lazy" decoding="async" style="width: 3.5rem; height: 3.5rem; border-radius: 9999px; object-fit: cover; border: 2px solid #059669;" />
         <div>
-          <h4 style="margin: 0 0 0.2rem; font-size: 1.05rem; color: #064e3b;">
+          <h3 style="margin: 0 0 0.2rem; font-size: 1.05rem; color: #064e3b;">
             <a href="/authors/${author.id}/" style="color: inherit; text-decoration: none;">${author.name}</a>
-          </h4>
+          </h3>
           <div style="font-size: 0.85rem; color: #57534e;">${author.role}</div>
           <a href="/authors/${author.id}/" style="font-size: 0.8rem; color: #047857; font-weight: 600;">View Profile & Editorial Standards &rarr;</a>
         </div>
@@ -44,7 +44,7 @@ export function renderContactPage(): string {
     <div class="article-container" style="padding: 3.5rem 1.25rem 5rem;">
       <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-bottom: 3rem;">
         <div style="background: #ffffff; border: 1px solid #e7e5e4; border-radius: 1rem; padding: 1.5rem;">
-          <h3 style="font-size: 1.2rem; color: #064e3b; margin-bottom: 0.5rem;">Editorial & Corrections Desk</h3>
+          <h2 style="font-size: 1.2rem; color: #064e3b; margin-bottom: 0.5rem;">Editorial & Corrections Desk</h2>
           <p style="font-size: 0.9rem; color: #57534e; line-height: 1.5; margin-bottom: 1rem;">
             For peer-reviewed literature citations, ingredient audit questions, or factual feedback on clinical protocols.
           </p>
@@ -52,7 +52,7 @@ export function renderContactPage(): string {
         </div>
 
         <div style="background: #ffffff; border: 1px solid #e7e5e4; border-radius: 1rem; padding: 1.5rem;">
-          <h3 style="font-size: 1.2rem; color: #064e3b; margin-bottom: 0.5rem;">Press & Media Relations</h3>
+          <h2 style="font-size: 1.2rem; color: #064e3b; margin-bottom: 0.5rem;">Press & Media Relations</h2>
           <p style="font-size: 0.9rem; color: #57534e; line-height: 1.5; margin-bottom: 1rem;">
             Inquiries regarding botanical research synthesis, aloin toxicology guidelines, or consumer formulation transparency audits.
           </p>
@@ -150,9 +150,9 @@ export function renderContactPage(): string {
       </section>
 
       <section>
-        <h3 style="font-size: 1.35rem; color: #064e3b; margin-bottom: 1rem;">
+        <h2 style="font-size: 1.35rem; color: #064e3b; margin-bottom: 1rem;">
           Editorial & Research Desks Roster
-        </h3>
+        </h2>
         <div style="display: flex; flex-direction: column; gap: 1rem;">
           ${boardHtml}
         </div>

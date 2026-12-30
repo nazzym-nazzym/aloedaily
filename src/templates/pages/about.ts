@@ -13,6 +13,8 @@ export function renderAboutPage(): string {
           <img
             src="${author.avatarUrl}"
             alt="Emblem of ${author.name}, ${author.role}"
+            width="72"
+            height="72"
             loading="lazy"
             decoding="async"
             style="width: 4.5rem; height: 4.5rem; border-radius: 9999px; object-fit: cover; border: 2px solid #059669;"

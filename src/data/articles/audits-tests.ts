@@ -188,6 +188,15 @@ export const AUDITS_TESTS_ARTICLES: Article[] = [
       <section id="how-processing-degrades-molecular-weight">
         <h2>How Heat and Shear Fragment Acemannan Polymers</h2>
         <p>Industrial processing destroys acemannan through two primary stressors: pasteurization temperatures above 175°F (which hydrolyze glycosidic bonds) and high-pressure homogenization (which subjects long polymer strands to intense mechanical shear).</p>
+        <table>
+          <thead><tr><th>Molecular Weight Band</th><th>Typical Source</th><th>Biological Activity Profile</th></tr></thead>
+          <tbody>
+            <tr><td><strong>1,000–2,000 kDa</strong></td><td>Fresh inner fillet / cold-processed juice</td><td>Optimal macrophage binding and barrier support</td></tr>
+            <tr><td><strong>200–800 kDa</strong></td><td>Gently pasteurized commercial liquid</td><td>Moderate humectant and soothing properties</td></tr>
+            <tr><td><strong>&lt;50–100 kDa</strong></td><td>Spray-dried reconstituted powder</td><td>Minimal immunomodulatory activity; mostly hydration</td></tr>
+          </tbody>
+        </table>
+        <p><strong>Why Buyers Should Care:</strong> Two bottles may both claim "100% pure aloe" while sitting on opposite ends of the molecular weight spectrum. Because standard consumer labels do not list dalton weight, verifying cold-processed inner-fillet sourcing, IASC registration, and avoiding high-heat powder bases remains the most practical proxy without paying for lab chromatography.</p>
       </section>
     `,
     scientificCitations: [
@@ -249,6 +258,15 @@ export const AUDITS_TESTS_ARTICLES: Article[] = [
       <section id="thermal-desiccation-oven-dry-mass-test">
         <h2>The Oven Evaporation Method (Dry Solids Gravimetric Test)</h2>
         <p>In quality control laboratories, a 10g liquid sample is desiccated in a vacuum oven at 140°F (60°C) until weight stabilizes. The remaining dry botanical residue must weigh at least 50 mg (0.5% dry matter) to meet IASC standards.</p>
+        <table>
+          <thead><tr><th>Test Reading</th><th>Brix (°Bx)</th><th>Likely Formulation Status</th></tr></thead>
+          <tbody>
+            <tr><td><strong>0.0°–0.3° Brix</strong></td><td>Very Low</td><td>Heavily water-diluted or over-filtered</td></tr>
+            <tr><td><strong>0.6°–1.4° Brix</strong></td><td>Natural Range</td><td>Authentic inner-fillet aloe solids</td></tr>
+            <tr><td><strong>2.5°+ Brix</strong></td><td>Elevated</td><td>Added sugars, glycerin, maltodextrin, or heavy thickeners</td></tr>
+          </tbody>
+        </table>
+        <p>Note that humectants such as glycerin or propanediol raise refractive index artificially; always read the INCI label alongside any home Brix test so added cosmetic solvents are not mistaken for concentrated aloe solids.</p>
       </section>
     `,
     scientificCitations: [
@@ -321,6 +339,11 @@ export const AUDITS_TESTS_ARTICLES: Article[] = [
       <section id="best-storage-practices-to-extend-life">
         <h2>Best Practices to Double Opened Shelf Life</h2>
         <p>Always store commercial bottles in the refrigerator crisper drawer. Never dip unwashed fingers directly into wide-mouth jars; use a clean cosmetic spatula or pump dispenser to avoid introducing bacteria.</p>
+        <ol>
+          <li><strong>Mark the Opening Date:</strong> Write the date you broke the foil seal on the bottle with a permanent marker so you never rely on memory.</li>
+          <li><strong>Avoid Steam &amp; Direct Sun:</strong> Keep aloe outside hot shower caddies and away from sunny bathroom windowsills where temperature swings accelerate breakdown.</li>
+          <li><strong>When in Doubt, Discard:</strong> Even subtle cloudiness, fizzing bubbles, or sour smells indicate active fermentation—never attempt to "skim off" surface mold and reuse the remainder.</li>
+        </ol>
       </section>
     `,
     scientificCitations: [
@@ -386,6 +409,7 @@ export const AUDITS_TESTS_ARTICLES: Article[] = [
           <li><strong>Acceptable:</strong> Opaque solid white squeeze tubes that block 100% of visible light.</li>
           <li><strong>Fail:</strong> Transparent clear plastic bottles or open wide-mouth tubs.</li>
         </ul>
+        <p><strong>Practical Transition Tip:</strong> If your favorite pure cold-pressed gel ships in a clear PET bottle (common for larger value sizes), decant a 2-week working portion into a sanitized amber glass dropper or pump bottle stored in the refrigerator. Reseal the main container tightly in a cool, dark cabinet to dramatically slow light- and oxygen-driven oxidation.</p>
       </section>
     `,
     scientificCitations: [
@@ -451,6 +475,15 @@ export const AUDITS_TESTS_ARTICLES: Article[] = [
       <section id="how-to-audit-coloration-on-store-shelves">
         <h2>The Shelf Test: Auditing Aloe Coloration in 5 Seconds</h2>
         <p>Never purchase green-tinted aloe vera gel. High-purity botanical aloe is always transparent, translucent, or slightly golden amber if unbleached organic fillets were processed.</p>
+        <table>
+          <thead><tr><th>Observed Gel Color</th><th>Likely Cause</th><th>Verdict</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Crystal Clear / Opalescent</strong></td><td>Pure inner fillet with clean stabilizers</td><td>Pass — inspect INCI for carbomers</td></tr>
+            <tr><td><strong>Faint Straw / Pale Amber</strong></td><td>Natural unbleached organic aloe trace oxidation</td><td>Normal if fresh-smelling</td></tr>
+            <tr><td><strong>Bright Emerald / Neon Green</strong></td><td>FD&amp;C Yellow #5 and Blue #1 synthetic dyes</td><td>Avoid on face &amp; sunburns</td></tr>
+            <tr><td><strong>Murky Brown / Pinkish</strong></td><td>Aged or oxidized gel breaking down</td><td>Do not apply; likely expired</td></tr>
+          </tbody>
+        </table>
       </section>
     `,
     scientificCitations: [

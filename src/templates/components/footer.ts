@@ -2,16 +2,34 @@ import { FOOTER_NAV } from '../../config/navigation';
 import { SITE_CONFIG } from '../../config/site';
 
 export function renderFooter(lang: 'en' | 'es' = 'en'): string {
+  const isEs = lang === 'es';
+  const esPillarLabels: Record<string, string> = {
+    '/skincare/': 'Cuidado Facial',
+    '/hair-care/': 'Cabello y Cuero Cabelludo',
+    '/health/': 'Salud y Jugo',
+    '/cultivation/': 'Cuidado de la Planta',
+    '/audits/': 'Auditorías de Pureza',
+  };
   const pillarsHtml = FOOTER_NAV.pillars.map(
-    (item) => `<li><a href="${item.href}">${item.label}</a></li>`
+    (item) => `<li><a href="${item.href}">${isEs ? (esPillarLabels[item.href] || item.label) : item.label}</a></li>`
   ).join('');
 
   const toolsHtml = FOOTER_NAV.tools.map(
     (item) => `<li><a href="${item.href}">${item.label}</a></li>`
   ).join('');
 
+  const esCompanyLabels: Record<string, string> = {
+    '/about/': 'Acerca de AloeDaily',
+    '/contact/': 'Contacto Editorial y Prensa',
+    '/editorial-policy/': 'Política Editorial',
+    '/review-board/': 'Comité de Revisión',
+    '/audits/': 'Estándares de Pureza',
+    '/privacy/': 'Política de Privacidad',
+    '/terms/': 'Términos de Servicio',
+    '/feed.xml': 'Feed RSS',
+  };
   const companyHtml = FOOTER_NAV.company.map(
-    (item) => `<li><a href="${item.href}">${item.label}</a></li>`
+    (item) => `<li><a href="${item.href}">${isEs ? (esCompanyLabels[item.href] || item.label) : item.label}</a></li>`
   ).join('');
 
   return `
@@ -24,29 +42,29 @@ export function renderFooter(lang: 'en' | 'es' = 'en'): string {
               <span style="font-size: 1.4rem; font-weight: 800; color: #fff;">AloeDaily</span>
             </div>
             <p style="font-size: 0.875rem; color: #a7f3d0; line-height: 1.6; margin-bottom: 1.25rem;">
-              The definitive daily authority for botanical skincare protocols, pure aloe vera applications, aloin safety, cultivation, and independent retail product purity audits.
+              ${isEs ? 'La autoridad científica diaria sobre la sábila (aloe vera), eliminación segura de aloína, cultivo y auditorías de pureza comercial.' : 'The definitive daily authority for botanical skincare protocols, pure aloe vera applications, aloin safety, cultivation, and independent retail product purity audits.'}
             </p>
             <div style="font-size: 0.8rem; color: #6ee7b7; border-left: 2px solid #059669; padding-left: 0.75rem;">
-              Vetted by Dedicated Botanical Science & Horticultural Research Desks.
+              ${isEs ? 'Verificado por Mesas de Ciencia Botánica y Horticultura.' : 'Vetted by Dedicated Botanical Science & Horticultural Research Desks.'}
             </div>
           </div>
 
-          <nav aria-label="Footer Verticals Navigation">
-            <h4 style="color: #fff; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 1rem;">Core Verticals</h4>
+          <nav aria-label="${isEs ? 'Navegación de secciones principales' : 'Footer Verticals Navigation'}">
+            <h2 style="color: #fff; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 1rem;">${isEs ? 'Secciones' : 'Core Verticals'}</h2>
             <ul style="list-style: none; font-size: 0.875rem; display: flex; flex-direction: column; gap: 0.6rem;">
               ${pillarsHtml}
             </ul>
           </nav>
 
-          <nav aria-label="Footer Utilities Navigation">
-            <h4 style="color: #fff; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 1rem;">Interactive Utilities</h4>
+          <nav aria-label="${isEs ? 'Herramientas interactivas' : 'Footer Utilities Navigation'}">
+            <h2 style="color: #fff; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 1rem;">${isEs ? 'Herramientas' : 'Interactive Utilities'}</h2>
             <ul style="list-style: none; font-size: 0.875rem; display: flex; flex-direction: column; gap: 0.6rem;">
               ${toolsHtml}
             </ul>
           </nav>
 
-          <nav aria-label="Footer Company & Legal Navigation">
-            <h4 style="color: #fff; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 1rem;">Standards & Contact</h4>
+          <nav aria-label="${isEs ? 'Estándares y contacto' : 'Footer Company & Legal Navigation'}">
+            <h2 style="color: #fff; font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 1rem;">${isEs ? 'Estándares y Contacto' : 'Standards & Contact'}</h2>
             <ul style="list-style: none; font-size: 0.875rem; display: flex; flex-direction: column; gap: 0.6rem;">
               ${companyHtml}
             </ul>

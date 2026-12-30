@@ -448,7 +448,9 @@ export const CULTIVATION_RECOVERY_ARTICLES: Article[] = [
         <p>Always repot into our recommended <a href="/cultivation/best-soil-mix-for-aloe-vera-drainage-formula/">gritty 3:2:1 mineral succulent soil</a> consisting of pumice, coarse granite grit, and organic matter, housed within a porous unglazed terracotta container.</p>
       </section>
     `,
-    scientificCitations: [],
+    scientificCitations: [
+      CLINICAL_STUDIES['botanical-cam-winter-2008'],
+    ],
     howToSteps: [
       {
         name: 'Step 1: Unpot & Inspect the Root Architecture',

@@ -12,6 +12,8 @@ export function renderReviewBoardPage(): string {
           <img
             src="${author.avatarUrl}"
             alt="Emblem of ${author.name}"
+            width="80"
+            height="80"
             loading="lazy"
             decoding="async"
             style="width: 5rem; height: 5rem; border-radius: 9999px; object-fit: cover; border: 2px solid #059669; padding: 2px;"
@@ -74,17 +76,17 @@ export function renderReviewBoardPage(): string {
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; margin: 1.5rem 0;">
           <div style="background: #ffffff; border: 1px solid #e7e5e4; border-radius: 0.75rem; padding: 1.25rem;">
             <div style="font-size: 1.2rem; margin-bottom: 0.4rem;">🔬</div>
-            <h4 style="font-size: 1.05rem; color: #064e3b; margin: 0 0 0.35rem;">Toxicological Safety</h4>
+            <h3 style="font-size: 1.05rem; color: #064e3b; margin: 0 0 0.35rem;">Toxicological Safety</h3>
             <p style="font-size: 0.875rem; color: #57534e; margin: 0; line-height: 1.5;">Verification of aloin anthraquinone limits (&lt;10 ppm IASC oral standard), hepatotoxicity contraindications, and electrolyte interactions.</p>
           </div>
           <div style="background: #ffffff; border: 1px solid #e7e5e4; border-radius: 0.75rem; padding: 1.25rem;">
             <div style="font-size: 1.2rem; margin-bottom: 0.4rem;">🧪</div>
-            <h4 style="font-size: 1.05rem; color: #064e3b; margin: 0 0 0.35rem;">Dermatological Evidence</h4>
+            <h3 style="font-size: 1.05rem; color: #064e3b; margin: 0 0 0.35rem;">Dermatological Evidence</h3>
             <p style="font-size: 0.875rem; color: #57534e; margin: 0; line-height: 1.5;">Evaluation of stratum corneum barrier repair, humectant acemannan mechanics, trans-epidermal water loss (TEWL), and fungal acne safety.</p>
           </div>
           <div style="background: #ffffff; border: 1px solid #e7e5e4; border-radius: 0.75rem; padding: 1.25rem;">
             <div style="font-size: 1.2rem; margin-bottom: 0.4rem;">🌱</div>
-            <h4 style="font-size: 1.05rem; color: #064e3b; margin: 0 0 0.35rem;">Botanical Horticulture</h4>
+            <h3 style="font-size: 1.05rem; color: #064e3b; margin: 0 0 0.35rem;">Botanical Horticulture</h3>
             <p style="font-size: 0.875rem; color: #57534e; margin: 0; line-height: 1.5;">Arid xerophyte soil kinetics, fungal pathogen prevention (<em>Pythium</em> and <em>Phytophthora</em>), and sustainable harvest protocols.</p>
           </div>
         </div>

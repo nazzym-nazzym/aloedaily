@@ -85,8 +85,8 @@ export function checkRedirects(url: URL): RedirectCheckResult {
     };
   }
 
-  // 2. Canonical hostname normalization: www.aloedaily.com -> aloedaily.com
-  if (url.hostname.startsWith('www.')) {
+  // 2. Canonical protocol & hostname normalization: http:// or www. -> https://aloedaily.com (single 301 hop)
+  if (url.protocol === 'http:' || url.hostname.startsWith('www.')) {
     const canonicalHostname = url.hostname.replace(/^www\./, '');
     return {
       isRedirect: true,

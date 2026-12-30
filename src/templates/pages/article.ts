@@ -30,10 +30,16 @@ function formatDate(dateStr: string): string {
   return dateStr;
 }
 
-export function renderArticlePage(article: Article): string {
+export function renderArticlePage(article: Article, lang: 'en' | 'es' = 'en'): string {
+  const isEs = lang === 'es';
   const author = AUTHORS[article.authorId];
   const reviewer = article.reviewedById ? AUTHORS[article.reviewedById] : undefined;
   const pillar = PILLARS[article.pillar];
+  const homeHref = isEs ? '/es/' : '/';
+  const homeLabel = isEs ? 'Inicio' : 'Home';
+  const hubHref = isEs ? '/es/' : `/${pillar.slug}/`;
+  const hubLabel = isEs ? 'Guía de Sábila' : pillar.shortTitle;
+  const dateLocale = isEs ? 'es-ES' : 'en-US';
 
   // Table of Contents
   const tocHtml = article.tableOfContents.map(
@@ -47,7 +53,7 @@ export function renderArticlePage(article: Article): string {
       <div style="background: #ffffff; border: 1px solid #e7e5e4; border-radius: 0.85rem; padding: 1.25rem; margin-bottom: 1rem;">
         <div style="display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.4rem;">
           <span style="display: inline-flex; align-items: center; justify-content: center; width: 1.75rem; height: 1.75rem; border-radius: 9999px; background: #064e3b; color: #fff; font-size: 0.8rem; font-weight: 700;">${idx + 1}</span>
-          <h4 style="font-size: 1.1rem; color: #064e3b; margin: 0;">${step.name}</h4>
+          <h3 style="font-size: 1.1rem; color: #064e3b; margin: 0;">${step.name}</h3>
         </div>
         <p style="font-size: 0.95rem; color: #44403c; line-height: 1.5; margin: 0; padding-left: 2.35rem;">${step.text}</p>
       </div>
@@ -55,7 +61,7 @@ export function renderArticlePage(article: Article): string {
 
     howToHtml = `
       <div style="margin: 2rem 0;">
-        <h3 style="font-size: 1.35rem; color: #064e3b; margin-bottom: 1rem;">Step-by-Step Procedure</h3>
+        <h2 style="font-size: 1.35rem; color: #064e3b; margin-bottom: 1rem;">${isEs ? 'Procedimiento Paso a Paso' : 'Step-by-Step Procedure'}</h2>
         ${stepsList}
       </div>
     `;
@@ -78,7 +84,7 @@ export function renderArticlePage(article: Article): string {
         <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.25rem;">
           <div>
             <span style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: #059669; letter-spacing: 0.05em;">The AloeDaily Purity Scorecard</span>
-            <h3 style="font-size: 1.6rem; color: #064e3b; margin-top: 0.25rem;">${sc.productName}</h3>
+            <h2 style="font-size: 1.6rem; color: #064e3b; margin-top: 0.25rem;">${sc.productName}</h2>
             <div style="font-size: 0.95rem; color: #57534e;">Brand: <strong>${sc.brandName}</strong></div>
           </div>
           <div style="text-align: center; background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 1rem; padding: 0.75rem 1.25rem;">
@@ -176,7 +182,7 @@ export function renderArticlePage(article: Article): string {
     if (firstRel) {
       midArticleCalloutHtml = `
         <div style="background: #f0fdf4; border-left: 4px solid #059669; padding: 1.15rem 1.25rem; margin: 2rem 0; border-radius: 0 0.75rem 0.75rem 0; box-shadow: 0 2px 4px rgba(0,0,0,0.02);">
-          <div style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: #059669; letter-spacing: 0.05em; margin-bottom: 0.25rem;">Recommended Companion Protocol</div>
+          <div style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: #059669; letter-spacing: 0.05em; margin-bottom: 0.25rem;">${isEs ? 'Protocolo Complementario Recomendado' : 'Recommended Companion Protocol'}</div>
           <a href="/${firstRel.pillar}/${firstRel.slug}/" style="font-size: 1.05rem; font-weight: 700; color: #064e3b; text-decoration: none; display: block; margin-bottom: 0.25rem;">
             ${firstRel.title} &rarr;
           </a>
@@ -192,8 +198,8 @@ export function renderArticlePage(article: Article): string {
     return `
       <a href="/${rel.pillar}/${rel.slug}/" class="card">
         <span class="badge-pill" style="font-size: 0.65rem; width: fit-content; margin-bottom: 0.4rem;">${rel.pillar}</span>
-        <h4 style="font-size: 1rem; color: #064e3b; margin-bottom: 0.25rem;">${rel.title}</h4>
-        <span style="font-size: 0.8rem; color: #047857; font-weight: 600; margin-top: auto;">Read Guide &rarr;</span>
+        <h3 style="font-size: 1rem; color: #064e3b; margin-bottom: 0.25rem;">${rel.title}</h3>
+        <span style="font-size: 0.8rem; color: #047857; font-weight: 600; margin-top: auto;">${isEs ? 'Leer Guía &rarr;' : 'Read Guide &rarr;'}</span>
       </a>
     `;
   }).join('');
@@ -203,11 +209,11 @@ export function renderArticlePage(article: Article): string {
   return `
     <article class="article-container" style="padding: 2.5rem 1.25rem 5rem;">
       <!-- Semantic Accessible Breadcrumbs -->
-      <nav aria-label="Breadcrumb" style="margin-bottom: 1.25rem;">
+      <nav aria-label="${isEs ? 'Ruta de navegación' : 'Breadcrumb'}" style="margin-bottom: 1.25rem;">
         <ol style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; list-style: none; padding: 0; margin: 0; font-size: 0.85rem; color: #78716c;">
-          <li><a href="/" style="color: #047857;">Home</a></li>
+          <li><a href="${homeHref}" style="color: #047857;">${homeLabel}</a></li>
           <li aria-hidden="true">&rsaquo;</li>
-          <li><a href="/${pillar.slug}/" style="color: #047857;">${pillar.shortTitle}</a></li>
+          <li><a href="${hubHref}" style="color: #047857;">${hubLabel}</a></li>
           <li aria-hidden="true">&rsaquo;</li>
           <li aria-current="page" style="color: #44403c; font-weight: 600;">${article.title}</li>
         </ol>
@@ -217,7 +223,7 @@ export function renderArticlePage(article: Article): string {
       <div style="display: flex; align-items: center; gap: 0.6rem; margin-bottom: 0.75rem;">
         <span class="badge-pill">${article.pillar}</span>
         ${article.badge ? `<span style="font-size: 0.75rem; font-weight: 700; color: #0369a1; background: #e0f2fe; padding: 0.25rem 0.65rem; border-radius: 9999px;">${article.badge}</span>` : ''}
-        <span style="font-size: 0.8rem; color: #78716c; margin-left: auto;">${estimatedReadTime} min read</span>
+        <span style="font-size: 0.8rem; color: #78716c; margin-left: auto;">${estimatedReadTime} ${isEs ? 'min de lectura' : 'min read'}</span>
       </div>
 
       <h1 style="font-size: clamp(2rem, 4vw, 2.75rem); color: #064e3b; line-height: 1.2; margin-bottom: 1.25rem;">
@@ -239,27 +245,27 @@ export function renderArticlePage(article: Article): string {
       <!-- Author & Reviewer Metadata with Structured Profiles -->
       <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding-bottom: 1.5rem; border-bottom: 1px solid #e7e5e4; margin-bottom: 1.75rem; font-size: 0.875rem; color: #57534e;">
         <div>
-          Authored by ${author ? `<a href="/authors/${author.id}/" style="color: #064e3b; font-weight: 700; text-decoration: underline;">${author.name}</a>` : '<strong>AloeDaily Editorial Team</strong>'}
-          &bull; Published <time datetime="${article.publishedAt}">${formatDate(article.publishedAt)}</time>
-          &bull; Updated <time datetime="${article.updatedAt}">${formatDate(article.updatedAt)}</time>
+          ${isEs ? 'Escrito por' : 'Authored by'} ${author ? `<a href="/authors/${author.id}/" style="color: #064e3b; font-weight: 700; text-decoration: underline;">${author.name}</a>` : `<strong>${isEs ? 'Equipo Editorial AloeDaily' : 'AloeDaily Editorial Team'}</strong>`}
+          &bull; ${isEs ? 'Publicado' : 'Published'} <time datetime="${article.publishedAt}">${formatDate(article.publishedAt)}</time>
+          &bull; ${isEs ? 'Actualizado' : 'Updated'} <time datetime="${article.updatedAt}">${formatDate(article.updatedAt)}</time>
         </div>
         ${reviewer ? `
           <a href="/authors/${reviewer.id}/" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem; background: #ecfdf5; border: 1px solid #a7f3d0; padding: 0.35rem 0.75rem; border-radius: 9999px; color: #065f46; font-weight: 600; font-size: 0.8rem;">
-            <span>🛡️ ${reviewer.isMedicalReviewer ? 'Scientifically Vetted by ' : 'Vetted by '}${reviewer.name}</span>
+            <span>🛡️ ${isEs ? 'Revisado por ' : (reviewer.isMedicalReviewer ? 'Scientifically Vetted by ' : 'Vetted by ')}${reviewer.name}</span>
           </a>
         ` : ''}
       </div>
 
       <!-- Pillar Authority Hub Context -->
       <div style="margin-top: -0.75rem; margin-bottom: 1.5rem; font-size: 0.85rem; color: #065f46; background: #ecfdf5; padding: 0.5rem 0.85rem; border-radius: 0.5rem; border: 1px solid #a7f3d0; display: inline-flex; align-items: center; gap: 0.4rem;">
-        <span>🌿 Master Hub:</span>
-        <span>Part of our <a href="/${pillar.slug}/" style="color: #047857; font-weight: 700; text-decoration: underline;">${pillar.title} Guide</a></span>
+        <span>🌿 ${isEs ? 'Centro Principal:' : 'Master Hub:'}</span>
+        <span>${isEs ? `Parte de nuestra <a href="${hubHref}" style="color: #047857; font-weight: 700; text-decoration: underline;">Guía de Sábila en Español</a>` : `Part of our <a href="/${pillar.slug}/" style="color: #047857; font-weight: 700; text-decoration: underline;">${pillar.title} Guide</a>`}</span>
       </div>
 
       <!-- GEO / AI Direct Answer Box -->
       <div class="direct-answer-box">
         <div style="display: flex; align-items: center; gap: 0.4rem; font-size: 0.8rem; font-weight: 800; text-transform: uppercase; color: #059669; letter-spacing: 0.05em; margin-bottom: 0.4rem;">
-          <span>⚡</span> <span>Quick Answer & Key Finding</span>
+          <span>⚡</span> <span>${isEs ? 'Respuesta Rápida y Hallazgo Clave' : 'Quick Answer & Key Finding'}</span>
         </div>
         <p style="font-size: 1.05rem; font-weight: 500; color: #064e3b; line-height: 1.6; margin: 0;">
           ${article.directAnswer}
@@ -268,7 +274,7 @@ export function renderArticlePage(article: Article): string {
 
       <!-- Table of Contents -->
       <div style="background: #fafaf9; border: 1px solid #e7e5e4; border-radius: 0.85rem; padding: 1.25rem 1.5rem; margin: 2rem 0;">
-        <h3 style="font-size: 1.05rem; color: #064e3b; margin-bottom: 0.75rem;">Contents in this Protocol</h3>
+        <h2 style="font-size: 1.05rem; color: #064e3b; margin-bottom: 0.75rem;">${isEs ? 'Contenido de este Protocolo' : 'Contents in this Protocol'}</h2>
         <ol style="list-style-position: inside; padding: 0; margin: 0;">
           ${tocHtml}
         </ol>
@@ -294,12 +300,12 @@ export function renderArticlePage(article: Article): string {
       <!-- Reviewer E-E-A-T Card -->
       ${reviewer ? `
         <div class="reviewer-card">
-          <img src="${reviewer.avatarUrl}" alt="${reviewer.name}" class="reviewer-avatar" loading="lazy" decoding="async" />
+          <img src="${reviewer.avatarUrl}" alt="${reviewer.name}" class="reviewer-avatar" width="56" height="56" loading="lazy" decoding="async" />
           <div>
             <div style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: #059669;">${reviewer.isMedicalReviewer ? 'Scientific & Clinical Reviewer' : 'Specialist Editorial Desk'}</div>
-            <h4 style="font-size: 1.15rem; color: #064e3b; margin: 0.15rem 0 0.25rem;">
+            <h3 style="font-size: 1.15rem; color: #064e3b; margin: 0.15rem 0 0.25rem;">
               <a href="/authors/${reviewer.id}/" style="color: inherit; text-decoration: none;">${reviewer.name}</a>
-            </h4>
+            </h3>
             <div style="font-size: 0.85rem; color: #57534e; margin-bottom: 0.35rem;">${reviewer.role} &bull; ${reviewer.organization}</div>
             <p style="font-size: 0.8rem; color: #78716c; margin: 0 0 0.4rem; line-height: 1.4;">${reviewer.bio}</p>
             <a href="/authors/${reviewer.id}/" style="font-size: 0.8rem; color: #047857; font-weight: 700;">View Verified Reviewer Profile &rarr;</a>
@@ -309,9 +315,9 @@ export function renderArticlePage(article: Article): string {
 
       <!-- FAQ Section -->
       ${article.faqs.length > 0 ? `
-        <section id="faqs" style="margin-top: 3.5rem;">
+        <section id="${isEs ? 'preguntas-frecuentes' : 'faqs'}" style="margin-top: 3.5rem;">
           <h2 style="font-size: 1.65rem; color: #064e3b; margin-bottom: 1.25rem; border-bottom: 1px solid #e7e5e4; padding-bottom: 0.5rem;">
-            Frequently Asked Questions
+            ${isEs ? 'Preguntas Frecuentes' : 'Frequently Asked Questions'}
           </h2>
           ${faqsHtml}
         </section>
@@ -320,7 +326,7 @@ export function renderArticlePage(article: Article): string {
       <!-- Clinical Studies Footnote Citations -->
       ${validCitations.length > 0 ? `
         <section id="clinical-evidence" style="margin-top: 3rem; background: #fafaf9; border-top: 2px solid #059669; padding: 1.5rem; border-radius: 0 0 0.75rem 0.75rem;">
-          <h3 style="font-size: 1.1rem; color: #064e3b; margin-bottom: 0.75rem;">Primary Peer-Reviewed Sources &amp; Literature</h3>
+          <h2 style="font-size: 1.1rem; color: #064e3b; margin-bottom: 0.75rem;">${isEs ? 'Fuentes Científicas Revisadas por Pares' : 'Primary Peer-Reviewed Sources &amp; Literature'}</h2>
           <ol style="padding-left: 1.25rem; margin: 0;">
             ${citationsHtml}
           </ol>
@@ -330,7 +336,7 @@ export function renderArticlePage(article: Article): string {
       <!-- Lateral Related Articles -->
       ${expandedSlugs.length > 0 ? `
         <section style="margin-top: 4rem; border-top: 1px solid #e7e5e4; padding-top: 2.5rem;">
-          <h3 style="font-size: 1.35rem; color: #064e3b; margin-bottom: 1.25rem;">Related Guides in this Cluster</h3>
+          <h2 style="font-size: 1.35rem; color: #064e3b; margin-bottom: 1.25rem;">${isEs ? 'Guías Relacionadas en este Tema' : 'Related Guides in this Cluster'}</h2>
           <div class="grid-cols-2">
             ${relatedHtml}
           </div>

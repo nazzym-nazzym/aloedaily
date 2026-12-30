@@ -268,6 +268,16 @@ const CORE_SKINCARE_ARTICLES: Article[] = [
         </ul>
         <p>For fungal-acne-prone skin, ensure the formula contains pure aloe barbadensis leaf juice, water, safe thickeners (such as xanthan gum), and clean food-grade preservatives (citric acid, potassium sorbate, sodium benzoate).</p>
       </section>
+
+      <section id="how-to-use-safely">
+        <h2>Incorporating Aloe into a Fungal-Safe Routine</h2>
+        <p>Apply pure, lipid-free aloe vera gel immediately after cleansing onto slightly damp skin to restore hydration without creating an occlusive lipid film. Layer targeted antifungal actives (such as 2% ketoconazole or zinc pyrithione wash) as directed by a dermatologist, using aloe as your soothing step before a fungal-safe moisturizer.</p>
+        <ol>
+          <li><strong>Patch Test First:</strong> Apply a pea-sized drop along the jawline for 48 hours to confirm zero sensitivity to preservatives or trace plant compounds.</li>
+          <li><strong>Thin Watery Layer Only:</strong> Use a thin veil of inner-fillet gel; heavy pooling slows evaporation and can feel tacky under humid conditions.</li>
+          <li><strong>Skip Mixed Creams:</strong> Pair only with oil-free, ester-free humectants or squalane-based barrier sealants confirmed free of C11–C24 fatty acids.</li>
+        </ol>
+      </section>
     `,
     scientificCitations: [
       CLINICAL_STUDIES['seborrheic-dermatitis-vardy-1999'],

@@ -73,7 +73,7 @@ export const CULTIVATION_ENVIRONMENT_ARTICLES: Article[] = [
     relatedSlugs: [
       'grow-lights-for-aloe-vera-ppfd-spectrum-guide',
       'aloe-vera-leaves-turning-brown-sunburn-recovery',
-      'indoor-aloe-vera-care-light-watering-soil'
+      'best-soil-mix-for-aloe-vera-drainage-formula'
     ]
   },
   {
@@ -143,9 +143,9 @@ export const CULTIVATION_ENVIRONMENT_ARTICLES: Article[] = [
       }
     ],
     relatedSlugs: [
-      'aloe-vera-root-rot-symptoms-treatment-guide',
+      'aloe-vera-root-rot-dissection-emergency-repotting',
       'indoor-aloe-vera-sunlight-requirements-lux-levels',
-      'best-pot-type-for-aloe-terra-cotta-vs-plastic'
+      'terracotta-vs-plastic-pots-for-aloe-vera'
     ]
   },
   {
@@ -211,7 +211,7 @@ export const CULTIVATION_ENVIRONMENT_ARTICLES: Article[] = [
     relatedSlugs: [
       'can-aloe-vera-survive-winter-freezing-frost-tolerance',
       'how-often-to-water-aloe-vera-seasonal-schedule',
-      'indoor-aloe-vera-care-light-watering-soil'
+      'best-soil-mix-for-aloe-vera-drainage-formula'
     ]
   },
   {
@@ -282,7 +282,7 @@ export const CULTIVATION_ENVIRONMENT_ARTICLES: Article[] = [
     relatedSlugs: [
       'aloe-vera-winter-dormancy-indoor-care',
       'aloe-vera-leaves-turning-brown-sunburn-recovery',
-      'indoor-aloe-vera-care-light-watering-soil'
+      'best-soil-mix-for-aloe-vera-drainage-formula'
     ]
   },
   {
@@ -352,7 +352,7 @@ export const CULTIVATION_ENVIRONMENT_ARTICLES: Article[] = [
     relatedSlugs: [
       'indoor-aloe-vera-sunlight-requirements-lux-levels',
       'aloe-vera-leaves-turning-brown-sunburn-recovery',
-      'indoor-aloe-vera-care-light-watering-soil'
+      'best-soil-mix-for-aloe-vera-drainage-formula'
     ]
   },
   {
@@ -400,6 +400,7 @@ export const CULTIVATION_ENVIRONMENT_ARTICLES: Article[] = [
       <section id="bathroom-and-kitchen-suitability">
         <h2>Can Aloe Vera Live in Bathrooms or Kitchens?</h2>
         <p>Bathrooms are generally unsuitable environments for aloe vera due to frequent steam surges, high humidity, and poor natural light. If kept in a kitchen, place it near a bright, well-ventilated window far from boiling pots or steaming dishwashers.</p>
+        <p><strong>Simple Microclimate Monitoring:</strong> A compact digital hygrometer/thermometer beside your plant removes guesswork. Aim to keep readings in the 30%–45% relative humidity and 65°F–80°F comfort band year-round; if winter heating pushes room air below 20% humidity, aloe handles it effortlessly without misting—just check soil dryness with a wooden skewer before adjusting irrigation.</p>
       </section>
     `,
     scientificCitations: [
@@ -419,7 +420,7 @@ export const CULTIVATION_ENVIRONMENT_ARTICLES: Article[] = [
     relatedSlugs: [
       'how-often-to-water-aloe-vera-seasonal-schedule',
       'aloe-vera-winter-dormancy-indoor-care',
-      'indoor-aloe-vera-care-light-watering-soil'
+      'best-soil-mix-for-aloe-vera-drainage-formula'
     ]
   },
   {

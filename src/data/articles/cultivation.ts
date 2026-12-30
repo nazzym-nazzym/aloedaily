@@ -1,4 +1,5 @@
 import { Article } from '../types';
+import { CLINICAL_STUDIES } from '../studies';
 import { CULTIVATION_RECOVERY_ARTICLES } from './cultivation-recovery';
 import { CULTIVATION_PROPAGATION_ARTICLES } from './cultivation-propagation';
 import { CULTIVATION_ENVIRONMENT_ARTICLES } from './cultivation-environment';
@@ -51,8 +52,17 @@ const CORE_CULTIVATION_ARTICLES: Article[] = [
         <h2>The 4-Step Surgical Harvest Technique</h2>
         <p>Executing a clean, surgical cut preserves the vascular integrity of the central rosette and minimizes opportunistic fungal inoculation. Always equip yourself with a razor-sharp horticultural knife or utility blade sterilized with 70% isopropyl alcohol—ragged shears crush vascular bundles and delay wound healing. Make a precise incision right at the leaf sheath insertion point, angling slightly away from the central trunk to avoid gouging adjacent tissues. As the outer parenchyma separates, the plant's defensive yellow aloin sap will bead along the perimeter; allow the wound to air dry and suberize in indirect light for 48 hours without irrigation, establishing a tough, callused protective barrier.</p>
       </section>
+
+      <section id="post-cut-care">
+        <h2>Post-Harvest Plant Recovery &amp; Callus Healing</h2>
+        <p>After severing a mature outer leaf, the mother plant immediately diverts metabolic resources toward sealing the exposed vascular tissue. Keep the container in bright, indirect light with steady airflow and withhold all irrigation for 72 hours. During this window, the moist white stub dries, darkens slightly at the outer margin, and hardens into a waterproof suberin callus that blocks fungal and bacterial entry.</p>
+        <p>Avoid misting the rosette or dusting the stump with wet compost; once the stub feels completely papery and dry to the touch, resume your normal seasonal watering schedule. Do not harvest another leaf from the same plant for at least 3 to 4 weeks.</p>
+      </section>
     `,
-    scientificCitations: [],
+    scientificCitations: [
+      CLINICAL_STUDIES['botanical-cam-winter-2008'],
+      CLINICAL_STUDIES['iasc-standards-monograph-2020'],
+    ],
     howToSteps: [
       {
         name: 'Step 1: Sterilize Your Blade with Rubbing Alcohol',
@@ -165,7 +175,9 @@ const CORE_CULTIVATION_ARTICLES: Article[] = [
         <p>Always use an <strong>unglazed terracotta pot</strong> with a generous bottom drainage hole. Terracotta's porous ceramic walls facilitate radial moisture evaporation, preventing water stagnation in the root zone.</p>
       </section>
     `,
-    scientificCitations: [],
+    scientificCitations: [
+      CLINICAL_STUDIES['botanical-cam-winter-2008'],
+    ],
     howToSteps: [
       {
         name: 'Step 1: Unpot Immediately & Shake Free Soil',
