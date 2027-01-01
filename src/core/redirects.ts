@@ -51,8 +51,13 @@ const LEGACY_URL_REDIRECTS: Record<string, string> = {
   '/lab-standards/': '/audits/',
   '/lab-purity-standards': '/audits/',
   '/lab-purity-standards/': '/audits/',
-  '/medical-board': '/review-board/',
-  '/medical-board/': '/review-board/',
+  '/medical-board': '/author',
+  '/medical-board/': '/author',
+  '/review-board': '/author',
+  '/review-board/': '/author',
+  '/author/': '/author',
+  '/authors': '/author',
+  '/authors/': '/author',
   // High-volume short keyword query redirects
   '/skincare/aloe-vera-for-eczema': '/skincare/aloe-vera-eczema-flareup-relief/',
   '/skincare/aloe-vera-for-eczema/': '/skincare/aloe-vera-eczema-flareup-relief/',
@@ -76,12 +81,22 @@ export function checkRedirects(url: URL): RedirectCheckResult {
     }
   }
 
-  // 1b. Check for legacy 301 URL redirects (crawled/migrated URLs)
+  // 1b. Check for legacy 301 URL redirects (crawled/migrated URLs) — single 301 hop to canonical HTTPS non-www
   if (LEGACY_URL_REDIRECTS[pathname]) {
+    const canonicalOrigin = `https://${url.hostname.replace(/^www\./, '')}`;
     return {
       isRedirect: true,
       status: 301,
-      location: `${url.origin}${LEGACY_URL_REDIRECTS[pathname]}`,
+      location: `${canonicalOrigin}${LEGACY_URL_REDIRECTS[pathname]}`,
+    };
+  }
+
+  // 1c. Legacy /authors/* profile URLs consolidate cleanly to canonical /author (single 301 hop)
+  if (/^\/authors\/[^/]+\/?$/i.test(pathname)) {
+    return {
+      isRedirect: true,
+      status: 301,
+      location: `https://${url.hostname.replace(/^www\./, '')}/author`,
     };
   }
 
@@ -105,9 +120,10 @@ export function checkRedirects(url: URL): RedirectCheckResult {
   }
 
   // 4. Trailing slash normalization for content directories
-  // (Exempt: root, files with extensions, /api/ endpoints, and /out/ redirects)
+  // (Exempt: root, exact /author, files with extensions, /api/ endpoints, and /out/ redirects)
   if (
     pathname !== '/' &&
+    pathname !== '/author' &&
     !pathname.endsWith('/') &&
     !pathname.includes('.') &&
     !pathname.startsWith('/api') &&

@@ -35,10 +35,10 @@ export function renderSpanishHomePage(): string {
         </div>
 
         <h1 style="font-size: clamp(2rem, 4.5vw, 3.25rem); color: #064e3b; line-height: 1.15; margin-bottom: 1rem; max-width: 900px;">
-          Ciencia Botánica de la Sábila: Protocolos Clínicos, Cultivo y Pureza
+          Guías Educativas de Sábila: Literatura, Cultivo y Auditorías INCI
         </h1>
         <p style="font-size: 1.2rem; color: #44403c; max-width: 820px; line-height: 1.6; margin-bottom: 2rem;">
-          Bienvenido a <strong>AloeDaily en Español</strong>. Nuestra misión es combatir la desinformación comercial con investigación médica revisada por pares sobre <em>Aloe barbadensis Miller</em> (sábila), seguridad de la aloína, dermatología natural y horticultura de suculentas.
+          Bienvenido a <strong>AloeDaily en Español</strong>. Publicación educativa no médica dedicada a sintetizar literatura revisada por pares sobre <em>Aloe barbadensis Miller</em> (sábila), manejo seguro de la aloína, horticultura doméstica y análisis de etiquetas INCI.
         </p>
 
         <!-- 5 Pillar Jump Grid -->
@@ -88,7 +88,7 @@ export function renderSpanishHomePage(): string {
         </p>
         <div style="font-size: 0.85rem; color: #047857; display: flex; gap: 1.5rem; flex-wrap: wrap;">
           <a href="/editorial-policy/" style="color: inherit; font-weight: 700; text-decoration: underline;">Política Editorial &rarr;</a>
-          <a href="/review-board/" style="color: inherit; font-weight: 700; text-decoration: underline;">Consejo de Revisión Científica &rarr;</a>
+          <a href="/author" style="color: inherit; font-weight: 700; text-decoration: underline;">Estándares Editoriales y Perfil &rarr;</a>
           <a href="/contact/" style="color: inherit; font-weight: 700; text-decoration: underline;">Contacto Editorial &rarr;</a>
         </div>
       </div>

@@ -5,7 +5,7 @@ export const AUDITS_TESTS_ARTICLES: Article[] = [
   {
     slug: 'kitchen-iodine-starch-purity-test-aloe-gel',
     pillar: 'audits',
-    title: 'The Kitchen Iodine Starch Purity Test: Step-by-Step Lab Protocol',
+    title: 'The Kitchen Iodine Starch Purity Test: DIY Screening Guide',
     metaTitle: 'Kitchen Iodine Test for Aloe Vera Purity: Spot Starch Adulteration',
     metaDescription: 'Test your aloe vera gel at home in 2 minutes using standard povidone-iodine. Detect cheap corn starch fillers and measure antioxidant reduction capacity.',
     publishedAt: '2025-02-08',
@@ -95,7 +95,7 @@ export const AUDITS_TESTS_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
-    badge: 'Lab Audit',
+    badge: 'INCI Audit',
     directAnswer: 'The human epidermal acid mantle maintains an optimal physiological pH between 4.5 and 5.5. Raw aloe vera naturally registers an acidic pH of 4.2 to 4.8. However, drugstore aloe gels neutralized with triethanolamine often spike to alkaline levels (pH 6.8–7.5), disrupting skin lipids and promoting acne.',
     tableOfContents: [
       { id: 'why-skin-ph-matters', title: 'The Acid Mantle: Why Your Skin Requires Low pH', level: 2 },
@@ -230,7 +230,7 @@ export const AUDITS_TESTS_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
-    badge: 'Lab Protocol',
+    badge: 'DIY Guide',
     directAnswer: 'Pure aloe vera leaf juice naturally contains 0.5% to 1.2% total dissolved solids (TDS), registering a Brix reading between 0.6° and 1.4° Brix on a precision optical refractometer. Products diluted with tap water register near 0.0° Brix, while those with added sugar thickeners spike unnaturally above 3.0° Brix.',
     tableOfContents: [
       { id: 'the-solids-paradox-of-aloe-vera', title: 'The Solids Paradox: Why Aloe is 99% Water to Begin With', level: 2 },

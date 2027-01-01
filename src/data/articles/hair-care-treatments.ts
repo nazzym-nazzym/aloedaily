@@ -13,7 +13,7 @@ export const HAIR_CARE_TREATMENTS_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Botanical Guide',
     directAnswer: 'Yes, using pure aloe vera gel as a pre-shampoo treatment ("pre-poo") is one of the most effective methods to prevent hygral fatigue and wash-day breakage. Repeated rapid swelling and contracting of hair fibers during washing damages the cell membrane complex. Applying aloe vera before cleansing coats cuticles in an enzymatic, hydrating buffer that detangles knots and softens sebum buildup.',
     tableOfContents: [
       { id: 'hygral-fatigue-science', title: 'The Science of Hygral Fatigue & Wash-Day Trauma', level: 2 },
@@ -388,7 +388,7 @@ export const HAIR_CARE_TREATMENTS_ARTICLES: Article[] = [
     readTimeMinutes: 6,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Botanical Guide',
     directAnswer: 'Yes, leaving pure aloe vera gel on your hair and scalp overnight is safe, hydrating, and beneficial for most hair types. During nocturnal hours, proteolytic enzymes gently break down dead scalp skin cells and sebum plugs without friction. However, you must ensure the aloe has dried into a non-sticky layer before sleeping, and avoid wrapping wet hair tightly in plastic overnight, which can create a fungal breeding ground.',
     tableOfContents: [
       { id: 'nocturnal-scalp-physiology', title: 'Nocturnal Scalp Physiology & Enzymatic Uptake', level: 2 },

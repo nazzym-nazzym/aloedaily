@@ -22,8 +22,8 @@ export function renderFooter(lang: 'en' | 'es' = 'en'): string {
     '/about/': 'Acerca de AloeDaily',
     '/contact/': 'Contacto Editorial y Prensa',
     '/editorial-policy/': 'Política Editorial',
-    '/review-board/': 'Comité de Revisión',
-    '/audits/': 'Estándares de Pureza',
+    '/author': 'Estándares Editoriales y Perfil',
+    '/audits/': 'Metodología del Índice INCI',
     '/privacy/': 'Política de Privacidad',
     '/terms/': 'Términos de Servicio',
     '/feed.xml': 'Feed RSS',
@@ -45,7 +45,9 @@ export function renderFooter(lang: 'en' | 'es' = 'en'): string {
               ${isEs ? 'La autoridad científica diaria sobre la sábila (aloe vera), eliminación segura de aloína, cultivo y auditorías de pureza comercial.' : 'The definitive daily authority for botanical skincare protocols, pure aloe vera applications, aloin safety, cultivation, and independent retail product purity audits.'}
             </p>
             <div style="font-size: 0.8rem; color: #6ee7b7; border-left: 2px solid #059669; padding-left: 0.75rem;">
-              ${isEs ? 'Verificado por Mesas de Ciencia Botánica y Horticultura.' : 'Vetted by Dedicated Botanical Science & Horticultural Research Desks.'}
+              ${isEs
+                ? 'Compilado por <a href="/author" style="color: #a7f3d0; font-weight: 600; text-decoration: underline;">Equipo Editorial de AloeDaily (Publicación Educativa No Médica)</a>.'
+                : 'Compiled by <a href="/author" style="color: #a7f3d0; font-weight: 600; text-decoration: underline;">AloeDaily Editorial &amp; Research Desk</a> (Non-Medical Publisher).'}
             </div>
           </div>
 
@@ -81,7 +83,7 @@ export function renderFooter(lang: 'en' | 'es' = 'en'): string {
           
           <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; color: #a7f3d0; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 0.75rem; margin-top: 0.75rem;">
             <span>&copy; ${new Date().getFullYear()} ${SITE_CONFIG.name} (${SITE_CONFIG.domain}). All rights reserved.</span>
-            <span>Independent Research Publication &bull; Edge-SSR Architecture</span>
+            <span>Independent Non-Medical Publisher &bull; <a href="mailto:${SITE_CONFIG.contactEmail}" style="color: #a7f3d0;">${SITE_CONFIG.contactEmail}</a></span>
           </div>
         </div>
       </div>

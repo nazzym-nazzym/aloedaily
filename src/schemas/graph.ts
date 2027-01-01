@@ -1,8 +1,17 @@
 import { Article, BreadcrumbItem } from '../data/types';
-import { AUTHORS } from '../data/authors';
+import {
+  EDITORIAL_PUBLISHER_ABSOLUTE_URL,
+  EDITORIAL_PUBLISHER_EMAIL,
+  EDITORIAL_PUBLISHER_ENTITY_ID,
+  EDITORIAL_PUBLISHER_NAME,
+  EDITORIAL_PUBLISHER_SCHEMA_DESCRIPTION,
+} from '../data/authors';
 import { SITE_CONFIG } from '../config/site';
 import { generateBreadcrumbSchema } from './breadcrumbs';
 import { generateHowToSchema, generateFAQSchema } from './howto';
+
+export const AUTHOR_PROFILE_DATE_CREATED = '2024-01-01T00:00:00+00:00';
+export const AUTHOR_PROFILE_DATE_MODIFIED = '2027-01-01T00:00:00+00:00';
 
 export function buildPageSchemaGraph(options: {
   article?: Article;
@@ -25,14 +34,17 @@ export function buildPageSchemaGraph(options: {
     inLanguage = 'en-US',
   } = options;
 
+  const orgId = `${SITE_CONFIG.url}/#organization`;
+
   const organization = {
     '@type': 'Organization',
-    '@id': `${SITE_CONFIG.url}/#organization`,
+    '@id': orgId,
     name: SITE_CONFIG.name,
     alternateName: ['Aloe Daily', 'AloeDaily', 'Sábila Diario', 'AloeDaily en Español'],
-    disambiguatingDescription: 'AloeDaily is an independent botanical sciences publication and research authority specializing in Aloe barbadensis Miller, phytotherapy, and cosmetic formulation transparency.',
-    url: SITE_CONFIG.url,
-    publishingPrinciples: `${SITE_CONFIG.url}/editorial-policy/`,
+    disambiguatingDescription:
+      'Aloe Daily is an independent, non-medical botanical and cosmetic-ingredient documentation publisher focused on Aloe barbadensis Miller, published safety literature, horticulture guides, and INCI ingredient label audits.',
+    url: `${SITE_CONFIG.url}/`,
+    publishingPrinciples: EDITORIAL_PUBLISHER_ABSOLUTE_URL,
     correctionsPolicy: `${SITE_CONFIG.url}/editorial-policy/#corrections`,
     knowsLanguage: ['en', 'es'],
     logo: {
@@ -45,23 +57,17 @@ export function buildPageSchemaGraph(options: {
     contactPoint: [
       {
         '@type': 'ContactPoint',
-        email: SITE_CONFIG.adminEmail,
+        email: EDITORIAL_PUBLISHER_EMAIL,
         contactType: 'editorial',
-        availableLanguage: ['English', 'Spanish'],
-      },
-      {
-        '@type': 'ContactPoint',
-        email: SITE_CONFIG.mediaEmail,
-        contactType: 'press inquiry',
         availableLanguage: ['English', 'Spanish'],
       },
     ],
     knowsAbout: [
       'Aloe barbadensis Miller',
-      'Botanical Dermatology',
-      'Aloin Toxicology & Decolorization',
+      'Botanical Literature Summaries',
+      'Aloin Safety Benchmarks (IASC <10 ppm)',
       'Succulent Horticulture & Cultivation',
-      'Cosmetic Ingredient Auditing',
+      'Cosmetic Ingredient (INCI) Label Auditing',
     ],
     sameAs: [
       SITE_CONFIG.social.pinterest,
@@ -70,13 +76,42 @@ export function buildPageSchemaGraph(options: {
     ],
   };
 
+  const editorialPublisherEntity = {
+    '@type': 'Organization',
+    '@id': EDITORIAL_PUBLISHER_ENTITY_ID,
+    name: EDITORIAL_PUBLISHER_NAME,
+    url: EDITORIAL_PUBLISHER_ABSOLUTE_URL,
+    email: `mailto:${EDITORIAL_PUBLISHER_EMAIL}`,
+    description: EDITORIAL_PUBLISHER_SCHEMA_DESCRIPTION,
+    parentOrganization: {
+      '@type': 'Organization',
+      '@id': orgId,
+      name: SITE_CONFIG.name,
+      url: `${SITE_CONFIG.url}/`,
+    },
+  };
+
+  const editorialPublisherRef = {
+    '@type': 'Organization',
+    '@id': EDITORIAL_PUBLISHER_ENTITY_ID,
+    name: EDITORIAL_PUBLISHER_NAME,
+    url: EDITORIAL_PUBLISHER_ABSOLUTE_URL,
+  };
+
+  const mainOrgPublisherRef = {
+    '@type': 'Organization',
+    '@id': orgId,
+    name: SITE_CONFIG.name,
+    url: `${SITE_CONFIG.url}/`,
+  };
+
   const website = {
     '@type': 'WebSite',
     '@id': `${SITE_CONFIG.url}/#website`,
-    url: SITE_CONFIG.url,
+    url: `${SITE_CONFIG.url}/`,
     name: SITE_CONFIG.name,
     description: SITE_CONFIG.description,
-    publisher: { '@id': `${SITE_CONFIG.url}/#organization` },
+    publisher: { '@id': orgId },
     potentialAction: {
       '@type': 'SearchAction',
       target: {
@@ -89,126 +124,55 @@ export function buildPageSchemaGraph(options: {
 
   const graph: any[] = [organization, website];
 
-  // Add Breadcrumb
   if (breadcrumbs.length > 0) {
     graph.push(generateBreadcrumbSchema(breadcrumbs, canonicalUrl));
   }
 
-  // If this is an article page, build rich YMYL / E-E-A-T entity graph
   if (article) {
-    const author = AUTHORS[article.authorId];
-    const reviewer = article.reviewedById ? AUTHORS[article.reviewedById] : undefined;
+    graph.push(editorialPublisherEntity);
 
-    if (author) {
-      graph.push({
-        '@type': 'Person',
-        '@id': `${SITE_CONFIG.url}/authors/${author.id}/#person`,
-        url: `${SITE_CONFIG.url}/authors/${author.id}/`,
-        name: author.name,
-        jobTitle: author.role,
-        image: author.avatarUrl,
-        worksFor: { '@id': `${SITE_CONFIG.url}/#organization` },
-        alumniOf: author.alumniOf,
-        description: author.bio,
-        sameAs: [
-          author.linkedInUrl,
-          ...(author.orcidId ? [`https://orcid.org/${author.orcidId}`] : []),
-        ],
-      });
-    }
-
-    if (reviewer && reviewer.id !== author?.id) {
-      graph.push({
-        '@type': 'Person',
-        '@id': `${SITE_CONFIG.url}/authors/${reviewer.id}/#person`,
-        url: `${SITE_CONFIG.url}/authors/${reviewer.id}/`,
-        name: reviewer.name,
-        jobTitle: reviewer.role,
-        image: reviewer.avatarUrl,
-        worksFor: { '@id': `${SITE_CONFIG.url}/#organization` },
-        alumniOf: reviewer.alumniOf,
-        description: reviewer.bio,
-        sameAs: [
-          reviewer.linkedInUrl,
-          ...(reviewer.orcidId ? [`https://orcid.org/${reviewer.orcidId}`] : []),
-          ...(reviewer.medicalRegistryUrl ? [reviewer.medicalRegistryUrl] : []),
-        ],
-      });
-    }
-
-    // Determine if topic is YMYL (Skincare, Health, Hair) -> use MedicalWebPage
-    const isYMYL = ['skincare', 'health', 'hair-care'].includes(article.pillar);
-
-    // 1. WebPage entity
     const webPageEntity: any = {
-      '@type': isYMYL ? 'MedicalWebPage' : 'WebPage',
+      '@type': 'WebPage',
       '@id': `${canonicalUrl}#webpage`,
       url: canonicalUrl,
       name: pageTitle,
       description: pageDescription,
       isPartOf: { '@id': `${SITE_CONFIG.url}/#website` },
-      publisher: { '@id': `${SITE_CONFIG.url}/#organization` },
-      breadcrumb: { '@id': `${canonicalUrl}#breadcrumb` },
-      inLanguage: inLanguage,
+      publisher: { '@id': orgId },
+      ...(breadcrumbs.length > 0 ? { breadcrumb: { '@id': `${canonicalUrl}#breadcrumb` } } : {}),
+      inLanguage,
     };
-
-    if (isYMYL) {
-      webPageEntity.medicalAudience = {
-        '@type': 'MedicalAudience',
-        audienceType: 'Patient',
-      };
-      webPageEntity.about = {
-        '@type': 'MedicalEntity',
-        name: 'Aloe Vera Clinical Dermatology and Topical Therapeutics',
-      };
-    }
     graph.push(webPageEntity);
 
-    // 2. Article / MedicalWebPage Article Entity
     const articleEntity: any = {
-      '@type': isYMYL ? 'MedicalWebPage' : 'Article',
+      '@type': 'Article',
       '@id': `${canonicalUrl}#article`,
       url: canonicalUrl,
-      name: article.title,
       headline: article.title,
       description: article.metaDescription,
       datePublished: `${article.publishedAt}T08:00:00+00:00`,
       dateModified: `${article.updatedAt}T10:00:00+00:00`,
-      mainEntityOfPage: { '@id': `${canonicalUrl}#webpage` },
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': `${canonicalUrl}#webpage`,
+      },
       isPartOf: { '@id': `${SITE_CONFIG.url}/#website` },
-      publisher: { '@id': `${SITE_CONFIG.url}/#organization` },
+      publisher: mainOrgPublisherRef,
+      author: editorialPublisherRef,
       image: {
         '@type': 'ImageObject',
         url: `${SITE_CONFIG.url}/assets/cards/${article.slug}.svg`,
         width: 1200,
         height: 630,
       },
-      author: author ? { '@id': `${SITE_CONFIG.url}/authors/${author.id}/#person` } : undefined,
-      inLanguage: inLanguage,
+      inLanguage,
       speakable: {
         '@type': 'SpeakableSpecification',
         cssSelector: ['.direct-answer-box', 'h1'],
       },
     };
-
-    if (reviewer && reviewer.id !== author?.id) {
-      articleEntity.reviewedBy = { '@id': `${SITE_CONFIG.url}/authors/${reviewer.id}/#person` };
-    }
-
-    if (isYMYL) {
-      articleEntity.medicalAudience = {
-        '@type': 'MedicalAudience',
-        audienceType: 'Patient',
-      };
-      articleEntity.about = {
-        '@type': 'MedicalEntity',
-        name: 'Aloe Vera Clinical Dermatology and Topical Therapeutics',
-      };
-    }
-
     graph.push(articleEntity);
 
-    // HowTo schema
     if (article.howToSteps && article.howToSteps.length > 0) {
       graph.push(
         generateHowToSchema(
@@ -221,12 +185,10 @@ export function buildPageSchemaGraph(options: {
       );
     }
 
-    // FAQ schema
     if (article.faqs && article.faqs.length > 0) {
       graph.push(generateFAQSchema(article.faqs));
     }
 
-    // Product schema for commercial reviews with full rich-snippet compliance
     if (article.purityScorecard) {
       const sc = article.purityScorecard;
       const targetOfferUrl = sc.affiliateUrl.startsWith('http')
@@ -238,7 +200,7 @@ export function buildPageSchemaGraph(options: {
         '@id': `${canonicalUrl}#product`,
         name: sc.productName,
         image: SITE_CONFIG.logoAbsolute,
-        description: `${sc.productName} by ${sc.brandName} - Laboratory purity audit and acemannan bioactivity testing by AloeDaily.`,
+        description: `${sc.productName} by ${sc.brandName} — INCI ingredient and certification desk audit by ${EDITORIAL_PUBLISHER_NAME}.`,
         brand: {
           '@type': 'Brand',
           name: sc.brandName,
@@ -256,15 +218,15 @@ export function buildPageSchemaGraph(options: {
         },
         review: {
           '@type': 'Review',
-          name: `${sc.productName} Lab Purity Audit & Verdict`,
+          name: `${sc.productName} Formulation Purity Audit & Verdict`,
           reviewRating: {
             '@type': 'Rating',
             ratingValue: (sc.overallScore / 20).toFixed(1),
             bestRating: '5',
             worstRating: '1',
           },
-          author: { '@id': `${SITE_CONFIG.url}/authors/${author?.id || 'sarah-jenkins'}/#person` },
-          publisher: { '@id': `${SITE_CONFIG.url}/#organization` },
+          author: editorialPublisherRef,
+          publisher: mainOrgPublisherRef,
           datePublished: `${article.publishedAt}T08:00:00+00:00`,
         },
         aggregateRating: {
@@ -276,20 +238,40 @@ export function buildPageSchemaGraph(options: {
         },
       });
     }
-  } else {
-    // Non-article page (Home, Hub, About, Profile, Contact, Legal)
+  } else if (pageType === 'ProfilePage') {
     graph.push({
+      '@type': 'ProfilePage',
+      '@id': `${EDITORIAL_PUBLISHER_ABSOLUTE_URL}#profilepage`,
+      url: EDITORIAL_PUBLISHER_ABSOLUTE_URL,
+      name: pageTitle,
+      description: pageDescription,
+      dateCreated: AUTHOR_PROFILE_DATE_CREATED,
+      dateModified: AUTHOR_PROFILE_DATE_MODIFIED,
+      isPartOf: { '@id': `${SITE_CONFIG.url}/#website` },
+      publisher: { '@id': orgId },
+      ...(breadcrumbs.length > 0 ? { breadcrumb: { '@id': `${canonicalUrl}#breadcrumb` } } : {}),
+      inLanguage,
+      mainEntity: editorialPublisherEntity,
+    });
+  } else {
+    const webPageNode: any = {
       '@type': pageType,
       '@id': `${canonicalUrl}#webpage`,
       url: canonicalUrl,
       name: pageTitle,
       description: pageDescription,
       isPartOf: { '@id': `${SITE_CONFIG.url}/#website` },
-      publisher: { '@id': `${SITE_CONFIG.url}/#organization` },
-      breadcrumb: breadcrumbs.length > 0 ? { '@id': `${canonicalUrl}#breadcrumb` } : undefined,
-      inLanguage: inLanguage,
-    });
-    // ItemList schema on CollectionPage (pillar hub pages) for rich cluster indexing
+      publisher: { '@id': orgId },
+      ...(breadcrumbs.length > 0 ? { breadcrumb: { '@id': `${canonicalUrl}#breadcrumb` } } : {}),
+      inLanguage,
+    };
+
+    if (pageType === 'AboutPage') {
+      webPageNode.mainEntity = { '@id': orgId };
+    }
+
+    graph.push(webPageNode);
+
     if (pageType === 'CollectionPage' && itemListElements && itemListElements.length > 0) {
       graph.push({
         '@type': 'ItemList',

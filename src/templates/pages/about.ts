@@ -1,44 +1,13 @@
-import { AUTHORS } from '../../data/authors';
+import {
+  EDITORIAL_PUBLISHER_EMAIL,
+  EDITORIAL_PUBLISHER_NAME,
+  EDITORIAL_PUBLISHER_ROLE,
+  EDITORIAL_PUBLISHER_SHORT_BIO,
+  EDITORIAL_PUBLISHER_URL,
+} from '../../data/authors';
 import { SITE_CONFIG } from '../../config/site';
 
 export function renderAboutPage(): string {
-  // Only render the primary 3 desks (filter out legacy alias keys)
-  const primaryDeskIds = ['botanical-research-desk', 'horticulture-desk', 'formulation-desk'];
-  const reviewersHtml = primaryDeskIds.map(id => {
-    const author = AUTHORS[id];
-    if (!author) return '';
-    return `
-      <div class="card" style="margin-bottom: 1.5rem;">
-        <div style="display: flex; gap: 1.25rem; align-items: flex-start; flex-wrap: wrap;">
-          <img
-            src="${author.avatarUrl}"
-            alt="Emblem of ${author.name}, ${author.role}"
-            width="72"
-            height="72"
-            loading="lazy"
-            decoding="async"
-            style="width: 4.5rem; height: 4.5rem; border-radius: 9999px; object-fit: cover; border: 2px solid #059669;"
-          />
-          <div style="flex: 1; min-width: 250px;">
-            <span style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: #059669; letter-spacing: 0.05em;">
-              ${author.isMedicalReviewer ? 'Scientific Review Desk' : 'Specialist Editorial Desk'}
-            </span>
-            <h3 style="font-size: 1.3rem; color: #064e3b; margin: 0.15rem 0 0.25rem;">
-              <a href="/authors/${author.id}/" style="color: inherit; text-decoration: none;">${author.name}</a>
-            </h3>
-            <div style="font-size: 0.875rem; color: #57534e; margin-bottom: 0.5rem;">${author.role} &bull; ${author.organization}</div>
-            <p style="font-size: 0.9rem; color: #44403c; line-height: 1.5; margin-bottom: 0.75rem;">${author.bio}</p>
-            <div style="display: flex; gap: 0.85rem; font-size: 0.825rem; flex-wrap: wrap;">
-              <a href="/authors/${author.id}/" style="color: #047857; font-weight: 700;">Full Profile & Standards &rarr;</a>
-              ${author.linkedInUrl ? `<a href="${author.linkedInUrl}" target="_blank" rel="noopener noreferrer" style="color: #047857; font-weight: 600;">LinkedIn &rarr;</a>` : ''}
-              ${author.orcidId ? `<a href="https://orcid.org/${author.orcidId}" target="_blank" rel="noopener noreferrer" style="color: #047857; font-weight: 600;">ORCID: ${author.orcidId} &rarr;</a>` : ''}
-            </div>
-          </div>
-        </div>
-      </div>
-    `;
-  }).join('');
-
   return `
     <div style="background: linear-gradient(180deg, #ecfdf5 0%, #fafaf9 100%); padding: 3.5rem 0 2.5rem; border-bottom: 1px solid #e7e5e4;">
       <div class="container" style="max-width: 820px;">
@@ -46,83 +15,106 @@ export function renderAboutPage(): string {
           <ol style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; list-style: none; padding: 0; margin: 0; font-size: 0.85rem; color: #78716c;">
             <li><a href="/" style="color: #047857;">Home</a></li>
             <li aria-hidden="true">&rsaquo;</li>
-            <li aria-current="page" style="color: #44403c; font-weight: 600;">About AloeDaily</li>
+            <li aria-current="page" style="color: #44403c; font-weight: 600;">About ${SITE_CONFIG.name}</li>
           </ol>
         </nav>
 
-        <span class="badge-pill" style="margin-bottom: 0.75rem;">Our Mission & Manifesto</span>
+        <span class="badge-pill" style="margin-bottom: 0.75rem;">Our Mission &amp; Standards</span>
         <h1 style="font-size: clamp(2rem, 4vw, 2.85rem); color: #064e3b; margin-bottom: 0.75rem;">
-          Why We Founded AloeDaily: The Antidote to "Greenwashed" Botanical Misinformation
+          About Aloe Daily: Transparent Botanical &amp; Ingredient Documentation
         </h1>
         <p style="font-size: 1.15rem; color: #44403c; line-height: 1.6;">
-          We built AloeDaily out of a critical need for verified botanical science. In an ecosystem flooded by automated content mills publishing hazardous DIY advice and commercial brands marketing synthetic polymer gels falsely labeled "100% Pure," consumers deserve an authentic, evidence-based publication.
+          We built Aloe Daily to replace hype, greenwashed labels, and unsafe DIY myths with clear, source-cited educational reference on <em>Aloe barbadensis Miller</em>.
         </p>
       </div>
     </div>
 
     <div class="article-container" style="padding: 3.5rem 1.25rem 5rem;">
-      <section style="margin-bottom: 3.5rem;">
+      <section style="margin-bottom: 3rem;">
         <h2 style="font-size: 1.75rem; color: #064e3b; margin-bottom: 1rem; border-bottom: 1px solid #e7e5e4; padding-bottom: 0.4rem;">
-          Our Scientific & Editorial Manifesto
+          Why We Publish Aloe Daily
         </h2>
         <p class="prose" style="font-size: 1.05rem; line-height: 1.7; color: #292524;">
-          A search for aloe vera guidance online immediately reveals two problematic extremes. On one side are unregulated lifestyle blogs advocating dangerous practices—such as ingesting whole unpurified leaves without removing noxious aloin anthraquinones that trigger severe gastrointestinal toxicity and electrolyte depletion. On the other side are mass-market cosmetic formulations loaded with carbomers, triethanolamine, and artificial dyes, bearing "100% Aloe" claims on the front while offering negligible bioactive acemannan content.
+          Online aloe vera advice often swings between two unhelpful extremes: unregulated lifestyle posts suggesting unsafe ingestion of unpurified leaves containing bitter aloin latex, and mass-market cosmetic labels advertising &ldquo;100% Pure Aloe&rdquo; while relying on synthetic carbomers, drying alcohols, and artificial dyes.
         </p>
         <p class="prose" style="font-size: 1.05rem; line-height: 1.7; color: #292524;">
-          AloeDaily is structured as an independent botanical sciences publication organized into specialized editorial desks. Our mission is singular: to synthesize peer-reviewed clinical research, pharmacological monographs, and rigorous horticultural data to provide transparent, verified education on <em>Aloe barbadensis Miller</em>.
+          ${SITE_CONFIG.name} is an independent, non-medical digital publication focused strictly on educational documentation—synthesizing peer-reviewed PubMed/NTP literature, IASC purity standards, university horticulture extension guides, and public INCI ingredient declarations.
         </p>
       </section>
 
-      <section id="editorial-policy" style="margin-bottom: 3.5rem;">
+      <section id="editorial-policy" style="margin-bottom: 3rem;">
         <h2 style="font-size: 1.75rem; color: #064e3b; margin-bottom: 1rem; border-bottom: 1px solid #e7e5e4; padding-bottom: 0.4rem;">
-          Our 4-Pillar Editorial & Fact-Checking Standard
+          Our 4-Pillar Documentation Standard
         </h2>
         <div style="display: flex; flex-direction: column; gap: 1rem;">
           <div style="background: #ffffff; border: 1px solid #e7e5e4; border-radius: 0.75rem; padding: 1.25rem;">
-            <h3 style="font-size: 1.15rem; color: #064e3b; margin-bottom: 0.35rem;">1. Primary Peer-Reviewed Literature Only</h3>
+            <h3 style="font-size: 1.15rem; color: #064e3b; margin-bottom: 0.35rem;">1. Primary Literature Citations</h3>
             <p style="font-size: 0.95rem; color: #44403c; margin: 0; line-height: 1.5;">
-              Every health, dermatological, and toxicological statement we publish links directly to primary clinical trials, systematic reviews, and monographs indexed on PubMed, NCBI, the National Toxicology Program (NTP), or specialized dermatological journals. We never rely on unverified secondary aggregators.
+              Educational health and topical summaries link to published papers and monographs indexed on PubMed/NCBI, the National Toxicology Program (NTP), and recognized journals whenever available.
             </p>
           </div>
 
           <div style="background: #ffffff; border: 1px solid #e7e5e4; border-radius: 0.75rem; padding: 1.25rem;">
-            <h3 style="font-size: 1.15rem; color: #064e3b; margin-bottom: 0.35rem;">2. Rigorous Toxicology & Safety Screening</h3>
+            <h3 style="font-size: 1.15rem; color: #064e3b; margin-bottom: 0.35rem;">2. Conservative Safety Framing</h3>
             <p style="font-size: 0.95rem; color: #44403c; margin: 0; line-height: 1.5;">
-              Ingestible protocols, juice recipes, and extraction techniques are evaluated against strict botanical toxicology standards. We enforce clear warnings regarding pregnancy contraindications, diuretic interactions, and strict aloin limits conforming to the International Aloe Science Council (IASC) standard of under 10 parts per million (ppm) for oral products.
+              We highlight published contraindications, pregnancy warnings, drug interaction notes, and the International Aloe Science Council (IASC) under-10 ppm aloin benchmark for oral products. Our content is never medical advice or clinical dosing.
             </p>
           </div>
 
           <div style="background: #ffffff; border: 1px solid #e7e5e4; border-radius: 0.75rem; padding: 1.25rem;">
-            <h3 style="font-size: 1.15rem; color: #064e3b; margin-bottom: 0.35rem;">3. Evidence-Based Xerophyte Horticulture</h3>
+            <h3 style="font-size: 1.15rem; color: #064e3b; margin-bottom: 0.35rem;">3. University Extension Horticulture</h3>
             <p style="font-size: 0.95rem; color: #44403c; margin: 0; line-height: 1.5;">
-              Our cultivation and harvesting guidelines adhere to established plant biology and university extension research. Leaf harvesting protocols emphasize preservation of the apical meristem, clean suberized callus formation, and root aeration mechanics rather than anecdotal home remedies.
+              Cultivation and harvesting guides draw from established succulent biology and university agricultural extension resources focused on drainage kinetics, light thresholds, and plant recovery.
             </p>
           </div>
 
           <div style="background: #ffffff; border: 1px solid #e7e5e4; border-radius: 0.75rem; padding: 1.25rem;">
-            <h3 style="font-size: 1.15rem; color: #064e3b; margin-bottom: 0.35rem;">4. Transparent INCI Formulation Auditing & Zero Sponsored Ratings</h3>
+            <h3 style="font-size: 1.15rem; color: #064e3b; margin-bottom: 0.35rem;">4. Desk-Based INCI Audits &amp; Zero Sponsored Scores</h3>
             <p style="font-size: 0.95rem; color: #44403c; margin: 0; line-height: 1.5;">
-              Commercial product evaluations rely on rigorous International Nomenclature of Cosmetic Ingredients (INCI) statement auditing and verified third-party certifications. Manufacturers cannot purchase placements, alter scores on The AloeDaily Purity & Formulation Index™, or preview reviews prior to publication.
+              <em>The AloeDaily Purity Index&trade;</em> audits commercial products via INCI ingredient statements, manufacturer specification sheets, and third-party certification lookups (IASC, USDA Organic)—not proprietary wet-lab spectroscopy. Manufacturers cannot pay to alter scores.
             </p>
           </div>
         </div>
       </section>
 
-      <section id="medical-board" style="margin-bottom: 3.5rem;">
+      <section id="publisher" style="margin-bottom: 3rem;">
         <h2 style="font-size: 1.75rem; color: #064e3b; margin-bottom: 1.25rem; border-bottom: 1px solid #e7e5e4; padding-bottom: 0.4rem;">
-          Our Editorial Desks & Research Contributor Board
+          Who Publishes Aloe Daily
         </h2>
-        ${reviewersHtml}
+        <div class="card">
+          <div style="display: flex; gap: 1.25rem; align-items: flex-start; flex-wrap: wrap;">
+            <img
+              src="/assets/logo-96.webp"
+              alt="${EDITORIAL_PUBLISHER_NAME}"
+              width="72"
+              height="72"
+              loading="lazy"
+              decoding="async"
+              style="width: 4.5rem; height: 4.5rem; border-radius: 9999px; object-fit: cover; border: 2px solid #059669;"
+            />
+            <div style="flex: 1; min-width: 250px;">
+              <h3 style="font-size: 1.3rem; color: #064e3b; margin: 0 0 0.25rem;">
+                <a href="${EDITORIAL_PUBLISHER_URL}" style="color: inherit; text-decoration: none;">${EDITORIAL_PUBLISHER_NAME}</a>
+              </h3>
+              <div style="font-size: 0.875rem; color: #047857; font-weight: 600; margin-bottom: 0.5rem;">${EDITORIAL_PUBLISHER_ROLE}</div>
+              <p style="font-size: 0.92rem; color: #44403c; line-height: 1.55; margin-bottom: 0.75rem;">${EDITORIAL_PUBLISHER_SHORT_BIO}</p>
+              <div style="display: flex; gap: 1rem; font-size: 0.85rem; flex-wrap: wrap;">
+                <a href="${EDITORIAL_PUBLISHER_URL}" style="color: #047857; font-weight: 700;">Editorial Standards &amp; Publisher Profile &rarr;</a>
+                <a href="mailto:${EDITORIAL_PUBLISHER_EMAIL}" style="color: #047857; font-weight: 600;">${EDITORIAL_PUBLISHER_EMAIL}</a>
+              </div>
+            </div>
+          </div>
+        </div>
       </section>
 
       <section id="contact" style="background: #ecfdf5; border-radius: 1rem; padding: 2rem; border: 1px solid #a7f3d0;">
-        <h3 style="font-size: 1.3rem; color: #064e3b; margin-bottom: 0.5rem;">Editorial Desk & Media Inquiries</h3>
+        <h3 style="font-size: 1.3rem; color: #064e3b; margin-bottom: 0.5rem;">Corrections &amp; Press Inquiries</h3>
         <p style="font-size: 0.95rem; color: #065f46; line-height: 1.6; margin-bottom: 1rem;">
-          For scientific citation inquiries, research corrections, or editorial feedback, contact our publication desks:
+          For source citation corrections, INCI formulation updates, or media inquiries, contact our editorial publisher directly:
         </p>
         <div style="font-size: 0.95rem; color: #064e3b; line-height: 1.7;">
-          <strong>Editorial & Research Desk:</strong> <a href="mailto:${SITE_CONFIG.adminEmail}" style="color: #047857; text-decoration: underline;">${SITE_CONFIG.adminEmail}</a><br />
-          <strong>Media & Press Relations:</strong> <a href="mailto:${SITE_CONFIG.mediaEmail}" style="color: #047857; text-decoration: underline;">${SITE_CONFIG.mediaEmail}</a>
+          <strong>Email:</strong> <a href="mailto:${EDITORIAL_PUBLISHER_EMAIL}" style="color: #047857; text-decoration: underline;">${EDITORIAL_PUBLISHER_EMAIL}</a><br />
+          <strong>Standards:</strong> <a href="${EDITORIAL_PUBLISHER_URL}" style="color: #047857; text-decoration: underline;">Editorial Standards &amp; Publisher Profile &rarr;</a>
         </div>
       </section>
     </div>

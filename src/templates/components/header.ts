@@ -29,7 +29,7 @@ export function renderHeader(lang: 'en' | 'es' = 'en', switchUrl?: string): stri
           ${navHtml}
           <a href="/about/" class="nav-link">${lang === 'es' ? 'Nosotros' : 'About'}</a>
           <a href="/contact/" class="nav-link">${lang === 'es' ? 'Contacto' : 'Contact'}</a>
-          <a href="/audits/" class="nav-pill">${lang === 'es' ? 'Auditorías' : 'Lab Purity Audits'}</a>
+          <a href="/audits/" class="nav-pill">${lang === 'es' ? 'Auditorías INCI' : 'INCI Purity Audits'}</a>
           ${langSwitcher}
         </nav>
       </div>

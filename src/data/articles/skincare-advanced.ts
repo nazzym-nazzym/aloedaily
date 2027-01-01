@@ -13,7 +13,7 @@ export const SKINCARE_ADVANCED_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Review',
+    badge: 'Research Summary',
     directAnswer: 'Yes, pure aloe vera fades hyperpigmentation through its naturally occurring chromone compound, aloesin. In dermatological pharmacology, aloesin acts as a non-cytotoxic, competitive inhibitor of tyrosinase—the rate-limiting enzyme that catalyzes melanin pigment synthesis. Applied consistently twice daily alongside broad-spectrum sunscreen, aloe vera brightens UV spots without damaging surrounding melanocytes.',
     tableOfContents: [
       { id: 'melanogenesis-pathway', title: 'The Melanogenesis Pathway & Tyrosinase', level: 2 },
@@ -68,7 +68,7 @@ export const SKINCARE_ADVANCED_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Skincare Guide',
     directAnswer: 'Yes, layering vitamin C (L-ascorbic acid) with pure aloe vera gel creates a powerful antioxidant shield against daytime UV damage. Vitamin C requires an acidic pH (under 3.5) to penetrate the stratum corneum, so it must always be applied first to clean, dry skin. After waiting 3 to 5 minutes for cellular absorption, smooth pure aloe vera gel over top to soothe acid tingling and deliver moisture.',
     tableOfContents: [
       { id: 'why-layer-vitamin-c-aloe', title: 'Why Vitamin C & Aloe Form an Ideal Pair', level: 2 },
@@ -118,7 +118,7 @@ export const SKINCARE_ADVANCED_ARTICLES: Article[] = [
     readTimeMinutes: 6,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Skincare Guide',
     directAnswer: 'Yes, pure aloe vera gel is exceptionally well-suited for the delicate under-eye area. Because periorbital skin is 40% thinner than facial skin and prone to milia from heavy oils, aloe vera provides 100% oil-free, non-comedogenic humectant hydration. When applied chilled, its cooling effect constricts dilated capillaries to reduce morning puffiness and lighten vascular dark circles.',
     tableOfContents: [
       { id: 'periorbital-anatomy', title: 'Why Under-Eye Skin Reacts to Heavy Creams', level: 2 },
@@ -222,7 +222,7 @@ export const SKINCARE_ADVANCED_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Skincare Guide',
     directAnswer: 'Yes, pure aloe vera gel is the premier oil-free alternative to heavy facial oils for Gua Sha, jade rolling, and manual lymphatic drainage massage. Traditional facial massage oils often cause severe breakout flares in acneic and congestion-prone skin. Aloe vera provides effortless gliding slip without clogging pores, while its natural cooling action encourages fluid drainage.',
     tableOfContents: [
       { id: 'why-oils-cause-massage-breakouts', title: 'Why Facial Oils Cause Post-Massage Breakouts', level: 2 },
@@ -272,7 +272,7 @@ export const SKINCARE_ADVANCED_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Skincare Guide',
     directAnswer: 'Yes, pure aloe vera gel is clinically recommended during chemical peel post-care to soothe post-acid erythema and support rapid re-epithelialization. However, it must only be applied after the peel has been fully neutralized and rinsed. Furthermore, use only 100% pure, fragrance-free, decolorized aloe vera—avoiding raw leaf aloe or drugstore gels with alcohol that can severely sting sensitized basal layers.',
     tableOfContents: [
       { id: 'post-peel-pathology', title: 'The Controlled Chemical Wound: What Happens Post-Peel', level: 2 },
@@ -355,7 +355,7 @@ export const SKINCARE_ADVANCED_ARTICLES: Article[] = [
     readTimeMinutes: 8,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Review',
+    badge: 'Research Summary',
     directAnswer: 'Yes, both topical and dietary aloe vera stimulate collagen synthesis and improve skin elasticity. In a landmark human clinical trial (Cho et al., 2009), daily supplementation with aloe vera gel for 90 days significantly reduced facial wrinkles and increased Type I procollagen mRNA expression by up to 100%. Bioactive acemannan polysaccharides bind directly to fibroblast surface receptors, upregulating dermal collagen and elastin production.',
     tableOfContents: [
       { id: 'dermal-aging-mechanics', title: 'The Biology of Dermal Collagen Degradation', level: 2 },
@@ -409,7 +409,7 @@ export const SKINCARE_ADVANCED_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Skincare Guide',
     directAnswer: 'Yes, pure aloe vera gel is an exceptional restorative treatment for crêpey skin on the neck and décolletage. The skin of the chest has fewer sebaceous glands and receives high cumulative UV damage, making it prone to deep horizontal sleep lines and solar elastosis. Aloe vera provides concentrated acemannan polysaccharides that replenish moisture, while sealing it with rosehip or jojoba oil restores lipid firmness.',
     tableOfContents: [
       { id: 'neck-chest-vulnerability', title: 'Why the Décolletage Ages Faster Than the Face', level: 2 },

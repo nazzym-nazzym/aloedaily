@@ -13,7 +13,7 @@ export const SKINCARE_ACNE_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Skincare Guide',
     directAnswer: 'Yes, pairing salicylic acid with aloe vera is clinically effective for acne-prone skin. Salicylic acid (BHA) penetrates oil-filled pores at pH 3.0–4.0 to dissolve sebum, while pure aloe vera (pH 4.5–5.5) restores surface hydration and calms post-acid erythema. Apply salicylic acid first, wait 2–3 minutes for complete absorption, and then smooth pure aloe gel over the face.',
     tableOfContents: [
       { id: 'why-combine', title: 'Why Salicylic Acid & Aloe Vera Complement Each Other', level: 2 },
@@ -74,7 +74,7 @@ export const SKINCARE_ACNE_ARTICLES: Article[] = [
     readTimeMinutes: 8,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Skincare Guide',
     directAnswer: 'While aloe vera cannot regulate deep hormonal triggers behind nodulocystic acne, its concentrated plant sterols (lupeol, campesterol) and bradykinase enzymes dramatically reduce localized erythema, throbbing pain, and dermal swelling. Applying chilled pure aloe vera gel as a cold compress accelerates vascular constriction and soothes intense inflammatory cascades.',
     tableOfContents: [
       { id: 'cystic-pathology', title: 'The Pathology of Deep Cystic Lesions', level: 2 },
@@ -129,7 +129,7 @@ export const SKINCARE_ACNE_ARTICLES: Article[] = [
     readTimeMinutes: 6,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Skincare Guide',
     directAnswer: 'Yes, buffering benzoyl peroxide with aloe vera prevents the severe barrier peeling, dryness, and contact erythema commonly caused by peroxide oxidation. Applying a thin film of pure aloe vera gel 5 minutes before benzoyl peroxide provides a hydrophilic moisture shield that regulates penetration without reducing antibacterial kill rates against Cutibacterium acnes.',
     tableOfContents: [
       { id: 'the-bp-problem', title: 'Why Benzoyl Peroxide Damages the Moisture Barrier', level: 2 },
@@ -179,7 +179,7 @@ export const SKINCARE_ACNE_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Skincare Guide',
     directAnswer: 'Yes, aloe vera accelerates the fading of post-acne marks through two distinct biological pathways. For pink/red post-inflammatory erythema (PIE), its sterols and zinc calm microvascular dilation. For brown post-inflammatory hyperpigmentation (PIH), the active compound aloesin competitively inhibits tyrosinase enzymes, preventing excess melanin synthesis in recovering skin.',
     tableOfContents: [
       { id: 'pie-vs-pih', title: 'Differentiating PIE (Red Vascular) vs. PIH (Brown Melanin)', level: 2 },
@@ -238,7 +238,7 @@ export const SKINCARE_ACNE_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Skincare Guide',
     directAnswer: 'Aloe vera cannot alter systemic androgens (like DHT) that stimulate deep hormonal jawline acne, but it is an exceptional non-comedogenic topical to calm painful peripheral inflammation. By lowering skin surface temperature and inhibiting localized inflammatory enzymes without clogging lower-face follicles, aloe prevents secondary bacterial infection and barrier damage.',
     tableOfContents: [
       { id: 'hormonal-pattern', title: 'Why Hormonal Breakouts Target the U-Zone', level: 2 },
@@ -469,7 +469,7 @@ export const SKINCARE_ACNE_ARTICLES: Article[] = [
     readTimeMinutes: 6,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Diagnostic',
+    badge: 'Skincare Guide',
     directAnswer: 'No, pure aloe vera cannot cause physiological skin purging. Purging occurs exclusively when active ingredients (like retinoids, AHAs, or BHAs) accelerate cellular turnover to shed dead cells faster. Because aloe vera contains no chemical exfoliants, sudden bumps or redness after using aloe indicate an allergic reaction, contact dermatitis from unremoved aloin, or pore-clogging additives.',
     tableOfContents: [
       { id: 'what-is-purging', title: 'The Dermatology Definition of Skin Purging', level: 2 },

@@ -13,7 +13,7 @@ export const HEALTH_DIGESTION_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Botanical Guide',
     directAnswer: 'Yes, pure decolorized aloe vera juice is clinically proven to reduce symptoms of gastroesophageal reflux disease (GERD). In a randomized controlled trial (Panahi et al., 2015), consuming 10 ml of standardized aloe vera syrup daily significantly reduced heartburn, acid regurgitation, flatulence, and belching with zero adverse effects. Aloe forms a mucosal protective barrier that soothes the esophagus without altering systemic stomach acid production.',
     tableOfContents: [
       { id: 'gerd-pathophysiology', title: 'Pathophysiology of Acid Reflux & Esophageal Damage', level: 2 },
@@ -67,7 +67,7 @@ export const HEALTH_DIGESTION_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Botanical Guide',
     directAnswer: 'Yes, pure decolorized aloe vera juice is a potent therapeutic botanical for acute and chronic gastritis. Gastritis occurs when the stomach\'s protective mucus bicarbonate barrier is compromised by NSAIDs, alcohol, or stress. Aloe vera\'s acemannan polysaccharides stimulate endogenous gastric mucus secretion, suppress mucosal lipid peroxidation, and downregulate inflammatory cytokines.',
     tableOfContents: [
       { id: 'gastritis-pathology', title: 'The Compromised Gastric Mucus Barrier', level: 2 },
@@ -116,7 +116,7 @@ export const HEALTH_DIGESTION_ARTICLES: Article[] = [
     readTimeMinutes: 8,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Review / Safety',
+    badge: 'Safety Summary',
     directAnswer: 'Aloe vera latex contains aloin (barbaloin)—a potent stimulant anthraquinone laxative that increases colonic peristalsis and draws water into the stool. However, in 2002, the FDA banned over-the-counter aloe laxatives due to lack of safety data, abdominal cramping, and potassium depletion risks. For daily digestive support, consume safe decolorized inner-fillet aloe gel, which promotes regularity through gentle prebiotic fiber without laxative toxicity.',
     tableOfContents: [
       { id: 'aloe-latex-pharmacology', title: 'Pharmacology of Barbaloin & Colonic Peristalsis', level: 2 },
@@ -170,7 +170,7 @@ export const HEALTH_DIGESTION_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Review',
+    badge: 'Research Summary',
     directAnswer: 'Aloe vera juice shows promising benefits for constipation-predominant IBS (IBS-C), but must be approached with extreme caution in diarrhea-predominant IBS (IBS-D). Clinical trials show purified inner-fillet aloe reduces abdominal pain scores and bloating by modulating enteric nerve inflammation. However, patients with IBS-D can experience exacerbated loose stools if their juice contains trace anthraquinones.',
     tableOfContents: [
       { id: 'ibs-subtypes', title: 'Differentiating IBS-C vs. IBS-D & Mixed Patterns', level: 2 },
@@ -224,7 +224,7 @@ export const HEALTH_DIGESTION_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Review',
+    badge: 'Research Summary',
     directAnswer: 'Yes, pure aloe vera demonstrates proven cytoprotective and anti-ulcer activity in clinical gastroenterology research. In animal and in-vitro studies, aloe vera inner gel significantly accelerated gastric ulcer healing, increased gastric wall mucus thickness, and inhibited the growth of Helicobacter pylori—the primary bacterial cause of peptic ulcer disease. Aloe provides supportive mucosal healing alongside standard antibiotic therapy.',
     tableOfContents: [
       { id: 'peptic-ulcer-pathology', title: 'The Pathology of Peptic Ulcer Disease & H. pylori', level: 2 },
@@ -381,7 +381,7 @@ export const HEALTH_DIGESTION_ARTICLES: Article[] = [
     readTimeMinutes: 8,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Review',
+    badge: 'Research Summary',
     directAnswer: 'Yes, clinical trial evidence supports oral aloe vera gel as an effective adjunctive treatment for mild-to-moderate ulcerative colitis. In a landmark double-blind, randomized controlled trial (Langmead et al., 2004), 100 ml of oral aloe vera gel taken twice daily for 4 weeks induced clinical remission in 30% of active colitis patients (compared to 7% on placebo) and significantly improved histological disease scores.',
     tableOfContents: [
       { id: 'the-langmead-trial-breakdown', title: 'The Landmark Langmead RCT Trial Breakdown', level: 2 },

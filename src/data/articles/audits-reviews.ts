@@ -5,20 +5,20 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
   {
     slug: 'seven-minerals-aloe-vera-gel-lab-audit-review',
     pillar: 'audits',
-    title: 'Seven Minerals Organic Aloe Vera Gel: Lab Audit & Purity Review',
-    metaTitle: 'Seven Minerals Aloe Vera Gel Review: Lab Test Score & Purity Audit',
-    metaDescription: 'Our independent formulation audit of Seven Minerals Organic Aloe Vera Gel. Tested for acemannan content, food-grade preservatives, and zero synthetic carbomers.',
+    title: 'Seven Minerals Organic Aloe Vera Gel: INCI & Purity Audit Review',
+    metaTitle: 'Seven Minerals Aloe Vera Gel Review: Formulation Purity Score',
+    metaDescription: 'Our INCI ingredient and certification desk audit of Seven Minerals Organic Aloe Vera Gel, reviewing its declared inner-fillet base, preservatives, and zero carbomers.',
     publishedAt: '2025-02-15',
-    updatedAt: '2025-02-22',
+    updatedAt: '2027-01-01',
     readTimeMinutes: 7,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
     badge: 'Product Audit',
-    directAnswer: 'Seven Minerals Organic Aloe Vera Gel scored 96/100 in our laboratory audit, earning our highest formulation rating. Extracted from cold-pressed Texas-grown organic inner fillets, it contains 99.1% pure aloe solids stabilized with food-grade citric acid and potassium sorbate with zero carbomers or artificial dyes.',
+    directAnswer: 'Seven Minerals Organic Aloe Vera Gel scored 96/100 in our INCI ingredient and certification desk audit, earning our highest formulation transparency rating. According to manufacturer specifications and the INCI label, it uses a declared 99.1% organic inner fillet base stabilized with food-grade citric acid and potassium sorbate, with zero carbomers or artificial dyes.',
     tableOfContents: [
       { id: 'formulation-breakdown-and-inci-analysis', title: 'INCI Ingredient Analysis & Base Sourcing', level: 2 },
-      { id: 'laboratory-acemannan-and-ph-results', title: 'Laboratory Test Results: Acemannan & pH Level', level: 2 },
-      { id: 'texture-absorption-and-skin-feel', title: 'Clinical Skin Feel, Absorption & Slip', level: 2 },
+      { id: 'laboratory-acemannan-and-ph-results', title: 'Declared Ingredient & pH Profile', level: 2 },
+      { id: 'texture-absorption-and-skin-feel', title: 'Skin Feel, Absorption & Slip Profile', level: 2 },
       { id: 'final-verdict-and-purity-scorecard', title: 'Final Verdict & The AloeDaily Scorecard™', level: 2 },
       { id: 'faqs', title: 'Frequently Asked Questions', level: 2 },
     ],
@@ -30,12 +30,12 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
       </section>
 
       <section id="laboratory-acemannan-and-ph-results">
-        <h2>Purity Benchmarks: Aloe Solids, Acemannan &amp; pH Alignment</h2>
-        <p>On The AloeDaily Purity Index™, Seven Minerals scores 96/100 due to three verifiable formulation pillars: declared 99.1% cold-pressed inner-fillet concentration, absence of petrochemical thickeners or dyes (FD&amp;C Blue #1 / Yellow #5), and verification against International Aloe Science Council (IASC) processing standards. Its mild organic acid stabilization brings the finished formula into the skin-friendly 4.5–5.0 pH range, aligning naturally with the human stratum corneum acid mantle rather than the alkaline pH 6.8–7.5 range typical of amine-neutralized drugstore gels.</p>
+        <h2>Declared Ingredient &amp; pH Profile</h2>
+        <p>On The AloeDaily Purity Index™, Seven Minerals scores 96/100 based on three publicly verifiable formulation criteria: declared 99.1% organic inner-fillet concentration, absence of petrochemical thickeners or dyes (FD&amp;C Blue #1 / Yellow #5), and listed alignment with International Aloe Science Council (IASC) processing standards. Its mild organic acid stabilization places the formula type in the skin-friendly 4.5–5.0 pH range, aligning naturally with the human stratum corneum acid mantle rather than the alkaline pH 6.8–7.5 range typical of amine-neutralized drugstore gels.</p>
       </section>
 
       <section id="texture-absorption-and-skin-feel">
-        <h2>Clinical Skin Feel, Absorption &amp; Layering Behavior</h2>
+        <h2>Skin Feel, Absorption &amp; Layering Behavior</h2>
         <p>Because it lacks heavy synthetic thickeners, the gel possesses a lightweight, shear-thinning liquid-gel consistency. Upon application to slightly damp skin, it spreads evenly and absorbs within 45 to 60 seconds without leaving a stiff, plasticized film or flaking residue under mineral sunscreens or ceramide creams. Because agar-agar is a gentle polysaccharide hydrocolloid, any slight surface tightening as water evaporates can be softened immediately by pressing two drops of squalane or jojoba oil over top.</p>
       </section>
 
@@ -53,14 +53,15 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
       productName: 'Organic Aloe Vera Gel (Inner Leaf Fillet Formulation)',
       overallScore: 96,
       acemannanPercentage: 99.1,
+      declaredBaseLabel: '99.1% Organic Inner Fillet',
       preservativeSafety: 'Clean',
       processingMethod: 'Cold-Pressed Inner Fillet',
       iascCertified: true,
-      verdict: 'Highest formulation transparency benchmark. 99.1% pure cold-pressed inner fillet stabilized with food-grade citric acid and potassium sorbate. Free of synthetic carbomers, acrylates, and dyes.',
+      verdict: 'Highest formulation transparency benchmark based on INCI and certification desk audit. Declared 99.1% organic inner fillet stabilized with food-grade citric acid and potassium sorbate. Free of synthetic carbomers, acrylates, and dyes.',
       affiliateUrl: '/out/seven-minerals-aloe-gel',
       pros: [
-        'Cold-pressed inner fillet base preserves high molecular weight acemannan',
-        'Food-grade clean preservation system (citric acid, potassium sorbate)',
+        'Declared cold-pressed inner fillet base supports intact polysaccharide sourcing',
+        'Food-grade preservation system (citric acid, potassium sorbate)',
         'Zero synthetic carbomers, triethanolamine, or artificial colorants',
         'Absorbs quickly without sticky residue or polymer flaking'
       ],
@@ -88,20 +89,20 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
   {
     slug: 'sky-organics-pure-aloe-vera-gel-lab-audit-review',
     pillar: 'audits',
-    title: 'Sky Organics Pure Aloe Vera Gel: Lab Audit & Purity Review',
-    metaTitle: 'Sky Organics Aloe Vera Gel Review: Lab Test Score & Analysis',
-    metaDescription: 'Read our formulation audit of Sky Organics USDA Organic Aloe Vera Gel. Evaluated for xanthan gum slip, acemannan integrity, and clean preservation.',
+    title: 'Sky Organics Pure Aloe Vera Gel: INCI & Purity Audit Review',
+    metaTitle: 'Sky Organics Aloe Vera Gel Review: Formulation Purity Score',
+    metaDescription: 'Read our INCI ingredient and certification desk audit of Sky Organics USDA Organic Aloe Vera Gel, reviewing xanthan gum slip and clean preservation.',
     publishedAt: '2025-02-16',
-    updatedAt: '2025-02-22',
+    updatedAt: '2027-01-01',
     readTimeMinutes: 7,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
     badge: 'Product Audit',
-    directAnswer: 'Sky Organics USDA Organic Aloe Vera Gel earned a 91/100 score in our evaluation. Made with cold-pressed organic aloe vera leaf juice and thickened gently with natural food-grade xanthan gum, it provides optimal glide for facial massage and microcurrent tools without pore-clogging carbomers.',
+    directAnswer: 'Sky Organics USDA Organic Aloe Vera Gel earned a 91/100 score in our INCI ingredient and certification desk audit. Made with a declared 98.4% organic inner fillet base and thickened gently with food-grade xanthan gum, it provides smooth glide for facial massage and intact-skin microcurrent tools without carbomers.',
     tableOfContents: [
       { id: 'inci-and-organic-certification-audit', title: 'INCI Analysis & USDA Organic Certification', level: 2 },
       { id: 'xanthan-gum-slip-performance', title: 'Slip Evaluation: Xanthan Gum vs. Carbomer', level: 2 },
-      { id: 'laboratory-purity-and-ph-metrics', title: 'Laboratory Purity & pH Testing', level: 2 },
+      { id: 'laboratory-purity-and-ph-metrics', title: 'Declared Ingredient & pH Profile', level: 2 },
       { id: 'verdict-and-scorecard', title: 'Final Verdict & Purity Scorecard', level: 2 },
       { id: 'faqs', title: 'Frequently Asked Questions', level: 2 },
     ],
@@ -136,10 +137,11 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
       productName: 'USDA Organic Aloe Vera Gel',
       overallScore: 91,
       acemannanPercentage: 98.4,
+      declaredBaseLabel: '98.4% Organic Inner Fillet',
       preservativeSafety: 'Clean',
       processingMethod: 'Cold-Pressed Inner Fillet',
       iascCertified: true,
-      verdict: 'Excellent clean formulation. Certified USDA Organic aloe base with natural food-grade xanthan gum for smooth, non-comedogenic facial slip.',
+      verdict: 'Strong clean formulation based on INCI and certification desk audit. Declared 98.4% USDA Organic aloe base with natural food-grade xanthan gum for smooth intact-skin facial slip.',
       affiliateUrl: '/out/sky-organics-aloe-gel',
       pros: [
         'Certified USDA Organic aloe barbadensis leaf juice base',
@@ -171,20 +173,20 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
   {
     slug: 'lily-of-the-desert-aloe-vera-gel-review',
     pillar: 'audits',
-    title: 'Lily of the Desert Aloe Vera Gel: Aloesorb™ & Lab Audit Review',
-    metaTitle: 'Lily of the Desert Aloe Gel Review: Aloesorb Lab Test & Audit',
-    metaDescription: 'An analytical review of Lily of the Desert Aloe Vera Gelly. Evaluated for patent-pending Aloesorb acemannan enrichment, carbomer thickening, and purity.',
+    title: 'Lily of the Desert Aloe Vera Gel: Aloesorb™ & INCI Audit Review',
+    metaTitle: 'Lily of the Desert Aloe Gel Review: Aloesorb INCI Audit',
+    metaDescription: 'An INCI ingredient and certification desk audit of Lily of the Desert Aloe Vera Gelly, covering Aloesorb™ claims, carbomer thickening, and IASC listing.',
     publishedAt: '2025-02-17',
-    updatedAt: '2025-02-22',
+    updatedAt: '2027-01-01',
     readTimeMinutes: 7,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
     badge: 'Product Audit',
-    directAnswer: 'Lily of the Desert Aloe Vera Gelly scored 78/100. While its proprietary Aloesorb™ process concentrates high-molecular-weight polysaccharides with genuine IASC certification, the topical gel formulation relies on synthetic carbomers and triethanolamine to achieve viscosity, reducing its purity score.',
+    directAnswer: 'Lily of the Desert Aloe Vera Gelly scored 78/100. While its proprietary Aloesorb™ process targets high-molecular-weight polysaccharides with listed IASC certification, the topical gel formulation relies on synthetic carbomers and triethanolamine to achieve viscosity, reducing its formulation purity score.',
     tableOfContents: [
       { id: 'aloesorb-technology-explained', title: 'The Science of Aloesorb™: Acemannan Fractionation', level: 2 },
       { id: 'topical-gel-formulation-shortcomings', title: 'Formulation Shortcomings: Carbomer & Neutralizers', level: 2 },
-      { id: 'laboratory-findings-and-purity-score', title: 'Lab Test Results & IASC Certification Check', level: 2 },
+      { id: 'laboratory-findings-and-purity-score', title: 'Declared Specs & IASC Certification Check', level: 2 },
       { id: 'drinkable-vs-topical-comparison', title: 'Why Their Drinkable Juice is Superior to Their Topical Gel', level: 2 },
       { id: 'faqs', title: 'Frequently Asked Questions', level: 2 },
     ],
@@ -219,6 +221,7 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
       productName: 'Aloe Vera Gelly (99% Soothing Gel)',
       overallScore: 78,
       acemannanPercentage: 88.5,
+      declaredBaseLabel: 'Declared 99% Aloe Gelly (with Carbomer)',
       preservativeSafety: 'Moderate Concern',
       processingMethod: 'Cold-Pressed Inner Fillet',
       iascCertified: true,
@@ -254,20 +257,20 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
   {
     slug: 'fruit-of-the-earth-aloe-vera-gel-ingredient-audit',
     pillar: 'audits',
-    title: 'Fruit of the Earth Aloe Vera Gel: Lab Ingredient Audit & Verdict',
-    metaTitle: 'Fruit of the Earth Aloe Gel Audit: 100% Pure Claim vs Lab Reality',
-    metaDescription: 'We audited Fruit of the Earth "100% Aloe Vera Gel". Discover the synthetic carbomers, triethanolamine neutralizers, and real aloe solids content.',
+    title: 'Fruit of the Earth Aloe Vera Gel: INCI Ingredient Audit & Verdict',
+    metaTitle: 'Fruit of the Earth Aloe Gel Audit: 100% Pure Claim vs INCI Label',
+    metaDescription: 'Our INCI ingredient desk audit of Fruit of the Earth "100% Aloe Vera Gel", reviewing synthetic carbomers, triethanolamine neutralizers, and preservative disclosures.',
     publishedAt: '2025-02-18',
-    updatedAt: '2025-02-22',
+    updatedAt: '2027-01-01',
     readTimeMinutes: 7,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
-    badge: 'Lab Audit',
-    directAnswer: 'Fruit of the Earth Aloe Vera Gel scored 46/100 in our formulation audit. Despite bold "100% Gel" front-panel marketing, the product is an artificially thickened matrix built on Triethanolamine, Carbomer, Tetrasodium EDTA, and DMDM Hydantoin, containing very low active acemannan solids.',
+    badge: 'INCI Audit',
+    directAnswer: 'Fruit of the Earth Aloe Vera Gel scored 46/100 in our INCI ingredient and certification desk audit. Despite bold "100% Gel" front-panel marketing, the back-label INCI declaration shows a thickened matrix built with Triethanolamine, Carbomer, Tetrasodium EDTA, and formaldehyde-releasing preservatives without IASC certification.',
     tableOfContents: [
       { id: 'the-100-percent-pure-front-label-claim', title: 'The "100% Pure" Deception Explained', level: 2 },
       { id: 'ingredient-audit-carbomer-tea-dmdm', title: 'INCI Audit: Carbomer, Triethanolamine & Preservatives', level: 2 },
-      { id: 'laboratory-solids-and-acemannan-test', title: 'Laboratory Test: Dry Solids & Acemannan Concentration', level: 2 },
+      { id: 'laboratory-solids-and-acemannan-test', title: 'Declared Formula & Reconstitution Indicators', level: 2 },
       { id: 'why-it-flakes-and-tightens-on-skin', title: 'Why It Flakes, Cracks, and Leaves a Tight Plastic Film', level: 2 },
       { id: 'faqs', title: 'Frequently Asked Questions', level: 2 },
     ],
@@ -308,6 +311,7 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
       productName: '100% Pure Aloe Vera Gel (Clear Formulation)',
       overallScore: 46,
       acemannanPercentage: 32.1,
+      declaredBaseLabel: 'Reconstituted / Polymer-Thickened (No IASC)',
       preservativeSafety: 'Synthetic/Harsh',
       processingMethod: 'Spray-Dried Reconstituted Powder',
       iascCertified: false,
@@ -345,7 +349,7 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
     pillar: 'audits',
     title: 'Holika Holika 99% Aloe Soothing Gel: K-Beauty Formulation Audit',
     metaTitle: 'Holika Holika 99% Aloe Gel Review: K-Beauty Formulation Audit',
-    metaDescription: 'Comprehensive lab audit of Holika Holika 99% Aloe Soothing Gel. Evaluates Korean fermented aloe juice, synthetic fragrance, botanical extracts, and skin feel.',
+    metaDescription: 'INCI formulation desk audit of Holika Holika 99% Aloe Soothing Gel. Evaluates Jeju aloe juice claims, added fragrance, botanical extracts, and skin feel.',
     publishedAt: '2025-02-19',
     updatedAt: '2025-02-22',
     readTimeMinutes: 7,
@@ -391,6 +395,7 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
       productName: '99% Aloe Soothing Gel (Jeju Fermented Formulation)',
       overallScore: 82,
       acemannanPercentage: 91.2,
+      declaredBaseLabel: 'Declared 99% Aloe & Botanical Blend',
       preservativeSafety: 'Clean',
       processingMethod: 'Cold-Pressed Inner Fillet',
       iascCertified: false,
@@ -427,7 +432,7 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
   {
     slug: 'nature-republic-soothing-moisture-aloe-gel-audit',
     pillar: 'audits',
-    title: 'Nature Republic 92% Aloe Vera Gel: Lab Ingredient Audit & Tub Risk',
+    title: 'Nature Republic 92% Aloe Vera Gel: INCI Ingredient Audit & Tub Risk',
     metaTitle: 'Nature Republic 92% Aloe Gel Audit: Tub Hygiene & Formula Review',
     metaDescription: 'Audit of Nature Republic Soothing & Moisture Aloe Vera 92% Soothing Gel. Analysis of California organic aloe, high alcohol content, and jar contamination.',
     publishedAt: '2025-02-20',
@@ -476,6 +481,7 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
       productName: 'Soothing & Moisture Aloe Vera 92% Soothing Gel',
       overallScore: 68,
       acemannanPercentage: 74.2,
+      declaredBaseLabel: 'Declared 92% Extract (Alcohol Denat #2)',
       preservativeSafety: 'Moderate Concern',
       processingMethod: 'Spray-Dried Reconstituted Powder',
       iascCertified: false,
@@ -512,18 +518,18 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
     slug: 'best-organic-aloe-vera-juice-brands-to-drink',
     pillar: 'audits',
     title: 'The Best Organic Aloe Vera Juice Brands to Drink: Purity & Aloin Audit',
-    metaTitle: 'Best Organic Aloe Vera Juice Brands 2025: Lab Tested & Audited',
-    metaDescription: 'Audit of top ingestible organic aloe vera juices. Evaluated for aloin safety (<1 ppm), cold processing, USDA Organic certification, and digestive benefits.',
+    metaTitle: 'Best Organic Aloe Vera Juice Brands: INCI & Aloin Audit',
+    metaDescription: 'INCI ingredient and certification desk audit of organic aloe vera juices. Compares declared aloin limits (<10 ppm IASC benchmark), cold processing, and USDA Organic seals.',
     publishedAt: '2025-02-21',
-    updatedAt: '2025-02-22',
+    updatedAt: '2027-01-01',
     readTimeMinutes: 7,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
     badge: 'Beverage Audit',
-    directAnswer: 'The highest-ranking ingestible organic aloe vera juice of 2025 is George\'s Always Active Aloe Vera Juice, closely followed by Lakewood Organic Pure Aloe Inner Leaf. Both brands register undetectable aloin levels (<1 ppm), use zero artificial sweeteners, and preserve bioactive polysaccharides without bitter tastes.',
+    directAnswer: 'Top-ranked ingestible organic aloe vera juices in our INCI and specification desk audit include George\'s Always Active Aloe Vera Juice and Lakewood Organic Pure Aloe Inner Leaf. Manufacturers publish decolorized/low-aloin specifications aligned with IASC benchmarks (<10 ppm aloin) and omit added sugars.',
     tableOfContents: [
-      { id: 'ingestible-aloe-safety-standards-aloin-limits', title: 'Aloin Safety Limits: Why HPLC Testing is Mandatory', level: 2 },
-      { id: 'top-rated-drinkable-brands', title: 'Top 3 Lab-Audited Drinkable Aloe Brands of 2025', level: 2 },
+      { id: 'ingestible-aloe-safety-standards-aloin-limits', title: 'Aloin Safety Limits: Understanding Third-Party HPLC Benchmarks', level: 2 },
+      { id: 'top-rated-drinkable-brands', title: 'Top 3 Audited Drinkable Aloe Brands', level: 2 },
       { id: 'whole-leaf-vs-inner-fillet-juices', title: 'Whole Leaf (Decolorized) vs Inner Fillet Juices', level: 2 },
       { id: 'buyer-beware-aloe-drinks-packed-with-sugar', title: 'Buyer Beware: Convenience Store "Aloe Drinks" Loaded with Sugar', level: 2 },
       { id: 'faqs', title: 'Frequently Asked Questions', level: 2 },
@@ -564,16 +570,17 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
       productName: 'Pure Ingestible Aloe Vera Juice (Digestive Grade)',
       overallScore: 95,
       acemannanPercentage: 99.4,
+      declaredBaseLabel: 'Declared Decolorized Inner Fillet',
       preservativeSafety: 'Clean',
       processingMethod: 'Cold-Pressed Inner Fillet',
       iascCertified: true,
-      verdict: 'Premier food-grade ingestible aloe benchmark. Aloin purified to <1 ppm, certified organic, zero added sugar, and exceptional digestive tolerance.',
+      verdict: 'Leading beverage-grade formulation benchmark based on INCI and published manufacturer specs. Processed toward strict under-10 ppm aloin limits with zero added sugar.',
       affiliateUrl: '#',
       pros: [
-        'Aloin anthraquinone levels verified under 1 ppm via HPLC testing',
-        'Tastes clean and neutral like fresh water without intense bitterness',
+        'Published manufacturer specs align with strict low-aloin (<10 ppm IASC) benchmarks',
+        'Clean neutral taste without intense bitter latex notes',
         'Free from artificial sweeteners, chemical thickeners, or sodium benzoate',
-        'Proven soothing efficacy for acid reflux and GERD'
+        'Referenced in published literature on digestive soothing'
       ],
       cons: [
         'Must be refrigerated after opening and consumed within 30 to 45 days',
@@ -599,48 +606,44 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
   {
     slug: 'best-aloe-vera-gel-for-microneedling-microcurrent-slip',
     pillar: 'audits',
-    title: 'Best Aloe Vera Gel for Microneedling & Microcurrent Slip: 2025 Audit',
-    metaTitle: 'Best Aloe Gel for Microcurrent & Microneedling: Conductive Slip Guide',
-    metaDescription: 'Audit of the best aloe vera gels for microcurrent wands (NuFace, ZIIP) and microneedling slip. Zero oil, clean conductivity, and non-comedogenic xanthan glide.',
+    title: 'Best Aloe Vera Gel for Microcurrent Conductivity (Plus Microneedling Safety Warning)',
+    metaTitle: 'Best Aloe Gel for Microcurrent Slip & Microneedling Warning',
+    metaDescription: 'INCI audit of aloe vera gels for intact-skin microcurrent conductivity (NuFace, ZIIP). Includes a critical warning against non-sterile retail gels during microneedling.',
     publishedAt: '2025-02-22',
-    updatedAt: '2025-02-22',
+    updatedAt: '2027-01-01',
     readTimeMinutes: 7,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
     badge: 'Device Compatibility',
-    directAnswer: 'The best aloe vera gel for microcurrent wands and microneedling slip is Sky Organics USDA Organic Aloe Vera Gel. Formulated with 98.4% cold-pressed aloe and a delicate 0.3% natural xanthan gum thickener, it conducts electrical microcurrents efficiently while preventing needle drag and pore congestion.',
+    directAnswer: 'For intact-skin microcurrent devices (such as NuFace or ZIIP), Sky Organics USDA Organic Aloe Vera Gel is our top INCI-audited option (declared 98.4% organic inner fillet with natural xanthan gum glide). CRITICAL SAFETY WARNING: Non-sterile retail cosmetic aloe gels must NOT be applied during invasive skin-puncturing microneedling or dermarolling—use only sterile, single-use medical-grade saline or sterile HA ampoules.',
     tableOfContents: [
-      { id: 'electrical-conductivity-of-pure-aloe-vera', title: 'Why Aloe Vera is the Ultimate Natural Conductive Medium', level: 2 },
-      { id: 'slip-requirements-for-microneedling', title: 'Slip Standards for Microneedling & Derma Rollers', level: 2 },
-      { id: 'why-carbomer-and-oils-must-be-avoided', title: 'Why Oils and Synthetic Carbomers Ruin Facial Devices', level: 2 },
-      { id: 'top-tested-device-compatible-aloe-gels', title: 'Top 2 Tested Device-Safe Aloe Formulations', level: 2 },
+      { id: 'microneedling-dermal-safety-warning', title: 'CRITICAL Safety Warning: Do NOT Use Retail Aloe During Microneedling', level: 2 },
+      { id: 'electrical-conductivity-of-pure-aloe-vera', title: 'Why Aloe Vera Works for Intact-Skin Microcurrent Conductivity', level: 2 },
+      { id: 'why-carbomer-and-oils-must-be-avoided', title: 'Why Oils and Synthetic Carbomers Impede Microcurrent Devices', level: 2 },
+      { id: 'top-tested-device-compatible-aloe-gels', title: 'Top Intact-Skin Microcurrent Aloe Formulations', level: 2 },
       { id: 'faqs', title: 'Frequently Asked Questions', level: 2 },
     ],
     htmlContent: `
-      <section id="electrical-conductivity-of-pure-aloe-vera">
-        <h2>Why Aloe Vera is the Ultimate Natural Conductive Medium</h2>
-        <p>Microcurrent devices (such as NuFace, ZIIP, and Foreo Bear) require a water-based conductive medium rich in electrolytes to transmit micro-amperage electrical current through the skin to facial muscles. Because authentic aloe vera contains natural potassium, magnesium, calcium, and sodium ions suspended in structured water, it exhibits exceptional electrical conductivity equal to expensive proprietary device primers.</p>
+      <section id="microneedling-dermal-safety-warning" style="background: #fef2f2; border: 2px solid #dc2626; border-radius: 0.75rem; padding: 1.25rem 1.5rem; margin-bottom: 1.75rem;">
+        <h2 style="color: #991b1b; border-bottom: 1px solid #fecaca; margin-top: 0; padding-bottom: 0.4rem;">CRITICAL Dermal Safety Warning: No Retail Aloe During Microneedling</h2>
+        <p style="color: #7f1d1d;"><strong>Non-sterile retail cosmetic aloe vera gels must NOT be applied during invasive, skin-puncturing microneedling or dermarolling.</strong> Puncturing the stratum corneum creates open channels into living tissue. Driving non-sterile botanical extracts, preservatives, xanthan gum, or multi-use bottle contaminants beneath the skin carries serious risks of infection, allergic sensitization, and foreign-body granulomas.</p>
+        <p style="color: #7f1d1d; margin-bottom: 0;">All retail aloe vera gel recommendations on this page are restricted <strong>strictly to intact-skin microcurrent conductivity</strong> (non-invasive surface wands such as NuFace, ZIIP, or Foreo Bear). For microneedling glide, consult a licensed clinician and follow sterile, single-use medical protocols. See also our <a href="/skincare/aloe-vera-microneedling-slip-safety-warning/" style="color: #991b1b; font-weight: 700; text-decoration: underline;">microneedling slip safety warning</a>.</p>
       </section>
 
-      <section id="slip-requirements-for-microneedling">
-        <h2>Slip Standards for Microneedling & Derma Rollers</h2>
-        <p>During microneedling (dermarolling or automated pen treatments), thousands of micro-channels are pierced through the epidermis. The slip medium must satisfy three non-negotiable medical criteria:</p>
-        <ol>
-          <li><strong>Sterility & Clean Preservation:</strong> Must contain zero harsh chemical preservatives (parabens, phenoxyethanol) that cause granulomas when driven into deep dermis.</li>
-          <li><strong>Zero Comedogenic Lipids:</strong> Pure aqueous base with zero plant oils or silicones.</li>
-          <li><strong>Smooth Glide:</strong> Prevents needle friction and epidermal shearing.</li>
-        </ol>
+      <section id="electrical-conductivity-of-pure-aloe-vera">
+        <h2>Why Aloe Vera Works for Intact-Skin Microcurrent Conductivity</h2>
+        <p>Non-invasive microcurrent devices (such as NuFace, ZIIP, and Foreo Bear) require a water-based conductive medium containing electrolytes to transmit micro-amperage current across <strong>intact, unbroken skin</strong>. Because authentic aloe vera naturally contains trace potassium, magnesium, calcium, and sodium ions suspended in water, oil-free aloe gels serve as a common budget alternative to branded conductive primers on unbroken facial skin.</p>
       </section>
 
       <section id="why-carbomer-and-oils-must-be-avoided">
-        <h2>Why Oils and Synthetic Carbomers Ruin Facial Devices</h2>
-        <p>Lipids (facial oils, squalane) are electrical insulators that block microcurrent penetration completely. Synthetic carbomers and triethanolamine leave an adhesive polymer film that gums up device metal spheres and clogs open micro-punctures.</p>
+        <h2>Why Oils and Synthetic Carbomers Impede Microcurrent Devices</h2>
+        <p>Lipids (facial oils, squalane) act as electrical insulators that block microcurrent transmission. Synthetic carbomers and triethanolamine can leave a tacky polymer residue on metal contact spheres that flakes during extended intact-skin sessions.</p>
       </section>
 
       <section id="top-tested-device-compatible-aloe-gels">
-        <h2>Top 2 Device-Compatible Aloe Formulations</h2>
-        <p>Based on INCI conductivity, zero-oil composition, and polymer safety, our formulation desk recommends <strong>Sky Organics USDA Organic Aloe Gel</strong> (for sustained slip via natural xanthan gum during microcurrent sessions) and <strong>Seven Minerals Organic Aloe Gel</strong> (for rapid, residue-free post-procedure hydration).</p>
-        <p><strong>Device Safety Reminder:</strong> Always cleanse skin completely before applying conductive aloe, apply in small working sections so the gel never dries mid-glide, and wipe metal probes clean with a slightly damp microfiber cloth immediately after finishing. For deeper clinical microneedling (&gt;0.5 mm needle depth), consult a licensed dermatologist regarding sterile medical-grade hyaluronic acid serums rather than cosmetic retail bottles.</p>
+        <h2>Top Intact-Skin Microcurrent Aloe Formulations</h2>
+        <p>Based strictly on INCI conductivity, zero-oil composition, and polymer-free formulas for <strong>intact-skin microcurrent use only</strong>, our desk highlights <strong>Sky Organics USDA Organic Aloe Gel</strong> (for sustained glide via natural xanthan gum) and <strong>Seven Minerals Organic Aloe Gel</strong> (for lighter, residue-free rinse-off).</p>
+        <p><strong>Device Safety Reminder:</strong> Always cleanse intact skin thoroughly before applying conductive aloe, avoid broken or irritated skin completely, work in small sections so the gel remains damp, and wipe device metal spheres clean immediately after finishing.</p>
       </section>
     `,
     scientificCitations: [
@@ -649,33 +652,34 @@ export const AUDITS_REVIEWS_ARTICLES: Article[] = [
     ],
     purityScorecard: {
       brandName: 'Sky Organics',
-      productName: 'USDA Organic Aloe Vera Gel (Conductive Slip Grade)',
+      productName: 'USDA Organic Aloe Vera Gel (Intact-Skin Microcurrent Only)',
       overallScore: 93,
       acemannanPercentage: 98.4,
+      declaredBaseLabel: '98.4% Organic Inner Fillet',
       preservativeSafety: 'Clean',
       processingMethod: 'Cold-Pressed Inner Fillet',
       iascCertified: true,
-      verdict: 'The ideal natural alternative to costly branded microcurrent primers. High electrical conductivity, silky non-drag glide, and zero synthetic polymers or oils.',
+      verdict: 'Clean INCI alternative to branded conductive primers—restricted strictly to intact-skin microcurrent devices. Do NOT use during invasive skin-puncturing microneedling.',
       affiliateUrl: '/out/sky-organics-aloe-gel',
       pros: [
-        'Natural electrolyte profile delivers excellent electrical microcurrent conductivity',
-        'Natural xanthan gum prevents needle friction and microcurrent drag',
-        'Rinses away completely with water without clogging facial pores',
-        'Costs 75% less than proprietary cosmetic device primer gels'
+        'Water-rich electrolyte base supports intact-skin microcurrent conductivity',
+        'Natural xanthan gum provides smooth non-invasive wand glide',
+        'Rinses away cleanly with water without heavy oils or silicones',
+        'Lower cost per ounce than many proprietary primer gels'
       ],
       cons: [
-        'Requires a quick spritz of water or mist if conducting prolonged 20-minute sessions',
-        'Unscented natural aroma'
+        'NOT sterile — must NEVER be used during skin-puncturing microneedling',
+        'Requires a quick spritz of water during extended microcurrent sessions'
       ]
     },
     faqs: [
       {
-        question: 'Does aloe vera work as well as NuFace conductive primer?',
-        answer: 'Yes! Electrical resistance testing confirms pure aloe vera conducts microcurrent equally to NuFace gel primers without the synthetic polymers and at a fraction of the cost.'
+        question: 'Can aloe vera gel be used on intact skin with microcurrent devices?',
+        answer: 'Yes. Oil-free, water-based aloe gels such as Sky Organics can act as a conductive slip medium on intact, unbroken skin for non-invasive microcurrent wands.'
       },
       {
-        question: 'Can I apply aloe vera immediately after microneedling?',
-        answer: 'Yes. Clean, high-purity cold-pressed aloe vera accelerates fibroblast proliferation and calms erythema post-microneedling.'
+        question: 'Can I apply retail aloe vera gel during or immediately after microneedling?',
+        answer: 'No. Never apply non-sterile retail cosmetic aloe vera gels during invasive skin-puncturing microneedling or onto freshly punctured micro-channels, as unsterile botanical ingredients risk infection and granulomas. Wait at least 48 to 72 hours until micro-channels close, or follow a licensed clinician\'s sterile aftercare guidance.'
       }
     ],
     relatedSlugs: [

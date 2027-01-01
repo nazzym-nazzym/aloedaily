@@ -1,7 +1,11 @@
 import { PILLARS } from '../data/pillars';
 import { PillarId } from '../data/types';
-import { getArticleBySlug, getArticlesByAuthor, getArticlesByReviewer, getArticlesByPillar } from '../data/articles';
-import { AUTHORS } from '../data/authors';
+import { getArticleBySlug, getArticlesByPillar } from '../data/articles';
+import {
+  EDITORIAL_PUBLISHER_ABSOLUTE_URL,
+  EDITORIAL_PUBLISHER_NAME,
+  EDITORIAL_PUBLISHER_SCHEMA_DESCRIPTION,
+} from '../data/authors';
 import { renderBaseLayout, BaseLayoutOptions } from '../templates/layouts/base';
 import { renderHomePage } from '../templates/pages/home';
 import { renderPillarHubPage } from '../templates/pages/pillar-hub';
@@ -9,7 +13,6 @@ import { renderArticlePage } from '../templates/pages/article';
 import { renderAboutPage } from '../templates/pages/about';
 import { renderSpanishHomePage } from '../templates/pages/spanish-home';
 import { renderEditorialPolicyPage } from '../templates/pages/editorial-policy';
-import { renderReviewBoardPage } from '../templates/pages/review-board';
 import { renderAuthorPage } from '../templates/pages/author';
 import { renderContactPage } from '../templates/pages/contact';
 import { renderPrivacyPage } from '../templates/pages/privacy';
@@ -163,9 +166,9 @@ export async function routeRequest(request: Request, url: URL, env?: any): Promi
     const searchQuery = (url.searchParams.get('s') || '').trim();
     const canonical = `${SITE_CONFIG.url}/`;
     const homeTitle = searchQuery
-      ? `Search Results for "${searchQuery}" | ${SITE_CONFIG.name}`
-      : 'Aloe Daily: Pure Aloe Vera Science, Skincare Protocols & Plant Care Guides';
-    const homeDesc = 'Evidence-based protocols for pure aloe vera skincare, ingestible safety, plant cultivation, and independent product audits. Backed by peer-reviewed clinical science.';
+      ? `Search "${searchQuery}" | ${SITE_CONFIG.name}`
+      : `Aloe Vera Guides, INCI Audits & Plant Care | ${SITE_CONFIG.name}`;
+    const homeDesc = 'Educational botanical guides for pure aloe vera skincare, aloin safety literature, plant cultivation, and INCI ingredient desk audits.';
 
     const schema = buildPageSchemaGraph({
       breadcrumbs: [],
@@ -202,8 +205,8 @@ export async function routeRequest(request: Request, url: URL, env?: any): Promi
   // 5b. Spanish Edition Homepage (/es/ or /es)
   if (pathname === '/es/' || pathname === '/es') {
     const canonical = `${SITE_CONFIG.url}/es/`;
-    const homeTitle = 'AloeDaily en Español: Ciencia Botánica de la Sábila, Protocolos y Cuidado';
-    const homeDesc = 'Guías clínicas basadas en evidencia sobre la sábila (aloe vera), eliminación segura de aloína, cuidado de la planta, y pruebas caseras de pureza.';
+    const homeTitle = `Guías de Sábila, Cultivo y Auditorías INCI | ${SITE_CONFIG.name}`;
+    const homeDesc = 'Guías educativas basadas en literatura revisada por pares sobre la sábila (aloe vera), eliminación segura de aloína, cultivo y auditorías de ingredientes INCI.';
 
     const schema = buildPageSchemaGraph({
       breadcrumbs: [{ name: 'Inicio', url: '/es/' }],
@@ -236,16 +239,16 @@ export async function routeRequest(request: Request, url: URL, env?: any): Promi
   if (pathname === '/about/' || pathname === '/about') {
     const canonical = `${SITE_CONFIG.url}/about/`;
     const schema = buildPageSchemaGraph({
-      breadcrumbs: [{ name: 'Home', url: '/' }, { name: 'About AloeDaily', url: '/about/' }],
+      breadcrumbs: [{ name: 'Home', url: '/' }, { name: 'About Aloe Daily', url: '/about/' }],
       canonicalUrl: canonical,
-      pageTitle: `About AloeDaily: Editorial Standards & Research Desks`,
-      pageDescription: 'Meet the botanical science, horticulture, and cosmetic formulation desks behind AloeDaily. Review our editorial fact-checking and purity testing standards.',
+      pageTitle: `About & Editorial Standards | ${SITE_CONFIG.name}`,
+      pageDescription: 'Learn about Aloe Daily, our non-medical editorial mission, literature sourcing principles, and INCI ingredient desk audit methodology.',
       pageType: 'AboutPage',
     });
 
     const html = renderPage({
-      title: `About AloeDaily: Editorial Desks & Scientific Standards`,
-      metaDescription: 'Meet our botanical science, horticulture, and cosmetic formulation desks. Review our editorial fact-checking and purity testing standards.',
+      title: `About & Editorial Standards | ${SITE_CONFIG.name}`,
+      metaDescription: 'Learn about Aloe Daily, our non-medical editorial mission, literature sourcing principles, and INCI ingredient desk audit methodology.',
       canonicalUrl: canonical,
       schemaJson: schema,
       contentHtml: renderAboutPage(),
@@ -260,18 +263,18 @@ export async function routeRequest(request: Request, url: URL, env?: any): Promi
     const schema = buildPageSchemaGraph({
       breadcrumbs: [
         { name: 'Home', url: '/' },
-        { name: 'About AloeDaily', url: '/about/' },
+        { name: 'About Aloe Daily', url: '/about/' },
         { name: 'Editorial & Fact-Checking Policy', url: '/editorial-policy/' },
       ],
       canonicalUrl: canonical,
       pageTitle: `Editorial & Fact-Checking Policy | ${SITE_CONFIG.name}`,
-      pageDescription: 'Our rigorous scientific standard for botanical medicine, clinical citations, and zero-sponsored product reviews.',
+      pageDescription: 'Our non-medical documentation standards covering primary literature citations, INCI ingredient desk audits, disclosures, and corrections.',
       pageType: 'AboutPage',
     });
 
     const html = renderPage({
       title: `Editorial & Fact-Checking Policy | ${SITE_CONFIG.name}`,
-      metaDescription: 'Our rigorous scientific standard for botanical medicine, clinical citations, and zero-sponsored product reviews.',
+      metaDescription: 'Our non-medical documentation standards covering primary literature citations, INCI ingredient desk audits, disclosures, and corrections.',
       canonicalUrl: canonical,
       schemaJson: schema,
       contentHtml: renderEditorialPolicyPage(),
@@ -280,27 +283,26 @@ export async function routeRequest(request: Request, url: URL, env?: any): Promi
     return new Response(html, { status: 200, headers: getCacheHeaders('html') });
   }
 
-  // 6c. Dedicated Medical & Botanical Review Board (/review-board/)
-  if (pathname === '/review-board/' || pathname === '/review-board') {
-    const canonical = `${SITE_CONFIG.url}/review-board/`;
+  // 6c. Dedicated Editorial Standards & Publisher Profile (/author — exact canonical URL, no trailing slash)
+  if (pathname === '/author') {
+    const canonical = EDITORIAL_PUBLISHER_ABSOLUTE_URL;
     const schema = buildPageSchemaGraph({
       breadcrumbs: [
         { name: 'Home', url: '/' },
-        { name: 'About AloeDaily', url: '/about/' },
-        { name: 'Review Board', url: '/review-board/' },
+        { name: 'Editorial Standards & Publisher Profile', url: '/author' },
       ],
       canonicalUrl: canonical,
-      pageTitle: `Medical & Botanical Review Board | ${SITE_CONFIG.name}`,
-      pageDescription: 'Meet the clinical and botanical research desks that peer-review all medical, skincare, and horticultural protocols on AloeDaily.',
-      pageType: 'AboutPage',
+      pageTitle: `Editorial Standards & Publisher Profile | ${SITE_CONFIG.name}`,
+      pageDescription: EDITORIAL_PUBLISHER_SCHEMA_DESCRIPTION,
+      pageType: 'ProfilePage',
     });
 
     const html = renderPage({
-      title: `Medical & Botanical Review Board | ${SITE_CONFIG.name}`,
-      metaDescription: 'Meet the clinical and botanical research desks that peer-review all medical, skincare, and horticultural protocols on AloeDaily.',
+      title: `Editorial Standards & Publisher Profile | ${SITE_CONFIG.name}`,
+      metaDescription: EDITORIAL_PUBLISHER_SCHEMA_DESCRIPTION,
       canonicalUrl: canonical,
       schemaJson: schema,
-      contentHtml: renderReviewBoardPage(),
+      contentHtml: renderAuthorPage(),
     });
 
     return new Response(html, { status: 200, headers: getCacheHeaders('html') });
@@ -310,16 +312,16 @@ export async function routeRequest(request: Request, url: URL, env?: any): Promi
   if (pathname === '/contact/' || pathname === '/contact') {
     const canonical = `${SITE_CONFIG.url}/contact/`;
     const schema = buildPageSchemaGraph({
-      breadcrumbs: [{ name: 'Home', url: '/' }, { name: 'Contact & Editorial Desks', url: '/contact/' }],
+      breadcrumbs: [{ name: 'Home', url: '/' }, { name: 'Contact', url: '/contact/' }],
       canonicalUrl: canonical,
-      pageTitle: `Contact AloeDaily Editorial & Research Desks`,
-      pageDescription: 'Submit clinical citation corrections, peer-reviewed study feedback, or press interview requests directly to the AloeDaily editorial desk.',
+      pageTitle: `Contact & Corrections | ${SITE_CONFIG.name}`,
+      pageDescription: `Submit source corrections, INCI formulation updates, or press inquiries to ${EDITORIAL_PUBLISHER_NAME} at contact@aloedaily.com.`,
       pageType: 'ContactPage',
     });
 
     const html = renderPage({
-      title: `Editorial & Press Contact | ${SITE_CONFIG.name}`,
-      metaDescription: 'Submit clinical citation inquiries, press interviews, or protocol corrections to the AloeDaily editorial desk.',
+      title: `Contact & Corrections | ${SITE_CONFIG.name}`,
+      metaDescription: `Submit source corrections, INCI formulation updates, or press inquiries to ${EDITORIAL_PUBLISHER_NAME} at contact@aloedaily.com.`,
       canonicalUrl: canonical,
       schemaJson: schema,
       contentHtml: renderContactPage(),
@@ -335,13 +337,13 @@ export async function routeRequest(request: Request, url: URL, env?: any): Promi
       breadcrumbs: [{ name: 'Home', url: '/' }, { name: 'Privacy Policy', url: '/privacy/' }],
       canonicalUrl: canonical,
       pageTitle: `Privacy Policy & Data Governance | ${SITE_CONFIG.name}`,
-      pageDescription: 'AloeDaily data protection, Google AdSense advertising cookies disclosure, CCPA/GDPR compliance, and affiliate disclosure.',
+      pageDescription: 'Aloe Daily data protection, Google AdSense advertising cookies disclosure, CCPA/GDPR compliance, and affiliate disclosure.',
       pageType: 'WebPage',
     });
 
     const html = renderPage({
       title: `Privacy Policy & Data Governance | ${SITE_CONFIG.name}`,
-      metaDescription: 'AloeDaily data protection, Google AdSense advertising cookies disclosure, CCPA/GDPR compliance, and affiliate disclosure.',
+      metaDescription: 'Aloe Daily data protection, Google AdSense advertising cookies disclosure, CCPA/GDPR compliance, and affiliate disclosure.',
       canonicalUrl: canonical,
       schemaJson: schema,
       contentHtml: renderPrivacyPage(),
@@ -356,14 +358,14 @@ export async function routeRequest(request: Request, url: URL, env?: any): Promi
     const schema = buildPageSchemaGraph({
       breadcrumbs: [{ name: 'Home', url: '/' }, { name: 'Terms of Service', url: '/terms/' }],
       canonicalUrl: canonical,
-      pageTitle: `Terms of Service & Editorial Disclaimers | ${SITE_CONFIG.name}`,
-      pageDescription: 'Terms of service, educational medical disclaimer, FDA compliance notice, and independent testing guidelines for AloeDaily.com.',
+      pageTitle: `Terms of Service & Disclaimers | ${SITE_CONFIG.name}`,
+      pageDescription: 'Terms of service, non-medical educational disclaimer, FDA compliance notice, and INCI desk audit guidelines for AloeDaily.com.',
       pageType: 'WebPage',
     });
 
     const html = renderPage({
       title: `Terms of Service & Disclaimers | ${SITE_CONFIG.name}`,
-      metaDescription: 'Terms of service, educational medical disclaimer, FDA compliance notice, and independent testing guidelines for AloeDaily.com.',
+      metaDescription: 'Terms of service, non-medical educational disclaimer, FDA compliance notice, and INCI desk audit guidelines for AloeDaily.com.',
       canonicalUrl: canonical,
       schemaJson: schema,
       contentHtml: renderTermsPage(),
@@ -372,47 +374,13 @@ export async function routeRequest(request: Request, url: URL, env?: any): Promi
     return new Response(html, { status: 200, headers: getCacheHeaders('html') });
   }
 
-  // 10. Author Profile Pages (/authors/:authorId/)
-  if (pathname.startsWith('/authors/')) {
-    const authorId = pathname.replace('/authors/', '').replace(/\/$/, '');
-    const author = AUTHORS[authorId];
-
-    if (author) {
-      const canonical = `${SITE_CONFIG.url}/authors/${author.id}/`;
-      const authoredArticles = getArticlesByAuthor(author.id);
-      const reviewedArticles = getArticlesByReviewer(author.id);
-
-      const schema = buildPageSchemaGraph({
-        breadcrumbs: [
-          { name: 'Home', url: '/' },
-          { name: 'Editorial Desks', url: '/about/' },
-          { name: author.name, url: `/authors/${author.id}/` },
-        ],
-        canonicalUrl: canonical,
-        pageTitle: `${author.name} (${author.credentials}) - Profile & Clinical Articles`,
-        pageDescription: author.bio,
-        pageType: 'ProfilePage',
-      });
-
-      const html = renderPage({
-        title: `${author.name} - Profile & Articles | ${SITE_CONFIG.name}`,
-        metaDescription: author.bio,
-        canonicalUrl: canonical,
-        schemaJson: schema,
-        contentHtml: renderAuthorPage(author, authoredArticles, reviewedArticles),
-      });
-
-      return new Response(html, { status: 200, headers: getCacheHeaders('html') });
-    }
-  }
-
   // 11. Pillar Hub Routes (/:pillar/)
   const PILLAR_SEO_TITLES: Record<PillarId, string> = {
-    skincare: 'Aloe Vera Skincare Guide: Clinical Protocols for Acne, Barrier Repair & Anti-Aging',
-    'hair-care': 'Aloe Vera for Hair & Scalp: Follicle Restoration & Biome Protocols',
-    health: 'Aloe Vera Juice Health Science: Aloin Safety Limits, Digestion & Dosage',
-    cultivation: 'Aloe Vera Plant Care & Cultivation: Harvesting, Soil & Emergency Rot Rescue',
-    audits: 'Best Pure Aloe Vera Gel Audits & Lab Tests: Purity Index™ Reviews',
+    skincare: `Aloe Vera Skincare Guide | ${SITE_CONFIG.name}`,
+    'hair-care': `Aloe Vera for Hair & Scalp Guide | ${SITE_CONFIG.name}`,
+    health: `Aloe Vera Juice Safety & Digestion Guide | ${SITE_CONFIG.name}`,
+    cultivation: `Aloe Vera Plant Care & Cultivation Guide | ${SITE_CONFIG.name}`,
+    audits: `Pure Aloe Vera Gel INCI Audits | ${SITE_CONFIG.name}`,
   };
 
   const segments = pathname.replace(/^\/+|\/+$/g, '').split('/');

@@ -13,7 +13,7 @@ export const SKINCARE_BARRIER_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Skincare Guide',
     directAnswer: 'Yes, combining aloe vera with physiological ceramides accelerates damaged skin barrier recovery faster than using either ingredient alone. Aloe vera provides the essential water phase and bioactive acemannan to rehydrate parched keratinocytes, while ceramides (along with cholesterol and free fatty acids) rebuild the lipid mortar that locks in moisture and halts transepidermal water loss.',
     tableOfContents: [
       { id: 'barrier-anatomy', title: 'The Brick-and-Mortar Barrier Architecture', level: 2 },
@@ -63,7 +63,7 @@ export const SKINCARE_BARRIER_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Skincare Guide',
     directAnswer: 'Yes, "slugging" (applying a micro-thin layer of petrolatum) over pure aloe vera gel is one of the most effective overnight barrier-repair treatments in dermatology. Aloe provides intense water-binding acemannan polysaccharides, while petrolatum reduces transepidermal water loss (TEWL) by over 98%. However, this method should only be used over pure aloe on non-acne-prone skin.',
     tableOfContents: [
       { id: 'what-is-slugging', title: 'What is Slugging & How Does it Function?', level: 2 },
@@ -118,7 +118,7 @@ export const SKINCARE_BARRIER_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Skincare Guide',
     directAnswer: 'Pure aloe vera gel provides clinically proven cooling relief for atopic dermatitis and eczema by curbing pruritus (itching) and reducing secondary bacterial colonisation by Staphylococcus aureus. However, individuals with eczema have compromised skin barriers and are prone to contact allergies. Only 100% decolorized, fragrance-free aloe vera—strictly free of aloin latex—should be used after patch testing.',
     tableOfContents: [
       { id: 'eczema-barrier-defect', title: 'The Eczema Barrier Defect & Microbial Colonization', level: 2 },
@@ -165,7 +165,7 @@ export const SKINCARE_BARRIER_ARTICLES: Article[] = [
   {
     slug: 'aloe-vera-hyaluronic-acid-comparison',
     pillar: 'skincare',
-    title: 'Aloe Vera vs. Hyaluronic Acid: Which Hydrates Better? A Cosmetic Chemist Analysis',
+    title: 'Aloe Vera vs. Hyaluronic Acid: Which Hydrates Better? An INCI & Formulation Analysis',
     metaTitle: 'Aloe Vera vs Hyaluronic Acid: Which Hydrates Better?',
     metaDescription: 'Compare pure aloe vera gel with hyaluronic acid serums. Discover molecular weights, humectant mechanisms, climate drying risks, and how to layer both.',
     publishedAt: '2025-02-13',
@@ -243,7 +243,7 @@ export const SKINCARE_BARRIER_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Skincare Guide',
     directAnswer: 'Yes, pure aloe vera is an effective botanical soothing agent for erythematotelangiectatic rosacea. Its natural bradykinase enzymes downregulate vascular inflammation, while cold application provides immediate vasoconstriction to quell hot flushing episodes. However, rosacea-prone skin reacts strongly to additives, so only certified 100% decolorized gel free from alcohol, parabens, and dyes should be used.',
     tableOfContents: [
       { id: 'rosacea-vascular-dynamics', title: 'Vascular Hyper-Reactivity in Rosacea Skin', level: 2 },
@@ -298,7 +298,7 @@ export const SKINCARE_BARRIER_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Skincare Guide',
     directAnswer: 'Yes, pairing aloe vera with niacinamide (vitamin B3) is one of the most stable, non-irritating, and effective combinations in cosmetic formulation. Niacinamide strengthens the lipid barrier by stimulating endogenous ceramide synthesis, while aloe vera provides immediate anti-inflammatory cooling and humectant hydration. Both actives operate comfortably at a neutral-to-mildly-acidic pH (5.0–6.0).',
     tableOfContents: [
       { id: 'why-they-work-together', title: 'Why Niacinamide & Aloe Complement Each Other', level: 2 },
@@ -348,7 +348,7 @@ export const SKINCARE_BARRIER_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Diagnostic',
+    badge: 'Skincare Guide',
     directAnswer: 'Adverse reactions to aloe vera stem from two distinct mechanisms: type IV allergic contact dermatitis (often triggered by cross-reactivity with garlic, onions, or tulips in the Liliaceae family) or irritant contact dermatitis caused by toxic aloin anthraquinones in unrefined leaves. Symptoms include intense pruritus, micro-vesicular eruptions, and burning within 24 to 48 hours of application.',
     tableOfContents: [
       { id: 'allergic-vs-irritant', title: 'Allergic vs. Irritant Contact Dermatitis', level: 2 },
@@ -452,7 +452,7 @@ export const SKINCARE_BARRIER_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Skincare Guide',
     directAnswer: 'Perioral dermatitis (erythematous papules clustered around the mouth and chin) responds best to "zero-therapy" (stopping all cosmetic products, thick creams, and fluorinated toothpastes). While heavy commercial aloe gels with polymer thickeners can exacerbate perioral irritation by creating a micro-occlusion, pure, sterile, water-light aloe vera is one of the only topicals tolerated to calm burning during acute withdrawal.',
     tableOfContents: [
       { id: 'perioral-pathology', title: 'The Unique Pathology of Perioral Dermatitis', level: 2 },
@@ -501,7 +501,7 @@ export const SKINCARE_BARRIER_ARTICLES: Article[] = [
     readTimeMinutes: 8,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Skincare Guide',
     directAnswer: 'Yes, aloe vera significantly helps prevent and diminish the appearance of early-stage red or purple stretch marks (striae rubrae) by stimulating dermal fibroblast proliferation and upregulating types I and III collagen synthesis. Its bioactive acemannan and glucomannan polysaccharides enhance dermal elasticity and extracellular matrix repair. However, mature white scars (striae albae) respond less readily and require combining aloe with prescription retinoids or microneedling.',
     tableOfContents: [
       { id: 'striae-histology', title: 'The Dermal Histology of Stretch Marks', level: 2 },

@@ -13,7 +13,7 @@ export const HAIR_CARE_SCALP_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
-    badge: 'Clinical Review',
+    badge: 'Research Summary',
     directAnswer: 'Yes, pure aloe vera is clinically proven to treat scalp seborrheic dermatitis. In a landmark double-blind, placebo-controlled clinical trial (Vardy et al., 1999), an aloe vera emulsion produced statistically significant reductions in scalp flaking, erythema, and itching severity with zero adverse effects. Aloe works by inhibiting Malassezia yeast without feeding it with lipids, while enzymatic action gently loosens stubborn plaques.',
     tableOfContents: [
       { id: 'clinical-trial-breakdown', title: 'The Landmark Vardy Double-Blind Clinical Trial', level: 2 },
@@ -113,7 +113,7 @@ export const HAIR_CARE_SCALP_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Botanical Guide',
     directAnswer: 'Yes, pure aloe vera is an effective botanical adjunctive therapy for scalp psoriasis. In clinical dermatology trials (Syed et al., 1996), aloe vera extract resolved psoriasis plaques in 83% of patients compared to only 7% on placebo. Its natural salicylic acid and proteolytic enzymes gently soften and dissolve thick, adherent silvery plaques without tearing hair fibers from follicles.',
     tableOfContents: [
       { id: 'psoriasis-keratinocyte-hyperproliferation', title: 'Keratinocyte Hyperproliferation in Scalp Psoriasis', level: 2 },
@@ -263,7 +263,7 @@ export const HAIR_CARE_SCALP_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Trichology Review',
+    badge: 'Hair Science',
     directAnswer: 'Yes, aloe vera functions as a natural enzymatic scalp peel. Unlike physical scalp scrubs (made from crushed walnut shells or salt crystals) that cause micro-abrasions on the scalp and snap hair fibers at the root, aloe vera contains proteolytic enzymes that hydrolyze the peptide bonds binding dead desquamated keratinocytes together, gently shedding dead scales without mechanical friction.',
     tableOfContents: [
       { id: 'scrubs-vs-enzymes', title: 'Why Physical Scrubs Damage Hair Follicles', level: 2 },

@@ -78,7 +78,7 @@ export const HEALTH_RECIPES_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Review',
+    badge: 'Research Summary',
     directAnswer: 'Drinking 30–60 ml of pure decolorized aloe vera juice on an empty stomach each morning jumpstarts gastrointestinal motility, hydrates the mucosal barrier, and stimulates natural bile acid production. Without digestive competition from heavy proteins or fats, bioactive acemannan glucomannans bind directly to fasting gastric and intestinal walls, delivering maximum anti-inflammatory and prebiotic benefits.',
     tableOfContents: [
       { id: 'fasting-uptake-kinetics', title: 'Fasting Pharmacokinetics & Mucosal Adhesion', level: 2 },
@@ -354,7 +354,7 @@ export const HEALTH_RECIPES_ARTICLES: Article[] = [
     readTimeMinutes: 6,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Review',
+    badge: 'Research Summary',
     directAnswer: 'Pure, unsweetened decolorized aloe vera juice will not break an intermittent fast for weight loss or metabolic health, as a standard 1–2 ounce (30–60 ml) serving contains only 4 to 8 calories and less than 1 gram of carbohydrate. However, for a strict water-only therapeutic fast targeting maximum cellular autophagy, any caloric solute initiates mild liver metabolic processing and technically pauses autophagy.',
     tableOfContents: [
       { id: 'fasting-protocols-defined', title: 'Defining Your Fasting Goal: Metabolic vs. Strict Autophagy', level: 2 },

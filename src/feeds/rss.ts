@@ -1,5 +1,5 @@
 import { ALL_ARTICLES } from '../data/articles';
-import { AUTHORS } from '../data/authors';
+import { EDITORIAL_PUBLISHER_EMAIL, EDITORIAL_PUBLISHER_NAME } from '../data/authors';
 import { SITE_CONFIG } from '../config/site';
 
 export function renderRssFeed(): string {
@@ -9,8 +9,6 @@ export function renderRssFeed(): string {
 
   const itemsXml = sortedArticles
     .map((article) => {
-      const author = AUTHORS[article.authorId];
-      const authorName = author ? author.name : 'AloeDaily Editorial Board';
       const articleUrl = `${SITE_CONFIG.url}/${article.pillar}/${article.slug}/`;
       const pubDate = new Date(`${article.publishedAt}T08:00:00Z`).toUTCString();
 
@@ -19,7 +17,7 @@ export function renderRssFeed(): string {
       <link>${articleUrl}</link>
       <guid isPermaLink="true">${articleUrl}</guid>
       <description><![CDATA[${article.metaDescription}]]></description>
-      <author>${SITE_CONFIG.adminEmail} (${authorName})</author>
+      <author>${EDITORIAL_PUBLISHER_EMAIL} (${EDITORIAL_PUBLISHER_NAME})</author>
       <category>${article.pillar}</category>
       <pubDate>${pubDate}</pubDate>
     </item>`;

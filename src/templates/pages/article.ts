@@ -1,5 +1,13 @@
 import { Article } from '../../data/types';
-import { AUTHORS } from '../../data/authors';
+import {
+  EDITORIAL_PUBLISHER_EMAIL,
+  EDITORIAL_PUBLISHER_ES_BIO,
+  EDITORIAL_PUBLISHER_ES_BYLINE,
+  EDITORIAL_PUBLISHER_NAME,
+  EDITORIAL_PUBLISHER_ROLE,
+  EDITORIAL_PUBLISHER_SHORT_BIO,
+  EDITORIAL_PUBLISHER_URL,
+} from '../../data/authors';
 import { PILLARS } from '../../data/pillars';
 import { getArticleBySlug, getArticlesByPillar } from '../../data/articles';
 import { renderAloinTimerScript } from '../../tools/aloin-timer';
@@ -16,7 +24,7 @@ function computeReadTimeMinutes(article: Article): number {
   return Math.max(2, Math.round(totalWords / 200));
 }
 
-function formatDate(dateStr: string): string {
+function formatDate(dateStr: string, locale: string = 'en-US'): string {
   try {
     const parts = dateStr.split('-');
     if (parts.length === 3) {
@@ -24,7 +32,7 @@ function formatDate(dateStr: string): string {
       const monthIndex = parseInt(parts[1], 10) - 1;
       const day = parseInt(parts[2], 10);
       const date = new Date(Date.UTC(year, monthIndex, day));
-      return date.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+      return date.toLocaleDateString(locale, { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
     }
   } catch (e) {}
   return dateStr;
@@ -32,8 +40,7 @@ function formatDate(dateStr: string): string {
 
 export function renderArticlePage(article: Article, lang: 'en' | 'es' = 'en'): string {
   const isEs = lang === 'es';
-  const author = AUTHORS[article.authorId];
-  const reviewer = article.reviewedById ? AUTHORS[article.reviewedById] : undefined;
+  const isAudit = !isEs && article.pillar === 'audits';
   const pillar = PILLARS[article.pillar];
   const homeHref = isEs ? '/es/' : '/';
   const homeLabel = isEs ? 'Inicio' : 'Home';
@@ -88,15 +95,15 @@ export function renderArticlePage(article: Article, lang: 'en' | 'es' = 'en'): s
             <div style="font-size: 0.95rem; color: #57534e;">Brand: <strong>${sc.brandName}</strong></div>
           </div>
           <div style="text-align: center; background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 1rem; padding: 0.75rem 1.25rem;">
-            <div style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: #047857;">Purity Score</div>
+            <div style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: #047857;">Formulation Purity Score</div>
             <div style="font-size: 2.2rem; font-weight: 900; color: #064e3b; line-height: 1;">${sc.overallScore}<span style="font-size: 1.1rem; font-weight: 500; color: #059669;">/100</span></div>
           </div>
         </div>
 
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; background: #fafaf9; padding: 1rem; border-radius: 0.75rem;">
           <div>
-            <div style="font-size: 0.75rem; color: #78716c; text-transform: uppercase;">Acemannan Content</div>
-            <div style="font-size: 1.1rem; font-weight: 700; color: #064e3b;">${sc.acemannanPercentage}% Solids</div>
+            <div style="font-size: 0.75rem; color: #78716c; text-transform: uppercase;">Declared Aloe Base</div>
+            <div style="font-size: 1.02rem; font-weight: 700; color: #064e3b;">${sc.declaredBaseLabel || `${sc.acemannanPercentage}% Declared Aloe Base`}</div>
           </div>
           <div>
             <div style="font-size: 0.75rem; color: #78716c; text-transform: uppercase;">Processing Method</div>
@@ -108,12 +115,12 @@ export function renderArticlePage(article: Article, lang: 'en' | 'es' = 'en'): s
           </div>
           <div>
             <div style="font-size: 0.75rem; color: #78716c; text-transform: uppercase;">IASC Certified</div>
-            <div style="font-size: 1rem; font-weight: 700; color: ${sc.iascCertified ? '#047857' : '#78716c'};">${sc.iascCertified ? 'Verified Seal ✓' : 'Uncertified'}</div>
+            <div style="font-size: 1rem; font-weight: 700; color: ${sc.iascCertified ? '#047857' : '#78716c'};">${sc.iascCertified ? 'Listed / Verified ✓' : 'Not Listed'}</div>
           </div>
         </div>
 
         <p style="font-size: 0.95rem; color: #44403c; line-height: 1.6; margin-bottom: 1.5rem;">
-          <strong>Lab Verdict:</strong> ${sc.verdict}
+          <strong>Formulation Verdict:</strong> ${sc.verdict}
         </p>
 
         <div class="grid-cols-2" style="gap: 1rem; margin-bottom: 1.5rem;">
@@ -134,7 +141,7 @@ export function renderArticlePage(article: Article, lang: 'en' | 'es' = 'en'): s
         ${sc.affiliateUrl && sc.affiliateUrl !== '#' ? `
           <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; border-top: 1px solid #e7e5e4; padding-top: 1rem;">
             <div style="font-size: 0.8rem; color: #78716c;">
-              Independent retail batch evaluation &bull; Non-sponsored testing
+              INCI ingredient &amp; certification desk audit &bull; Non-sponsored scoring &bull; As an Amazon Associate I earn from qualifying purchases.
             </div>
             <a href="${sc.affiliateUrl}" target="_blank" rel="sponsored nofollow noopener" style="display: inline-block; background: #064e3b; color: #ffffff; padding: 0.65rem 1.25rem; border-radius: 0.5rem; font-weight: 700; font-size: 0.875rem; text-decoration: none;">
               Check Verified Retail Availability &rarr;
@@ -242,18 +249,17 @@ export function renderArticlePage(article: Article, lang: 'en' | 'es' = 'en'): s
         />
       </figure>
 
-      <!-- Author & Reviewer Metadata with Structured Profiles -->
-      <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding-bottom: 1.5rem; border-bottom: 1px solid #e7e5e4; margin-bottom: 1.75rem; font-size: 0.875rem; color: #57534e;">
+      <!-- Top Publisher Byline -->
+      <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.75rem; padding-bottom: 1.5rem; border-bottom: 1px solid #e7e5e4; margin-bottom: 1.75rem; font-size: 0.875rem; color: #57534e;">
         <div>
-          ${isEs ? 'Escrito por' : 'Authored by'} ${author ? `<a href="/authors/${author.id}/" style="color: #064e3b; font-weight: 700; text-decoration: underline;">${author.name}</a>` : `<strong>${isEs ? 'Equipo Editorial AloeDaily' : 'AloeDaily Editorial Team'}</strong>`}
-          &bull; ${isEs ? 'Publicado' : 'Published'} <time datetime="${article.publishedAt}">${formatDate(article.publishedAt)}</time>
-          &bull; ${isEs ? 'Actualizado' : 'Updated'} <time datetime="${article.updatedAt}">${formatDate(article.updatedAt)}</time>
+          ${isEs
+            ? `Compilado por <a href="${EDITORIAL_PUBLISHER_URL}" style="color: #064e3b; font-weight: 700; text-decoration: underline;">${EDITORIAL_PUBLISHER_ES_BYLINE}</a>`
+            : isAudit
+              ? `Compiled by <a href="${EDITORIAL_PUBLISHER_URL}" style="color: #064e3b; font-weight: 700; text-decoration: underline;">${EDITORIAL_PUBLISHER_NAME}</a> &middot; INCI &amp; Certification Analysis`
+              : `Compiled by <a href="${EDITORIAL_PUBLISHER_URL}" style="color: #064e3b; font-weight: 700; text-decoration: underline;">${EDITORIAL_PUBLISHER_NAME}</a> (Non-Medical Publisher)`}
+          &bull; ${isEs ? 'Publicado' : 'Published'} <time datetime="${article.publishedAt}">${formatDate(article.publishedAt, dateLocale)}</time>
+          &bull; ${isEs ? 'Actualizado' : 'Updated'} <time datetime="${article.updatedAt}">${formatDate(article.updatedAt, dateLocale)}</time>
         </div>
-        ${reviewer ? `
-          <a href="/authors/${reviewer.id}/" style="text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem; background: #ecfdf5; border: 1px solid #a7f3d0; padding: 0.35rem 0.75rem; border-radius: 9999px; color: #065f46; font-weight: 600; font-size: 0.8rem;">
-            <span>🛡️ ${isEs ? 'Revisado por ' : (reviewer.isMedicalReviewer ? 'Scientifically Vetted by ' : 'Vetted by ')}${reviewer.name}</span>
-          </a>
-        ` : ''}
       </div>
 
       <!-- Pillar Authority Hub Context -->
@@ -297,21 +303,49 @@ export function renderArticlePage(article: Article, lang: 'en' | 'es' = 'en'): s
       <!-- Purity Scorecard (if applicable) -->
       ${scorecardHtml}
 
-      <!-- Reviewer E-E-A-T Card -->
-      ${reviewer ? `
+      <!-- Publisher Attribution Box (compact for guides/ES, minimal single-line for audits) -->
+      ${isAudit
+        ? `
+        <div style="border-top: 1px solid #e7e5e4; border-bottom: 1px solid #e7e5e4; padding: 0.85rem 0; margin: 1.75rem 0; font-size: 0.84rem; color: #57534e; display: flex; flex-wrap: wrap; gap: 0.6rem; align-items: center;">
+          <span>INCI &amp; Certification Analysis by <a href="${EDITORIAL_PUBLISHER_URL}" style="color: #064e3b; font-weight: 700; text-decoration: underline;">${EDITORIAL_PUBLISHER_NAME}</a></span>
+          <span aria-hidden="true">&bull;</span>
+          <a href="${EDITORIAL_PUBLISHER_URL}" style="color: #047857; font-weight: 600;">Editorial Standards &amp; Publisher Profile &rarr;</a>
+          <span aria-hidden="true">&bull;</span>
+          <a href="mailto:${EDITORIAL_PUBLISHER_EMAIL}" style="color: #047857;">${EDITORIAL_PUBLISHER_EMAIL}</a>
+        </div>
+      `
+        : isEs
+          ? `
         <div class="reviewer-card">
-          <img src="${reviewer.avatarUrl}" alt="${reviewer.name}" class="reviewer-avatar" width="56" height="56" loading="lazy" decoding="async" />
+          <img src="/assets/logo-96.webp" alt="${EDITORIAL_PUBLISHER_ES_BYLINE}" class="reviewer-avatar" width="56" height="56" loading="lazy" decoding="async" />
           <div>
-            <div style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: #059669;">${reviewer.isMedicalReviewer ? 'Scientific & Clinical Reviewer' : 'Specialist Editorial Desk'}</div>
-            <h3 style="font-size: 1.15rem; color: #064e3b; margin: 0.15rem 0 0.25rem;">
-              <a href="/authors/${reviewer.id}/" style="color: inherit; text-decoration: none;">${reviewer.name}</a>
+            <h3 style="font-size: 1.1rem; color: #064e3b; margin: 0 0 0.25rem;">
+              <a href="${EDITORIAL_PUBLISHER_URL}" style="color: inherit; text-decoration: none;">${EDITORIAL_PUBLISHER_ES_BYLINE}</a>
             </h3>
-            <div style="font-size: 0.85rem; color: #57534e; margin-bottom: 0.35rem;">${reviewer.role} &bull; ${reviewer.organization}</div>
-            <p style="font-size: 0.8rem; color: #78716c; margin: 0 0 0.4rem; line-height: 1.4;">${reviewer.bio}</p>
-            <a href="/authors/${reviewer.id}/" style="font-size: 0.8rem; color: #047857; font-weight: 700;">View Verified Reviewer Profile &rarr;</a>
+            <p style="font-size: 0.82rem; color: #57534e; margin: 0 0 0.45rem; line-height: 1.45;">${EDITORIAL_PUBLISHER_ES_BIO}</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.85rem; font-size: 0.8rem;">
+              <a href="${EDITORIAL_PUBLISHER_URL}" style="color: #047857; font-weight: 700;">Estándares Editoriales y Perfil &rarr;</a>
+              <a href="mailto:${EDITORIAL_PUBLISHER_EMAIL}" style="color: #047857;">${EDITORIAL_PUBLISHER_EMAIL}</a>
+            </div>
           </div>
         </div>
-      ` : ''}
+      `
+          : `
+        <div class="reviewer-card">
+          <img src="/assets/logo-96.webp" alt="${EDITORIAL_PUBLISHER_NAME}" class="reviewer-avatar" width="56" height="56" loading="lazy" decoding="async" />
+          <div>
+            <h3 style="font-size: 1.12rem; color: #064e3b; margin: 0 0 0.15rem;">
+              <a href="${EDITORIAL_PUBLISHER_URL}" style="color: inherit; text-decoration: none;">${EDITORIAL_PUBLISHER_NAME}</a>
+            </h3>
+            <div style="font-size: 0.83rem; font-weight: 600; color: #047857; margin-bottom: 0.35rem;">${EDITORIAL_PUBLISHER_ROLE}</div>
+            <p style="font-size: 0.82rem; color: #57534e; margin: 0 0 0.45rem; line-height: 1.45;">${EDITORIAL_PUBLISHER_SHORT_BIO}</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 0.85rem; font-size: 0.8rem;">
+              <a href="${EDITORIAL_PUBLISHER_URL}" style="color: #047857; font-weight: 700;">Editorial Standards &amp; Publisher Profile &rarr;</a>
+              <a href="mailto:${EDITORIAL_PUBLISHER_EMAIL}" style="color: #047857;">${EDITORIAL_PUBLISHER_EMAIL}</a>
+            </div>
+          </div>
+        </div>
+      `}
 
       <!-- FAQ Section -->
       ${article.faqs.length > 0 ? `

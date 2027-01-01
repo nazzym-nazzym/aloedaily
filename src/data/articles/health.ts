@@ -46,7 +46,7 @@ const CORE_HEALTH_ARTICLES: Article[] = [
 
       <section id="the-draining-protocol">
         <h2>The 20-Minute Vertical Water Flush Protocol</h2>
-        <p>In our botanical testing laboratory, standard horizontal slicing invariably cross-contaminates clear inner gel with yellow aloin sap leaking from severed vascular bundles. Removing aloin safely requires gravity and water immersion before filleting.</p>
+        <p>In practical home preparation, standard horizontal slicing invariably cross-contaminates clear inner gel with yellow aloin sap leaking from severed vascular bundles. Removing aloin safely requires gravity and water immersion before filleting.</p>
         <p>Immediately after harvesting a mature bottom leaf at a 45-degree angle, place the leaf upright with its cut base submerged in 2 inches of cold water in a tall glass or measuring cup. Over the next 15 to 20 minutes, atmospheric hydrostatic pressure inside the leaf pushes the bitter yellow exudate downward, tinting the water a cloudy amber-orange. Discard this water, slice off the bottom 1 inch of leaf where residue concentrated, and trim off the serrated lateral margins before filleting out the pristine, clear inner gel.</p>
       </section>
 
@@ -117,7 +117,7 @@ const CORE_HEALTH_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Review',
+    badge: 'Research Summary',
     directAnswer: 'Drinking 1 to 2 ounces (30–60 ml) of certified decolorized aloe vera juice daily coats the esophagus and stomach lining, significantly reducing symptoms of acid reflux and gastritis. Within 14 to 30 days, clinical trials note improvements in bowel regularity, systemic inflammation markers, and fasting blood sugar in pre-diabetic individuals. However, daily juice MUST be certified decolorized (<10 ppm aloin) to prevent toxic colon irritation.',
     tableOfContents: [
       { id: 'first-7-days', title: 'Days 1–7: Gastrointestinal Mucosal Coating & Motility', level: 2 },
@@ -173,63 +173,63 @@ const CORE_HEALTH_ARTICLES: Article[] = [
   {
     slug: 'aloe-vera-juice-dosage-calculator',
     pillar: 'health',
-    title: 'Daily Aloe Vera Juice Dosage Calculator: Safe Ounce Limits by Body Weight',
-    metaTitle: 'Aloe Vera Juice Dosage Calculator | Safe Daily Limits by Weight',
-    metaDescription: 'Calculate your exact safe daily intake of aloe vera juice based on body weight, health goals, and product concentration. Avoid aloin overdose and cramping.',
+    title: 'Educational Aloe Juice Reference Estimator: Published Intake Ranges by Body Weight',
+    metaTitle: 'Educational Aloe Juice Reference Estimator | Published Intake Ranges',
+    metaDescription: 'General educational aloe vera juice reference estimator based on published manufacturer and IASC guidelines—not medical or clinical dosing advice. Learn aloin safety limits.',
     publishedAt: '2025-01-26',
-    updatedAt: '2025-02-20',
+    updatedAt: '2027-01-01',
     readTimeMinutes: 5,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
     badge: 'Interactive Micro-Tool',
-    directAnswer: 'For general gastrointestinal and digestive health, the standard clinical dosage of single-strength decolorized aloe vera juice is 1 to 2 fluid ounces (30 to 60 ml) daily, taken on an empty stomach. For therapeutic acid reflux (GERD) support, clinical trials utilized 10 to 30 ml twice daily before meals. Never exceed 4 ounces (120 ml) in a 24-hour period.',
+    directAnswer: 'This Educational Aloe Juice Reference Estimator summarizes general adult serving ranges from published manufacturer labels and IASC-aligned literature—typically 1 to 2 fluid ounces (30 to 60 ml) of certified decolorized inner-fillet juice (&lt;10 ppm aloin), never exceeding 4 ounces (120 ml) daily. It is strictly educational—not medical or clinical dosing advice—and unpurified whole-leaf latex/aloin must never be ingested.',
     tableOfContents: [
-      { id: 'dosage-factors', title: 'Key Variables Determining Your Safe Daily Dose', level: 2 },
-      { id: 'clinical-dosing-table', title: 'Clinical Dosing Guidelines by Health Objective', level: 2 },
-      { id: 'calculator-tool', title: 'Interactive Daily Intake Estimator', level: 2 },
-      { id: 'overdose-symptoms', title: 'Warning Signs of Excessive Aloe Juice Intake', level: 2 },
+      { id: 'dosage-factors', title: 'Key Variables in Published Serving Guidelines', level: 2 },
+      { id: 'clinical-dosing-table', title: 'Published Study & Label Serving Ranges (Educational Reference)', level: 2 },
+      { id: 'calculator-tool', title: 'Educational Aloe Juice Reference Estimator', level: 2 },
+      { id: 'overdose-symptoms', title: 'Warning Signs of Excessive Intake or Unpurified Aloin', level: 2 },
       { id: 'faqs', title: 'Frequently Asked Questions', level: 2 }
     ],
     htmlContent: `
       <section id="dosage-factors">
-        <h2>Key Variables Determining Your Safe Daily Dose</h2>
-        <p>Finding the ideal daily intake of oral aloe vera requires balancing therapeutic efficacy with physiological safety. Three critical factors dictate your safe dosage ceiling:</p>
+        <h2>Key Variables in Published Serving Guidelines</h2>
+        <p>Published manufacturer labels and botanical literature generally frame oral aloe vera serving sizes around three factors (for educational context only—not individualized medical dosing):</p>
         <ol>
-          <li><strong>Product Concentration:</strong> Standard single-strength inner-fillet juice (1x) vs. concentrated extracts (10x or 40x). Concentrates must be diluted in water proportionally.</li>
-          <li><strong>Body Mass Index & Weight:</strong> Smaller individuals require lower fluid volume to achieve the same systemic saturation of bioactive polysaccharides.</li>
-          <li><strong>Target Clinical Objective:</strong> Soothing mild esophageal heartburn requires a small pre-meal coating (10–20 ml), whereas systemic metabolic glycemic modulation utilizes 30–60 ml twice daily.</li>
+          <li><strong>Product Concentration:</strong> Single-strength inner-fillet juice (1x) vs. concentrated extracts (10x or 40x). Concentrates must be diluted per manufacturer label instructions.</li>
+          <li><strong>Body Weight Reference:</strong> Lighter adults generally sit at the lower end of published label ranges, while heavier adults may see slightly wider ranges on manufacturer guidelines.</li>
+          <li><strong>Stated Routine Purpose:</strong> Small pre-meal portions (10–20 ml) appear in published reflux pilot studies, while general beverage labels typically list 30–60 ml servings.</li>
         </ol>
       </section>
 
       <section id="clinical-dosing-table">
-        <h2>Clinical Dosing Guidelines by Health Objective</h2>
+        <h2>Published Study &amp; Label Serving Ranges (Educational Reference)</h2>
         <div class="overflow-x-auto my-6">
           <table class="w-full text-left border-collapse border border-emerald-200">
             <thead>
               <tr class="bg-emerald-50 text-emerald-900">
-                <th class="p-3 border border-emerald-200">Health Objective</th>
-                <th class="p-3 border border-emerald-200">Daily Intake (Single Strength)</th>
-                <th class="p-3 border border-emerald-200">Timing Strategy</th>
-                <th class="p-3 border border-emerald-200">Clinical Evidence Base</th>
+                <th class="p-3 border border-emerald-200">Research Context / Label Category</th>
+                <th class="p-3 border border-emerald-200">Reported Serving (Single Strength)</th>
+                <th class="p-3 border border-emerald-200">Typical Timing Reported</th>
+                <th class="p-3 border border-emerald-200">Published Source</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td class="p-3 border border-emerald-200 font-medium">Acid Reflux & GERD Soothing</td>
+                <td class="p-3 border border-emerald-200 font-medium">Reflux Pilot Trial Context</td>
                 <td class="p-3 border border-emerald-200">10–30 ml (0.3–1.0 fl oz)</td>
-                <td class="p-3 border border-emerald-200">20 minutes before meals</td>
-                <td class="p-3 border border-emerald-200">Panahi et al., 2015 (RCT)</td>
+                <td class="p-3 border border-emerald-200">Before meals</td>
+                <td class="p-3 border border-emerald-200">Panahi et al., 2015 (Pilot RCT)</td>
               </tr>
               <tr>
-                <td class="p-3 border border-emerald-200 font-medium">Daily Digestive Maintenance</td>
+                <td class="p-3 border border-emerald-200 font-medium">General Beverage Label Range</td>
                 <td class="p-3 border border-emerald-200">30–60 ml (1.0–2.0 fl oz)</td>
-                <td class="p-3 border border-emerald-200">Morning on an empty stomach</td>
-                <td class="p-3 border border-emerald-200">Langmead et al., 2004</td>
+                <td class="p-3 border border-emerald-200">Morning or as labeled</td>
+                <td class="p-3 border border-emerald-200">Manufacturer / Langmead et al., 2004</td>
               </tr>
               <tr>
-                <td class="p-3 border border-emerald-200 font-medium">Pre-Diabetic Glycemic Support</td>
+                <td class="p-3 border border-emerald-200 font-medium">Glycemic Study Context</td>
                 <td class="p-3 border border-emerald-200">60 ml (2.0 fl oz) twice daily</td>
-                <td class="p-3 border border-emerald-200">Morning and evening before meals</td>
+                <td class="p-3 border border-emerald-200">Morning and evening</td>
                 <td class="p-3 border border-emerald-200">Huseini et al., 2012 (RCT)</td>
               </tr>
             </tbody>
@@ -238,9 +238,8 @@ const CORE_HEALTH_ARTICLES: Article[] = [
       </section>
 
       <section id="calculator-tool">
-        <h2>Interactive Daily Intake Estimator</h2>
-        <p>Finding the optimal balance between therapeutic mucosal coating and digestive tolerance depends on your body weight, product concentration, and primary health goal. Because aloe vera contains natural polysaccharides that draw water into the digestive tract, starting with a conservative titration prevents sudden loose stools while allowing your gut microbiome to adapt.</p>
-        <p>Use our interactive dosage calculator below to calculate your customized daily volume in both milliliters and fluid ounces. As a general clinical rule: begin at the lowest recommended dose for 3 consecutive days. Once gastrointestinal tolerance is confirmed, gradually titrate upward to the target therapeutic amount, always dividing larger daily intakes into two equal morning and evening servings.</p>
+        <h2>Educational Aloe Juice Reference Estimator</h2>
+        <p>Use the reference estimator below to view general adult fluid-ounce and milliliter ranges drawn from published manufacturer labels and IASC-aligned decolorized juice guidelines. Always read the specific product label first and consult a licensed healthcare provider before adding oral aloe vera juice to your routine—especially if pregnant, nursing, taking prescription medications, or managing chronic conditions.</p>
       </section>
 
       <section id="overdose-symptoms">

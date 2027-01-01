@@ -29,7 +29,7 @@ export const SPANISH_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Protocolo Clínico',
+    badge: 'Guía Botánica',
     directAnswer: 'Sí, puedes dejar gel puro de sábila en el rostro durante toda la noche de forma segura, siempre que sea gel interior transparente descolorizado y 100% libre de aloína. Sus polisacáridos de acemanano reparan la barrera cutánea y retienen agua. Sin embargo, nunca uses pencas crudas sin drenar la aloína amarilla, ya que provoca dermatitis de contacto severa.',
     tableOfContents: [
       { id: 'fisiologia-nocturna', title: 'Fisiología Cutánea Durante el Sueño y la Sábila', level: 2 },
@@ -205,7 +205,7 @@ export const SPANISH_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Tricología Botánica',
+    badge: 'Cuidado Capilar',
     directAnswer: 'Sí, la sábila es sumamente eficaz para la salud capilar y del cuero cabelludo. Sus enzimas proteolíticas eliminan células muertas foliculares que bloquean el crecimiento, mientras que sus propiedades antifúngicas suprimen la levadura Malassezia restricta, causa primaria de la caspa y dermatitis seborreica. Además, su pH ácido natural de 4.5 sella la cutícula capilar aportando brillo y reduciendo el frizz.',
     tableOfContents: [
       { id: 'mecanismo-tricologico', title: 'Mecanismos Tricológicos de la Sábila en el Folículo', level: 2 },

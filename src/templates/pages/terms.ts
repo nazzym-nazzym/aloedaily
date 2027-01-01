@@ -52,7 +52,7 @@ export function renderTermsPage(): string {
 
         <h2>5. Intellectual Property & Botanical Content</h2>
         <p>
-          All proprietary articles, diagrams, aloin removal protocols, dosage formulas, and testing methodologies published on ${SITE_CONFIG.name} are the intellectual property of ${SITE_CONFIG.name} and protected by applicable copyright and trademark law. Fair-use quotation with clear, clickable attribution to <code>https://${SITE_CONFIG.domain}</code> is welcomed.
+          All proprietary articles, diagrams, aloin removal guides, reference estimator formulas, and INCI audit methodologies published on ${SITE_CONFIG.name} are the intellectual property of ${SITE_CONFIG.name} and protected by applicable copyright and trademark law. Fair-use quotation with clear, clickable attribution to <code>https://${SITE_CONFIG.domain}</code> is welcomed.
         </p>
 
         <h2>6. Editorial Inquiries</h2>

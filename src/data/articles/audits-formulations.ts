@@ -5,15 +5,15 @@ export const AUDITS_FORMULATIONS_ARTICLES: Article[] = [
   {
     slug: 'cold-pressed-vs-reconstituted-aloe-powder-science',
     pillar: 'audits',
-    title: 'Cold-Pressed vs Reconstituted Aloe Vera Powder: Science & Lab Analysis',
-    metaTitle: 'Cold-Pressed vs Reconstituted Aloe Vera Powder: Lab Test Comparison',
+    title: 'Cold-Pressed vs Reconstituted Aloe Vera Powder: Processing Guide',
+    metaTitle: 'Cold-Pressed vs Reconstituted Aloe Powder: Processing Guide',
     metaDescription: 'Discover why 90% of commercial aloe gels use reconstituted spray-dried powder. Compare acemannan molecular weight, thermal degradation, and bioactivity.',
     publishedAt: '2025-02-01',
     updatedAt: '2025-02-22',
     readTimeMinutes: 7,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
-    badge: 'Lab Analysis',
+    badge: 'Ingredient Analysis',
     directAnswer: 'Cold-pressed inner fillet aloe vera preserves delicate high-molecular-weight acemannan polysaccharides (1,000+ kDa) and native enzymes. In contrast, spray-dried reconstituted aloe powder undergoes intense 140°F–180°F heat during dehydration, fragmenting acemannan polymers into inactive oligosaccharides and destroying bioactive glycoproteins.',
     tableOfContents: [
       { id: 'the-powder-reconstitution-loophole', title: 'The Cosmetic Industry\'s Powder Loophole', level: 2 },
@@ -77,7 +77,7 @@ export const AUDITS_FORMULATIONS_ARTICLES: Article[] = [
     slug: 'aloe-vera-gel-preservatives-safety-guide',
     pillar: 'audits',
     title: 'Aloe Vera Gel Preservatives Safety Guide: Clean Food-Grade vs Toxins',
-    metaTitle: 'Aloe Vera Preservatives Safety Guide: Safe Food-Grade vs Harsh Toxins',
+    metaTitle: 'Aloe Vera Preservatives Safety Guide: Clean vs Harsh',
     metaDescription: 'Audit your aloe gel preservatives. Compare clean food-grade stabilizers (potassium sorbate, sodium benzoate) against hazardous parabens and formaldehyde-releasers.',
     publishedAt: '2025-02-02',
     updatedAt: '2025-02-22',
@@ -392,7 +392,7 @@ export const AUDITS_FORMULATIONS_ARTICLES: Article[] = [
 
       <section id="audit-of-popular-after-sun-formulas">
         <h2>Audit: Common Drugstore After-Sun Formulations</h2>
-        <p>Our formulation laboratory audited commercial after-sun products. Bottles advertising <em>"Soothes Burns Instantly"</em> frequently list Alcohol Denat as the second or third ingredient—outweighing the minuscule concentration of powdered aloe solids.</p>
+        <p>Our INCI ingredient and certification desk audit reviewed commercial after-sun products. Bottles advertising <em>"Soothes Burns Instantly"</em> frequently list Alcohol Denat as the second or third ingredient—outweighing the minuscule concentration of powdered aloe solids.</p>
       </section>
 
       <section id="true-thermal-dissipation-alternatives">

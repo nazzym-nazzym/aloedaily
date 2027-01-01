@@ -99,43 +99,43 @@ const CORE_AUDIT_ARTICLES: Article[] = [
   {
     slug: 'best-pure-aloe-vera-gels-reviewed',
     pillar: 'audits',
-    title: 'The Best Pure Aloe Vera Gels of 2025: Evaluated for Ingredient Purity & Clean Formulations',
-    metaTitle: 'Best Pure Aloe Vera Gels 2025: Formulations Evaluated (No Fillers)',
-    metaDescription: 'Our formulation analysis team evaluated popular commercial aloe vera gels for acemannan concentration, preservative safety, and zero synthetic carbomers.',
+    title: 'The Best Pure Aloe Vera Gels: Evaluated for Ingredient Purity & Clean Formulations',
+    metaTitle: 'Best Pure Aloe Vera Gels: INCI Formulations Evaluated (No Fillers)',
+    metaDescription: 'Our INCI ingredient and certification desk audit evaluates popular commercial aloe vera gels for declared inner-fillet base, preservative safety, and zero synthetic carbomers.',
     publishedAt: '2025-01-28',
-    updatedAt: '2025-02-20',
+    updatedAt: '2027-01-01',
     readTimeMinutes: 8,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
     badge: 'Formulation Audit',
-    directAnswer: 'The highest-ranking commercial pure aloe vera gel of 2025 is Seven Minerals Organic Aloe Vera Gel, scoring 96/100 on The AloeDaily Purity & Formulation Index™. It features cold-pressed Texas-grown inner fillet leaves, contains 99.1% pure aloe solids, and uses food-grade citric acid and potassium sorbate without synthetic carbomers, acrylates, or artificial green colorants.',
+    directAnswer: 'Our top-ranked commercial pure aloe vera gel is Seven Minerals Organic Aloe Vera Gel, scoring 96/100 on The AloeDaily Purity Index™. Based on INCI ingredient statements and manufacturer specifications, it features a declared 99.1% organic inner fillet base stabilized with food-grade citric acid and potassium sorbate without synthetic carbomers, acrylates, or artificial green colorants.',
     tableOfContents: [
-      { id: 'our-testing-methodology', title: 'Our Methodology: The AloeDaily Formulation Index™', level: 2 },
+      { id: 'our-testing-methodology', title: 'Our Methodology: The AloeDaily Purity Index™', level: 2 },
       { id: 'our-top-rated-pick', title: '#1 Top Rated: Seven Minerals Organic Aloe Gel', level: 2 },
-      { id: 'runner-up-pick', title: '#2 Best for Microcurrent & Devices: Sky Organics', level: 2 },
+      { id: 'runner-up-pick', title: '#2 Best for Intact-Skin Microcurrent & Glide: Sky Organics', level: 2 },
       { id: 'faqs', title: 'Frequently Asked Questions', level: 2 }
     ],
     htmlContent: `
       <section id="our-testing-methodology">
-        <h2>Our Methodology: The AloeDaily Formulation Index™</h2>
-        <p>Unlike lifestyle publications that rank products based on promotional commissions or sponsored placements, AloeDaily accepts zero sponsored product placements. We evaluate commercial formulations against our objective 100-point formulation transparency rubric:</p>
+        <h2>Our Methodology: The AloeDaily Purity Index™</h2>
+        <p>Unlike publications that accept sponsored placements, Aloe Daily evaluates commercial formulations independently via public INCI ingredient statements, manufacturer specification sheets, and third-party certification lookups (IASC, USDA Organic)—not proprietary wet-lab spectroscopy or clinical trials:</p>
         <ol>
-          <li><strong>Inner Fillet Sourcing & Base Integrity (30 Points):</strong> Prioritizing unheated fresh inner-fillet extraction over reconstituted, spray-dried powder solutions.</li>
-          <li><strong>Preservative Safety Profile (25 Points):</strong> Disqualification of formaldehyde releasers, aggressive parabens, and synthetic fragrance complexes in favor of food-grade organic acids.</li>
-          <li><strong>Absence of Synthetic Gelling Agents (20 Points):</strong> Evaluation of viscosity agents—disqualifying synthetic polyacrylic carbomers and triethanolamine.</li>
-          <li><strong>Independent IASC Seal Verification (15 Points):</strong> Verification against the International Aloe Science Council active certified facility registry.</li>
-          <li><strong>Packaging Integrity (10 Points):</strong> Opaque or UV-amber containers that shield sensitive polysaccharides from photochemical oxidation.</li>
+          <li><strong>Inner Fillet Sourcing & Base Integrity (30 Points):</strong> Prioritizing declared cold-pressed inner-fillet juice over reconstituted, spray-dried powder bases.</li>
+          <li><strong>Preservative Safety Profile (25 Points):</strong> Penalizing formaldehyde releasers, aggressive parabens, and synthetic fragrance complexes in favor of food-grade organic acids.</li>
+          <li><strong>Absence of Synthetic Gelling Agents (20 Points):</strong> Reviewing declared rheology modifiers—penalizing synthetic polyacrylic carbomers and triethanolamine.</li>
+          <li><strong>Independent IASC Seal Verification (15 Points):</strong> Cross-checking against the International Aloe Science Council certified directory.</li>
+          <li><strong>Packaging Integrity (10 Points):</strong> Favoring opaque or UV-amber containers that help shield sensitive polysaccharides from light exposure.</li>
         </ol>
       </section>
 
       <section id="our-top-rated-pick">
         <h2>#1 Top Rated: Seven Minerals Organic Aloe Gel</h2>
-        <p>For individuals seeking an unadulterated inner-fillet formulation, Seven Minerals sets a high transparency benchmark. Cold-pressed from organic Texas-grown aloe vera, it contains 99.1% aloe juice stabilized with mild, food-grade preservatives (citric acid, potassium sorbate, and ascorbic acid). It absorbs quickly without leaving an artificial plastic polymer film.</p>
+        <p>For individuals seeking an unadulterated inner-fillet formulation, Seven Minerals sets a high transparency benchmark. Cold-pressed from organic Texas-grown aloe vera, it features a declared 99.1% organic inner-fillet base stabilized with mild, food-grade preservatives (citric acid, potassium sorbate, and ascorbic acid). It absorbs quickly without leaving an artificial plastic polymer film.</p>
       </section>
 
       <section id="runner-up-pick">
-        <h2>#2 Best for Microcurrent & Devices: Sky Organics</h2>
-        <p>For individuals seeking a clean conductive gel for microcurrent facial tools or gua sha facial massage, Sky Organics delivers an excellent clean formula. It incorporates a minimal concentration of natural food-grade xanthan gum to provide silky topical glide that resists premature evaporation without clogging pores.</p>
+        <h2>#2 Best for Intact-Skin Microcurrent &amp; Glide: Sky Organics</h2>
+        <p>For intact-skin microcurrent facial tools or gua sha facial massage, Sky Organics delivers a clean INCI profile. It incorporates a minimal concentration of natural food-grade xanthan gum to provide smooth topical glide without heavy oils or carbomers.</p>
       </section>
     `,
     scientificCitations: [

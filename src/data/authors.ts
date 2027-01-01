@@ -1,42 +1,37 @@
 import { Author } from './types';
 
-export const AUTHORS: Record<string, Author> = {
-  'botanical-research-desk': {
-    id: 'botanical-research-desk',
-    name: 'AloeDaily Botanical Research Desk',
-    credentials: 'Evidence-Based Phytotherapy & Botanical Dermatology Synthesis',
-    role: 'Lead Scientific & Clinical Research Desk',
-    organization: 'AloeDaily Botanical Sciences Publication',
-    alumniOf: 'PubMed, JAAD, Burns & NTP Peer-Reviewed Literature Standards',
-    bio: 'The AloeDaily Botanical Research Desk conducts systematic literature reviews and evidence synthesis across clinical dermatology, gastrointestinal health, and botanical phytochemistry. Our protocols are grounded exclusively in published, peer-reviewed clinical trials and toxicological safety monographs, including evaluations from the National Toxicology Program (NTP) and the International Aloe Science Council (IASC).',
-    avatarUrl: '/assets/logo-96.webp',
-    isMedicalReviewer: true,
-  },
-  'horticulture-desk': {
-    id: 'horticulture-desk',
-    name: 'AloeDaily Horticulture & Cultivation Desk',
-    credentials: 'Arid Xerophyte Physiology & Botanical Cultivation Standards',
-    role: 'Senior Botanical Horticulture & Cultivation Desk',
-    organization: 'AloeDaily Botanical Horticulture Division',
-    alumniOf: 'University Agricultural Extension & Succulent Biology Standards',
-    bio: 'The AloeDaily Horticulture Desk specializes in xerophyte physiology, Aloe barbadensis Miller propagation, soil particle drainage kinetics, and shock-free leaf harvesting methods. Our guidelines translate university agricultural extension data and botanical literature into practical, non-destructive home cultivation and harvesting protocols.',
-    avatarUrl: '/assets/logo-96.webp',
-    isMedicalReviewer: false,
-  },
-  'formulation-desk': {
-    id: 'formulation-desk',
-    name: 'AloeDaily Ingredient & Formulation Audit Desk',
-    credentials: 'Cosmetic Chemistry Evaluation & INCI Transparency Auditing',
-    role: 'Cosmetic Ingredient & Formulation Evaluation Desk',
-    organization: 'AloeDaily Consumer Safety & Ingredient Auditing Division',
-    alumniOf: 'International Aloe Science Council (IASC) & CIR Safety Standards',
-    bio: 'The AloeDaily Formulation Audit Desk evaluates retail aloe vera products through comprehensive INCI ingredient statement auditing, IASC certification verification, and cosmetic chemistry analysis. We scrutinize commercial formulations to detect synthetic carbomers, harsh preservatives, and artificial dyes, providing consumers with 100% independent formulation transparency.',
-    avatarUrl: '/assets/logo-96.webp',
-    isMedicalReviewer: false,
-  },
+export const EDITORIAL_PUBLISHER_URL = '/author';
+export const EDITORIAL_PUBLISHER_ABSOLUTE_URL = 'https://aloedaily.com/author';
+export const EDITORIAL_PUBLISHER_ENTITY_ID = 'https://aloedaily.com/author#editorial-publisher';
+export const EDITORIAL_PUBLISHER_NAME = 'AloeDaily Editorial & Research Desk';
+export const EDITORIAL_PUBLISHER_ROLE = 'Independent Botanical & Ingredient Documentation Publisher (Non-Medical)';
+export const EDITORIAL_PUBLISHER_EMAIL = 'contact@aloedaily.com';
+export const EDITORIAL_PUBLISHER_SHORT_BIO =
+  'AloeDaily Editorial & Research Desk is an independent, non-medical botanical and cosmetic-ingredient documentation publisher. Our editors are not licensed physicians, dermatologists, or analytical chemists; we synthesize peer-reviewed PubMed/NTP literature, IASC purity standards, university horticulture extensions, and public INCI ingredient labels for general educational reference.';
+export const EDITORIAL_PUBLISHER_SCHEMA_DESCRIPTION =
+  'Independent, non-medical botanical and cosmetic-ingredient documentation publisher synthesizing peer-reviewed PubMed/NTP literature, IASC purity standards, university horticulture guides, and INCI ingredient label audits.';
+
+export const EDITORIAL_PUBLISHER_ES_BYLINE =
+  'Equipo Editorial de AloeDaily (Publicación Educativa No Médica)';
+export const EDITORIAL_PUBLISHER_ES_BIO =
+  'Equipo Editorial de AloeDaily es una publicación educativa independiente y no médica dedicada a la documentación botánica y de ingredientes cosméticos. Nuestros editores no son médicos con licencia, dermatólogos ni químicos analíticos; sintetizamos literatura revisada por pares de PubMed/NTP, estándares de pureza del IASC, guías universitarias de horticultura y declaraciones públicas INCI para referencia educativa general.';
+
+export const EDITORIAL_PUBLISHER: Author = {
+  id: 'editorial-publisher',
+  name: EDITORIAL_PUBLISHER_NAME,
+  credentials: 'Non-Medical Botanical & INCI Documentation',
+  role: EDITORIAL_PUBLISHER_ROLE,
+  organization: 'Aloe Daily',
+  alumniOf: 'PubMed/NCBI Literature, NTP Monographs, IASC Standards & University Extension Guides',
+  bio: EDITORIAL_PUBLISHER_SHORT_BIO,
+  avatarUrl: '/assets/logo-96.webp',
+  isMedicalReviewer: false,
 };
 
-// Aliases ensuring legacy author IDs resolve to authentic editorial desks
-AUTHORS['dr-elena-vance'] = AUTHORS['botanical-research-desk'];
-AUTHORS['marcus-chen'] = AUTHORS['horticulture-desk'];
-AUTHORS['sarah-jenkins'] = AUTHORS['formulation-desk'];
+// Map all editorial author IDs cleanly to the single transparent publisher entity
+export const AUTHORS: Record<string, Author> = {
+  'editorial-publisher': EDITORIAL_PUBLISHER,
+  'botanical-research-desk': EDITORIAL_PUBLISHER,
+  'horticulture-desk': EDITORIAL_PUBLISHER,
+  'formulation-desk': EDITORIAL_PUBLISHER,
+};

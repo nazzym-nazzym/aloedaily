@@ -13,15 +13,12 @@ function escapeXml(unsafe: string): string {
 }
 
 export function renderMasterSitemapXml(): string {
-  // Primary unique author desks (exclude alias keys to prevent duplicate sitemap entries)
-  const primaryDeskIds = ['botanical-research-desk', 'horticulture-desk', 'formulation-desk'];
-
   const staticUrls = [
     { loc: `${SITE_CONFIG.url}/`, changefreq: 'daily', priority: '1.0' },
     { loc: `${SITE_CONFIG.url}/es/`, changefreq: 'daily', priority: '0.95', title: 'AloeDaily en Español' },
+    { loc: `${SITE_CONFIG.url}/author`, lastmod: '2027-01-01', changefreq: 'monthly', priority: '0.85', title: 'AloeDaily Editorial & Research Desk' },
     { loc: `${SITE_CONFIG.url}/about/`, changefreq: 'monthly', priority: '0.85' },
     { loc: `${SITE_CONFIG.url}/editorial-policy/`, changefreq: 'monthly', priority: '0.85' },
-    { loc: `${SITE_CONFIG.url}/review-board/`, changefreq: 'monthly', priority: '0.85' },
     { loc: `${SITE_CONFIG.url}/contact/`, changefreq: 'monthly', priority: '0.8' },
     { loc: `${SITE_CONFIG.url}/privacy/`, changefreq: 'yearly', priority: '0.5' },
     { loc: `${SITE_CONFIG.url}/terms/`, changefreq: 'yearly', priority: '0.5' },
@@ -29,11 +26,6 @@ export function renderMasterSitemapXml(): string {
       loc: `${SITE_CONFIG.url}/${p.slug}/`,
       changefreq: 'weekly',
       priority: '0.9',
-    })),
-    ...primaryDeskIds.map((id) => ({
-      loc: `${SITE_CONFIG.url}/authors/${id}/`,
-      changefreq: 'monthly',
-      priority: '0.75',
     })),
   ];
 

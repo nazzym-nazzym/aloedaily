@@ -50,7 +50,7 @@ async function runTests() {
     const res = await worker.fetch(req, env, mockCtx);
     const body = await res.text();
     assert(res.status === 200, '/llms.txt returns 200 OK');
-    assert(body.includes('AloeDaily') && body.includes('Editorial & Research Desks'), '/llms.txt contains publisher authority data');
+    assert(body.includes('AloeDaily') && body.includes('Editorial Publisher Profile'), '/llms.txt contains publisher authority data');
   }
 
   // Test 5: Sitemap.xml & XML Well-Formedness
@@ -78,7 +78,7 @@ async function runTests() {
     const res = await worker.fetch(req, env, mockCtx);
     const body = await res.text();
     assert(res.status === 200, 'Homepage returns 200 OK');
-    assert(body.includes('AloeDaily') && body.includes('<style>'), 'Homepage renders brand & inlined styles');
+    assert(body.includes('Aloe Daily') && body.includes('Educational Aloe Juice Reference Estimator'), 'Homepage renders brand and compliant estimator label');
     assert(body.includes('application/ld+json'), 'Homepage contains schema markup');
     assert(body.includes('rel="preload" as="image" href="/assets/logo.webp"'), 'Homepage contains high-priority preload link for logo');
     assert(body.includes('width="40" height="40"'), 'Logo contains explicit width and height to prevent CLS');
@@ -123,8 +123,18 @@ async function runTests() {
     const body = await res.text();
     assert(res.status === 200, 'Article spoke returns 200 OK');
     assert(body.includes('Quick Answer & Key Finding'), 'Article contains GEO Direct Answer block');
-    assert(body.includes('AloeDaily Botanical Research Desk'), 'Article contains scientific desk credentials');
-    assert(body.includes('MedicalWebPage'), 'Article JSON-LD schema includes MedicalWebPage');
+    assert(body.includes('Compiled by <a href="/author"'), 'Article has consolidated /author top byline');
+    assert(body.includes('AloeDaily Editorial & Research Desk'), 'Article contains canonical publisher entity name');
+    assert(body.includes('Editorial Standards &amp; Publisher Profile &rarr;'), 'Article bottom bio box uses required anchor text');
+    assert(body.includes('mailto:contact@aloedaily.com'), 'Article bottom bio box links to contact@aloedaily.com');
+    assert(!body.includes('MedicalWebPage') && !body.includes('"@type": "Person"'), 'Guide JSON-LD avoids MedicalWebPage and Person schemas');
+    assert(!body.includes('Scientifically Vetted'), 'Guide removes Scientifically Vetted shield badge');
+    const jsonLdMatch = body.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+    const parsed = jsonLdMatch ? JSON.parse(jsonLdMatch[1]) : null;
+    const articleNode = parsed?.['@graph']?.find((n: any) => n['@type'] === 'Article');
+    assert(Boolean(articleNode), 'Guide emits Article JSON-LD');
+    assert(articleNode?.author?.['@type'] === 'Organization' && articleNode?.author?.['@id'] === 'https://aloedaily.com/author#editorial-publisher' && articleNode?.author?.name === 'AloeDaily Editorial & Research Desk', 'Article author references canonical Organization @id with clean name');
+    assert(articleNode?.publisher?.['@id'] === 'https://aloedaily.com/#organization', 'Article publisher references site Organization @id');
   }
 
   // Test 11: Aloin Removal Article contains Aloin Timer Tool
@@ -142,7 +152,12 @@ async function runTests() {
     const res = await worker.fetch(req, env, mockCtx);
     const body = await res.text();
     assert(res.status === 200, 'Dosage calculator article returns 200 OK');
-    assert(body.includes('Daily Aloe Vera Juice Intake Estimator'), 'Dosage calculator article embeds interactive dosage estimator');
+    assert(body.includes('Educational Aloe Juice Reference Estimator'), 'Article uses renamed Educational Aloe Juice Reference Estimator');
+    assert(!body.includes('Clinical Weight-Based Juice Dosage Calculator'), 'Old clinical calculator label removed');
+    const warnIdx = body.indexOf('not medical or clinical dosing advice');
+    const panelIdx = body.indexOf('class="tool-panel"');
+    assert(warnIdx > -1 && panelIdx > -1 && warnIdx < panelIdx, 'Prominent non-medical warning appears ABOVE estimator outputs');
+    assert(body.includes('unpurified whole-leaf aloe latex'), 'Estimator warns against ingesting unpurified whole-leaf latex/aloin');
   }
 
   // Test 13: Outbound Cloaked Affiliate Redirect
@@ -193,29 +208,33 @@ async function runTests() {
     assert(res.headers.get('Content-Security-Policy')?.includes("default-src 'self'") === true, 'Content-Security-Policy header present');
   }
 
-  // Test 17: Author Profile Pages & Authentic Desks (/authors/:id/)
+  // Test 17: Canonical /author ProfilePage & Single-Hop Legacy Redirects
   {
-    const req = new Request('https://aloedaily.com/authors/dr-elena-vance/');
+    const req = new Request('https://aloedaily.com/author');
     const res = await worker.fetch(req, env, mockCtx);
     const body = await res.text();
-    assert(res.status === 200, '/authors/dr-elena-vance/ legacy alias returns 200 OK');
-    assert(body.includes('AloeDaily Botanical Research Desk') && body.includes('ProfilePage'), 'Author profile includes desk name and ProfilePage schema');
-    assert(body.includes('PubMed, JAAD, Burns & NTP Peer-Reviewed Literature Standards'), 'Author profile renders academic literature standards');
-  }
+    assert(res.status === 200, '/author returns 200 OK directly without trailing-slash redirect');
+    assert(body.includes('<link rel="canonical" href="https://aloedaily.com/author" />'), '/author canonical URL has no trailing slash');
+    assert(!body.includes('name="robots" content="noindex'), '/author is indexable');
+    assert(body.includes('AloeDaily Editorial & Research Desk'), '/author renders clean entity name');
+    assert(body.includes('Independent Botanical & Ingredient Documentation Publisher (Non-Medical)'), '/author renders non-medical role subtitle');
+    assert(body.includes('mailto:contact@aloedaily.com'), '/author includes clickable mailto:contact@aloedaily.com');
+    assert(body.includes('As an Amazon Associate I earn from qualifying purchases.'), '/author includes Amazon Associate disclosure');
+    assert(body.includes('/skincare/') && body.includes('/hair-care/') && body.includes('/health/') && body.includes('/cultivation/') && body.includes('/audits/'), '/author links to all 5 topical hubs');
+    const jsonLdMatch = body.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+    const parsed = jsonLdMatch ? JSON.parse(jsonLdMatch[1]) : null;
+    const profileNode = parsed?.['@graph']?.find((n: any) => n['@type'] === 'ProfilePage');
+    assert(Boolean(profileNode) && profileNode.url === 'https://aloedaily.com/author', '/author emits ProfilePage JSON-LD with exact URL');
+    assert(Boolean(profileNode?.dateCreated) && Boolean(profileNode?.dateModified), '/author ProfilePage includes dateCreated and dateModified');
+    assert(profileNode?.mainEntity?.['@type'] === 'Organization' && profileNode?.mainEntity?.['@id'] === 'https://aloedaily.com/author#editorial-publisher' && profileNode?.mainEntity?.name === 'AloeDaily Editorial & Research Desk' && profileNode?.mainEntity?.email === 'mailto:contact@aloedaily.com', '/author mainEntity matches canonical Organization schema');
+    assert(profileNode?.mainEntity?.parentOrganization?.['@id'] === 'https://aloedaily.com/#organization', '/author parentOrganization links to site Organization');
+    assert(!body.includes('"@type": "Person"'), '/author JSON-LD never uses Person');
 
-  // Test 17b: Authentic Desks (/authors/horticulture-desk/ and /authors/formulation-desk/)
-  {
-    const reqHort = new Request('https://aloedaily.com/authors/horticulture-desk/');
-    const resHort = await worker.fetch(reqHort, env, mockCtx);
-    const bodyHort = await resHort.text();
-    assert(resHort.status === 200, '/authors/horticulture-desk/ returns 200 OK');
-    assert(bodyHort.includes('AloeDaily Horticulture & Cultivation Desk'), 'Horticulture desk renders proper title');
-
-    const reqForm = new Request('https://aloedaily.com/authors/formulation-desk/');
-    const resForm = await worker.fetch(reqForm, env, mockCtx);
-    const bodyForm = await resForm.text();
-    assert(resForm.status === 200, '/authors/formulation-desk/ returns 200 OK');
-    assert(bodyForm.includes('AloeDaily Ingredient & Formulation Audit Desk'), 'Formulation desk renders proper title');
+    // Trailing slash & legacy author/review-board URLs redirect in a single 301 hop to /author
+    for (const legacy of ['/author/', '/authors/dr-elena-vance/', '/authors/horticulture-desk/', '/authors/formulation-desk/', '/review-board/', '/medical-board']) {
+      const lRes = await worker.fetch(new Request(`https://aloedaily.com${legacy}`), env, mockCtx);
+      assert(lRes.status === 301 && lRes.headers.get('Location') === 'https://aloedaily.com/author', `${legacy} single-hop 301 redirects to /author`);
+    }
   }
 
   // Test 18: Privacy Policy Page (/privacy/)
@@ -242,7 +261,9 @@ async function runTests() {
     const res = await worker.fetch(req, env, mockCtx);
     const body = await res.text();
     assert(res.status === 200, '/contact/ returns 200 OK');
-    assert(body.includes('Contact AloeDaily Editorial & Research Desks'), 'Contact page renders correct heading and form');
+    assert(body.includes('Contact AloeDaily Editorial & Research Desk'), 'Contact page renders canonical publisher heading');
+    assert(!body.includes('Horticulture Division') && !body.includes('Auditing Division'), 'Contact page removes legacy multi-division roster');
+    assert(!body.includes('class="reviewer-card"'), 'Contact page does not include guide bio box');
   }
 
   // Test 21: RSS 2.0 Feed (/feed.xml)
@@ -300,14 +321,23 @@ async function runTests() {
     assert(body.includes('Primary Scientific Literature Requirement'), 'Editorial policy contains PubMed literature standards');
   }
 
-  // Test 26: Dedicated Medical & Botanical Review Board Route (/review-board/)
+  // Test 26: About Page, Trust Routes & Footer Hygiene
   {
-    const req = new Request('https://aloedaily.com/review-board/');
-    const res = await worker.fetch(req, env, mockCtx);
-    const body = await res.text();
-    assert(res.status === 200, '/review-board/ returns 200 OK');
-    assert(body.includes('Medical & Botanical Review Board'), 'Review board page renders correct heading');
-    assert(body.includes('Clinical Review Protocol for YMYL Content'), 'Review board renders YMYL clinical framework');
+    const aboutRes = await worker.fetch(new Request('https://aloedaily.com/about/'), env, mockCtx);
+    const aboutBody = await aboutRes.text();
+    assert(aboutRes.status === 200, '/about/ returns 200 OK');
+    assert(aboutBody.includes('AloeDaily Editorial & Research Desk') && aboutBody.includes('href="/author"'), '/about/ introduces single publisher entity linking to /author');
+    assert(!aboutBody.includes('Horticulture Division') && !aboutBody.includes('Auditing Division'), '/about/ removes multi-division roster');
+    assert(aboutBody.includes('"mainEntity"') && aboutBody.includes('https://aloedaily.com/#organization'), '/about/ AboutPage JSON-LD wires cleanly to #organization');
+
+    const trustRoutes = ['/author', '/about/', '/contact/', '/editorial-policy/', '/privacy/', '/terms/', '/audits/'];
+    for (const r of trustRoutes) {
+      const tr = await worker.fetch(new Request(`https://aloedaily.com${r}`), env, mockCtx);
+      const tb = await tr.text();
+      assert(tr.status === 200 && !tb.includes('content="noindex'), `Trust route ${r} returns 200 and is indexable`);
+      assert(tb.includes('href="/author"') && tb.includes('INCI Purity Index Methodology'), `Footer on ${r} links to /author and INCI Purity Index Methodology`);
+      assert(!tb.includes('href="/review-board/"') && !tb.includes('Medical &amp; Botanical Review Board') && !tb.includes('Medical & Botanical Review Board'), `Footer on ${r} drops legacy review-board link`);
+    }
   }
 
   // Test 27: Homepage Schema includes SearchAction & Organization Publishing Principles
@@ -325,7 +355,7 @@ async function runTests() {
     const res = await worker.fetch(req, env, mockCtx);
     const body = await res.text();
     assert(body.includes('"@type": "ItemList"'), 'Pillar hub schema contains ItemList for child article spokes');
-    assert(body.includes('Aloe Vera Skincare Guide: Clinical Protocols for Acne, Barrier Repair & Anti-Aging'), 'Pillar hub title uses intent-focused search queries');
+    assert(body.includes('Aloe Vera Skincare Guide | Aloe Daily'), 'Pillar hub title ends concisely with | Aloe Daily');
   }
 
   // Test 29: Dynamic Edge OpenGraph Visual Asset Cards (/assets/cards/:slug.svg)
@@ -402,7 +432,7 @@ async function runTests() {
     const body = await res.text();
     assert(res.status === 200, '/es/ returns 200 OK');
     assert(body.includes('<html lang="es"'), 'Spanish page sets html lang="es"');
-    assert(body.includes('Ciencia Botánica de la Sábila'), 'Spanish homepage renders Spanish hero headline');
+    assert(body.includes('Guías Educativas de Sábila'), 'Spanish homepage renders Spanish hero headline');
     assert(body.includes('hreflang="es" href="https://aloedaily.com/es/"'), 'Spanish homepage contains self-hreflang');
     assert(body.includes('hreflang="en" href="https://aloedaily.com/"'), 'Spanish homepage contains English hreflang');
     assert(body.includes('hreflang="x-default" href="https://aloedaily.com/"'), 'Spanish homepage contains x-default hreflang');
@@ -583,12 +613,42 @@ async function runTests() {
     assert(searchBody.includes('Site Search') && searchBody.includes('Aloin'), 'Search results render matching articles');
   }
 
-  // Test 46: Article Visual Figure & Valid Citations (No Empty Citation Lists)
+  // Test 46: Article Visual Figure, Valid Citations & Commercial Audit Compliance
   {
     const artRes = await worker.fetch(new Request('https://aloedaily.com/audits/seven-minerals-aloe-vera-gel-lab-audit-review/'), env, mockCtx);
     const artBody = await artRes.text();
     assert(artBody.includes('class="article-figure"') && artBody.includes('/assets/cards/seven-minerals-aloe-vera-gel-lab-audit-review.svg'), 'Article renders visual header figure');
     assert(artBody.includes('Primary Peer-Reviewed Sources') && artBody.includes('International Aloe Science Council'), 'Audit article resolves previously broken IASC citation key');
+    assert(artBody.includes('INCI &amp; Certification Analysis') && !artBody.includes('class="reviewer-card"'), 'Audit article uses lightweight byline without duplicate long bio box');
+    assert(artBody.includes('Formulation Purity Score') && artBody.includes('Declared Aloe Base') && artBody.includes('99.1% Organic Inner Fillet') && artBody.includes('Formulation Verdict:'), 'Audit scorecard uses compliant non-lab labels');
+    assert(!artBody.includes('Acemannan Content') && !artBody.includes('Lab Verdict:') && !artBody.includes('in our laboratory audit'), 'Audit article removes overstated lab wording');
+
+    const microRes = await worker.fetch(new Request('https://aloedaily.com/audits/best-aloe-vera-gel-for-microneedling-microcurrent-slip/'), env, mockCtx);
+    const microBody = await microRes.text();
+    assert(microRes.status === 200 && microBody.includes('CRITICAL Dermal Safety Warning') && microBody.includes('intact-skin microcurrent conductivity'), 'Microneedling audit contains dermal safety warning restricting retail gels to intact-skin microcurrent');
+    assert(!microBody.includes('2025 Audit'), 'Microneedling audit removes stale 2025 title');
+  }
+
+  // Test 48: Spanish Localization, Skipped Pages, Sitemap /author & Strict Title Standardization
+  {
+    const esRes = await worker.fetch(new Request('https://aloedaily.com/es/skincare/sabila-para-la-cara-toda-la-noche/'), env, mockCtx);
+    const esBody = await esRes.text();
+    assert(esBody.includes('Compilado por <a href="/author"') && esBody.includes('Equipo Editorial de AloeDaily (Publicación Educativa No Médica)'), 'Spanish article renders localized publisher byline linking to /author');
+
+    for (const skipped of ['/', '/skincare/', '/hair-care/', '/health/', '/cultivation/', '/audits/', '/privacy/', '/terms/']) {
+      const sr = await worker.fetch(new Request(`https://aloedaily.com${skipped}`), env, mockCtx);
+      const sb = await sr.text();
+      const mainMatch = sb.match(/<main id="main-content">([\s\S]*?)<\/main>/);
+      const mainHtml = mainMatch ? mainMatch[1] : sb;
+      assert(!mainHtml.includes('Compiled by <a href="/author"') && !mainHtml.includes('class="reviewer-card"'), `Skipped page ${skipped} omits guide author byline and bio box in main content`);
+      const tMatch = sb.match(/<title>(.*?)<\/title>/);
+      assert(Boolean(tMatch) && tMatch![1].endsWith('| Aloe Daily'), `Page ${skipped} <title> ends with | Aloe Daily`);
+    }
+
+    const smRes = await worker.fetch(new Request('https://aloedaily.com/sitemap.xml'), env, mockCtx);
+    const smBody = await smRes.text();
+    assert(smBody.includes('<loc>https://aloedaily.com/author</loc>'), 'Sitemap includes canonical https://aloedaily.com/author');
+    assert(!smBody.includes('/authors/') && !smBody.includes('/review-board/'), 'Sitemap excludes legacy /authors/ and /review-board/ URLs');
   }
 
   // Test 47: Article SVG Card Renders Valid XML Without Undefined HTML Entities

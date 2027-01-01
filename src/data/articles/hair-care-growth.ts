@@ -68,7 +68,7 @@ export const HAIR_CARE_GROWTH_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Trichology Review',
+    badge: 'Hair Science',
     directAnswer: 'Aloe vera cannot completely stop systemic genetic hair loss like pharmaceutical finasteride, but it contains beta-sitosterol—a plant phytosterol demonstrated to inhibit 5-alpha-reductase (the enzyme converting testosterone into follicle-miniaturizing DHT). Applied topically, aloe vera delivers localized phytosterols, suppresses perifollicular micro-inflammation, and optimizes the follicular environment.',
     tableOfContents: [
       { id: 'dht-and-follicle-miniaturization', title: 'The Biology of DHT & Follicular Miniaturization', level: 2 },
@@ -123,7 +123,7 @@ export const HAIR_CARE_GROWTH_ARTICLES: Article[] = [
     readTimeMinutes: 6,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Trichology Review',
+    badge: 'Hair Science',
     directAnswer: 'Yes, pure aloe vera is one of the safest and most effective botanical topicals for postpartum hair shedding (postpartum telogen effluvium). While dropping estrogen levels after childbirth inevitably trigger dormant hair shedding, aloe vera provides 100% drug-free, breastfeeding-safe scalp hydration, reduces shedding-associated scalp tenderness, and strengthens the anchoring sheath around newly emerging anagen hairs.',
     tableOfContents: [
       { id: 'postpartum-shedding-biology', title: 'The Hormonal Biology of Postpartum Telogen Effluvium', level: 2 },
@@ -178,7 +178,7 @@ export const HAIR_CARE_GROWTH_ARTICLES: Article[] = [
     readTimeMinutes: 6,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Botanical Guide',
     directAnswer: 'Yes, performing a daily 4-minute scalp massage with pure aloe vera gel significantly increases subcutaneous blood flow to the hair dermal papilla. Standardized scalp massage mechanically stretches dermal papilla cells, upregulating cycle-related genes (like NOGGIN and BMP4). Using aloe vera provides low-friction slip that prevents hair fiber traction while delivering cooling hydration to the scalp epidermis.',
     tableOfContents: [
       { id: 'mechanical-transduction-science', title: 'The Mechanical Transduction Science of Scalp Massage', level: 2 },
@@ -279,7 +279,7 @@ export const HAIR_CARE_GROWTH_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Review',
+    badge: 'Research Summary',
     directAnswer: 'Alopecia areata is an autoimmune condition where cytotoxic T-lymphocytes attack hair follicle bulbs, causing sudden, circular bald patches. While aloe vera cannot cure autoimmune dysregulation or replace first-line medical treatments (such as intralesional triamcinolone steroid injections or JAK inhibitors), its natural acemannan polysaccharides modulate localized inflammation and soothe burning scalp sensations without side effects.',
     tableOfContents: [
       { id: 'autoimmune-follicular-attack', title: 'The Autoimmune Collapse of Follicle Immune Privilege', level: 2 },

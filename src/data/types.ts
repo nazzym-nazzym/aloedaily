@@ -40,6 +40,7 @@ export interface PurityScorecard {
   productName: string;
   overallScore: number; // 0-100
   acemannanPercentage: number;
+  declaredBaseLabel?: string;
   preservativeSafety: 'Clean' | 'Moderate Concern' | 'Synthetic/Harsh';
   processingMethod: 'Cold-Pressed Inner Fillet' | 'Spray-Dried Reconstituted Powder' | 'Heat-Treated Whole Leaf';
   iascCertified: boolean;

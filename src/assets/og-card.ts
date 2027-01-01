@@ -1,6 +1,6 @@
 import { Article, PillarId } from '../data/types';
 import { PILLARS } from '../data/pillars';
-import { AUTHORS } from '../data/authors';
+import { EDITORIAL_PUBLISHER_NAME } from '../data/authors';
 import { SITE_CONFIG } from '../config/site';
 
 function escapeXml(unsafe: string): string {
@@ -40,8 +40,7 @@ const PILLAR_GRADIENTS: Record<PillarId, { start: string; mid: string; end: stri
 export function generateOpenGraphSvg(article: Article): string {
   const pillar = PILLARS[article.pillar];
   const colors = PILLAR_GRADIENTS[article.pillar] || PILLAR_GRADIENTS.skincare;
-  const author = AUTHORS[article.authorId];
-  const deskName = author ? author.name : 'AloeDaily Botanical Research Desk';
+  const deskName = EDITORIAL_PUBLISHER_NAME;
 
   const titleLines = wrapText(article.title, 36);
   const titleTspans = titleLines
@@ -91,7 +90,7 @@ export function generateOpenGraphSvg(article: Article): string {
     
     <!-- Brand Title -->
     <text x="60" y="26" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="800" fill="#ffffff" letter-spacing="0.02em">AloeDaily</text>
-    <text x="60" y="44" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="${colors.accent}" letter-spacing="0.08em">BOTANICAL SCIENCE &amp; PROTOCOLS</text>
+    <text x="60" y="44" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="${colors.accent}" letter-spacing="0.08em">BOTANICAL &amp; INCI DOCUMENTATION</text>
 
     <!-- Pillar Pill Badge -->
     <rect x="740" y="6" width="300" height="34" rx="17" fill="rgba(255,255,255,0.12)" stroke="${colors.accent}" stroke-width="1.5" />
@@ -112,17 +111,17 @@ export function generateOpenGraphSvg(article: Article): string {
     <!-- Top divider line -->
     <line x1="0" y1="-25" x2="1040" y2="-25" stroke="rgba(255,255,255,0.15)" stroke-width="1" />
 
-    <!-- Left: Author / Desk Credential -->
+    <!-- Left: Publisher Attribution -->
     <text x="0" y="10" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#ffffff">
-      🛡️ Vetted by ${escapeXml(deskName)}
+      Compiled by ${escapeXml(deskName)}
     </text>
     <text x="0" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="500" fill="rgba(255,255,255,0.7)">
-      Peer-Reviewed Clinical Literature &#8226; PubMed Verified Evidence
+      PubMed/NTP Literature &#8226; IASC &amp; INCI Reference (Non-Medical)
     </text>
 
     <!-- Right: Read Time & Domain -->
     <text x="1040" y="10" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="${colors.accent}" text-anchor="end">
-      ${article.readTimeMinutes} MIN CLINICAL PROTOCOL
+      ${article.readTimeMinutes} MIN BOTANICAL GUIDE
     </text>
     <text x="1040" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="rgba(255,255,255,0.8)" text-anchor="end">
       ${SITE_CONFIG.domain}

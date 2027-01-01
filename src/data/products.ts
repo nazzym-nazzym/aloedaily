@@ -6,16 +6,17 @@ export const TESTED_PRODUCTS: Record<string, PurityScorecard> = {
     productName: 'Organic Aloe Vera Gel (Inner Leaf Fillet Formulation)',
     overallScore: 96,
     acemannanPercentage: 99.1,
+    declaredBaseLabel: '99.1% Organic Inner Fillet',
     preservativeSafety: 'Clean',
     processingMethod: 'Cold-Pressed Inner Fillet',
     iascCertified: true,
-    verdict: 'Top formulation transparency benchmark. Declared 99.1% pure inner-fillet aloe stabilized with food-grade citric acid and potassium sorbate. Free from synthetic carbomers, acrylates, triethanolamine, and artificial colorants.',
+    verdict: 'Top formulation transparency benchmark based on INCI and certification desk audit. Declared 99.1% organic inner-fillet aloe stabilized with food-grade citric acid and potassium sorbate. Free from synthetic carbomers, acrylates, triethanolamine, and artificial colorants.',
     affiliateUrl: '/out/seven-minerals-aloe-gel',
     pros: [
-      'Cold-pressed inner fillet base preserves bioactive polysaccharides',
-      'Food-grade clean preservation (citric acid, potassium sorbate, ascorbic acid)',
-      'Verified International Aloe Science Council (IASC) facility standards',
-      'Non-sticky water-light skin absorption without synthetic polymer film'
+      'Declared cold-pressed inner fillet base supports intact polysaccharide sourcing',
+      'Food-grade preservation system (citric acid, potassium sorbate, ascorbic acid)',
+      'Listed International Aloe Science Council (IASC) facility standards',
+      'Non-sticky water-light skin feel without synthetic polymer film'
     ],
     cons: [
       'Refrigeration recommended after opening due to gentle food-grade preservatives',
@@ -27,15 +28,16 @@ export const TESTED_PRODUCTS: Record<string, PurityScorecard> = {
     productName: 'USDA Organic Aloe Vera Gel',
     overallScore: 91,
     acemannanPercentage: 98.4,
+    declaredBaseLabel: '98.4% Organic Inner Fillet',
     preservativeSafety: 'Clean',
     processingMethod: 'Cold-Pressed Inner Fillet',
     iascCertified: true,
-    verdict: 'High-quality clean formulation. USDA Organic certified raw material with a minimal addition of natural food-grade xanthan gum to provide smooth topical glide for facial application.',
+    verdict: 'High-quality clean formulation based on INCI and certification desk audit. USDA Organic raw material with a minimal addition of natural food-grade xanthan gum to provide smooth topical glide for intact-skin application.',
     affiliateUrl: '/out/sky-organics-aloe-gel',
     pros: [
-      'Certified USDA Organic aloe barbadensis leaf juice base',
-      'Natural food-grade xanthan gum provides optimal glide for facial massage',
-      'Fragrance-free, dye-free formulation with clean safety profile'
+      'Declared USDA Organic aloe barbadensis leaf juice base',
+      'Natural food-grade xanthan gum provides smooth glide for facial massage',
+      'Fragrance-free, dye-free INCI profile with clean preservation'
     ],
     cons: [
       'Subtle natural botanical aroma that dissipates quickly upon drying'
@@ -46,10 +48,11 @@ export const TESTED_PRODUCTS: Record<string, PurityScorecard> = {
     productName: 'After-Sun Synthetic Gel (Formulation Benchmark)',
     overallScore: 42,
     acemannanPercentage: 24.3,
+    declaredBaseLabel: 'Reconstituted Powder / Water Base',
     preservativeSafety: 'Synthetic/Harsh',
     processingMethod: 'Spray-Dried Reconstituted Powder',
     iascCertified: false,
-    verdict: 'Fails botanical formulation transparency standards. Primary base is water reconstituted with spray-dried powder, heavy denatured alcohol (causing initial artificial cooling but subsequent barrier dehydration), synthetic carbomer thickeners, triethanolamine, and artificial colorants (FD&C Blue #1, Yellow #5).',
+    verdict: 'Scores low on botanical formulation transparency. Typically built on water with spray-dried powder, denatured alcohol (causing initial artificial cooling followed by surface dehydration), synthetic carbomer thickeners, triethanolamine, and artificial colorants (FD&C Blue #1, Yellow #5).',
     affiliateUrl: '#',
     pros: [
       'Inexpensive drugstore retail price',
@@ -58,7 +61,7 @@ export const TESTED_PRODUCTS: Record<string, PurityScorecard> = {
     cons: [
       'High denatured alcohol content strips natural epidermal lipid barrier',
       'Synthetic petrochemical dyes (FD&C Blue #1, Yellow #5) carry contact dermatitis risk',
-      'Contains carbomers and triethanolamine to create synthetic gel bounce without active aloe solids'
+      'Contains carbomers and triethanolamine to create synthetic gel bounce without inner-fillet base transparency'
     ]
   }
 };

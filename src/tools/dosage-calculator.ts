@@ -3,15 +3,19 @@ export function renderDosageCalculatorScript(): string {
     <div class="tool-card">
       <div class="tool-header">
         <div>
-          <span class="tool-badge">Educational Botanical Tool</span>
-          <h3>Daily Aloe Vera Juice Intake Estimator</h3>
+          <span class="tool-badge">Educational Reference Tool</span>
+          <h3>Educational Aloe Juice Reference Estimator</h3>
         </div>
         <div style="font-size: 2rem;" aria-hidden="true">🧮</div>
       </div>
 
       <p class="tool-subtitle">
-        Estimate standard adult daily volumetric intake (fluid ounces &amp; milliliters) of certified decolorized aloe vera juice based on body weight and personal dietary goals. This tool does not provide medical diagnoses or prescriptions.
+        View general adult reference ranges (fluid ounces &amp; milliliters) compiled from published manufacturer and IASC guidelines for decolorized inner-fillet aloe vera juice.
       </p>
+
+      <div class="tool-notice" style="margin-bottom: 1.25rem;" role="note">
+        <strong style="color: #fde68a;">Important Non-Medical Warning:</strong> This estimator is a general educational reference based on published manufacturer and IASC guidelines&mdash;<strong>not medical or clinical dosing advice</strong>. Never ingest unpurified whole-leaf aloe latex or yellow aloin sap, which can cause severe abdominal cramping, diarrhea, and electrolyte depletion. Choose only certified decolorized products verified under 10 ppm aloin, and consult a qualified healthcare professional if pregnant, nursing, taking medications, or managing health conditions.
+      </div>
 
       <div class="tool-grid-2">
         <div>

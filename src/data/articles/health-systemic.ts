@@ -13,7 +13,7 @@ export const HEALTH_SYSTEMIC_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Review',
+    badge: 'Research Summary',
     directAnswer: 'Yes, oral aloe vera gel demonstrates statistically significant anti-hyperglycemic properties in clinical endocrinology research. In a double-blind, randomized controlled trial (Huseini et al., 2012), taking 300 mg of aloe vera leaf gel extract twice daily for 2 months significantly reduced fasting blood glucose and HbA1c levels in type 2 diabetic patients without adverse hepatic or renal effects.',
     tableOfContents: [
       { id: 'endocrinology-clinical-trials', title: 'The Landmark Double-Blind Clinical Trials', level: 2 },
@@ -67,7 +67,7 @@ export const HEALTH_SYSTEMIC_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Cardiology Review',
+    badge: 'Research Summary',
     directAnswer: 'Yes, oral aloe vera gel significantly improves serum lipid profiles in human clinical trials. In randomized double-blind studies (Huseini et al., 2012), daily consumption of standardized aloe vera gel produced statistically significant reductions in total cholesterol (-15.5%), bad LDL cholesterol (-18.2%), and serum triglycerides (-25.1%) while helping maintain protective HDL levels through plant phytosterol absorption.',
     tableOfContents: [
       { id: 'cardiovascular-lipid-trials', title: 'The Double-Blind Lipid Panel Clinical Trials', level: 2 },
@@ -121,7 +121,7 @@ export const HEALTH_SYSTEMIC_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Oral Medicine Review',
+    badge: 'Research Summary',
     directAnswer: 'Yes, pure aloe vera is clinically proven to improve oral submucous fibrosis (OSF)—a chronic premalignant oral condition causing progressive rigidity of oral tissues and restricted mouth opening. In a systematic review and meta-analysis (Sudha et al., 2016), topical aloe vera significantly increased inter-incisal mouth opening distance and reduced burning sensation severity comparably to prescription hydrocortisone injections.',
     tableOfContents: [
       { id: 'osf-etiology-and-pre-malignancy', title: 'The Etiology of Oral Submucous Fibrosis (Areca Nut)', level: 2 },
@@ -175,7 +175,7 @@ export const HEALTH_SYSTEMIC_ARTICLES: Article[] = [
     readTimeMinutes: 6,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Botanical Guide',
     directAnswer: 'Yes, pure aloe vera is one of the most effective, clinically proven treatments for aphthous stomatitis (canker sores). In a double-blind randomized clinical trial (Bhalang et al., 2013), an acemannan oral patch extracted from aloe vera significantly reduced ulcer size and alleviated ulcer pain faster than placebo patches. Aloe forms a bioadhesive barrier that shields exposed oral nerve endings from salivary enzymes and acidic foods.',
     tableOfContents: [
       { id: 'canker-sore-etiology', title: 'The Painful Pathology of Recurrent Aphthous Stomatitis', level: 2 },
@@ -229,7 +229,7 @@ export const HEALTH_SYSTEMIC_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Dental Medicine Review',
+    badge: 'Research Summary',
     directAnswer: 'Yes, pure aloe vera mouthwash is clinically proven to reduce dental plaque and gingival inflammation just as effectively as the prescription gold standard, 0.2% chlorhexidine. In randomized clinical dental trials (Virdi et al., 2012), 100% pure aloe vera mouth rinse produced statistically equivalent reductions in plaque index and gingival bleeding scores, with zero tooth staining, taste alterations, or tongue irritation.',
     tableOfContents: [
       { id: 'chlorhexidine-side-effects', title: 'The Chlorhexidine Problem: Brown Tooth Staining & Taste Loss', level: 2 },
@@ -283,7 +283,7 @@ export const HEALTH_SYSTEMIC_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Review',
+    badge: 'Research Summary',
     directAnswer: 'Yes, clinical and pharmacological research indicates that oral aloe vera gel downregulates systemic markers of chronic low-grade inflammation. In clinical trials evaluating metabolic and inflammatory disease cohorts, standardized aloe vera supplementation significantly decreased high-sensitivity C-Reactive Protein (hs-CRP), interleukin-6 (IL-6), and tumor necrosis factor-alpha (TNF-alpha) while upregulating endogenous antioxidant enzymes (SOD and glutathione).',
     tableOfContents: [
       { id: 'systemic-inflammation-pathology', title: 'The Dangers of Chronic Low-Grade Systemic Inflammation', level: 2 },
@@ -337,7 +337,7 @@ export const HEALTH_SYSTEMIC_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Immunology Review',
+    badge: 'Research Summary',
     directAnswer: 'Yes, pure aloe vera is a proven biological response modifier (BRM) that modulates and strengthens the human immune system. Acemannan (the primary bioactive polysaccharide in aloe) binds directly to mannose receptors on circulating macrophages and natural killer (NK) cells. This binding stimulates phagocytosis, promotes nitric oxide release, and optimizes cytokine production to fight infections without overstimulating autoimmunity.',
     tableOfContents: [
       { id: 'biological-response-modifier-science', title: 'What is a Biological Response Modifier (BRM)?', level: 2 },

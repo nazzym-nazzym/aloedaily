@@ -13,7 +13,7 @@ export const HEALTH_SAFETY_ARTICLES: Article[] = [
     readTimeMinutes: 8,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
-    badge: 'Clinical Review / Safety',
+    badge: 'Safety Summary',
     directAnswer: 'The difference between decolorized and non-decolorized whole-leaf aloe vera juice is a matter of safety and toxicology. Non-decolorized whole-leaf juice processes the entire leaf (rind, yellow sap, and gel), resulting in high concentrations of toxic aloin anthraquinones linked to intestinal tumors in NTP studies. Decolorized aloe undergoes activated carbon filtration, removing over 99.9% of aloin (<10 ppm).',
     tableOfContents: [
       { id: 'processing-methods', title: 'Whole-Leaf Maceration vs. Activated Carbon Decolorization', level: 2 },
@@ -122,7 +122,7 @@ export const HEALTH_SAFETY_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Review / Safety',
+    badge: 'Safety Summary',
     directAnswer: 'While certified decolorized aloe vera juice is generally safe at doses of 30–60 ml daily, unpurified or excessive consumption causes significant clinical side effects: severe abdominal cramping, watery diarrhea, dangerous potassium depletion (hypokalemia), hypoglycemic drops in diabetics, kidney strain, and uterine contractions in pregnancy. Always use purified inner-fillet juice and follow standard dosing limits.',
     tableOfContents: [
       { id: 'six-critical-side-effects', title: 'The 6 Primary Adverse Effects of Aloe Ingestion', level: 2 },
@@ -233,7 +233,7 @@ export const HEALTH_SAFETY_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Hepatology Review',
+    badge: 'Safety Summary',
     directAnswer: 'Pure decolorized inner-fillet aloe vera juice does not cause liver damage and delivers antioxidant phytosterols that support healthy lipid metabolism. However, "liver detox" claims made by commercial cleanses are scientifically baseless—the liver detoxifies itself. Furthermore, rare case reports in medical journals link unstandardized, high-dose whole-leaf aloe herbal supplements to acute toxic hepatitis (elevated ALT/AST enzymes).',
     tableOfContents: [
       { id: 'the-liver-detox-myth', title: 'The Commercial "Liver Detox" Myth Debunked', level: 2 },
@@ -287,7 +287,7 @@ export const HEALTH_SAFETY_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Safety / YMYL',
+    badge: 'Safety Guide',
     directAnswer: 'Oral consumption of aloe vera juice is STRICTLY CONTRAINDICATED during pregnancy. Unrefined aloe latex contains anthraquinones that stimulate reflex uterine smooth muscle contractions, posing serious risks of spontaneous abortion (miscarriage) or premature labor. While topical aloe vera is 100% safe for pregnancy stretch marks and sunburn, oral consumption must be completely avoided until after weaning.',
     tableOfContents: [
       { id: 'pregnancy-uterine-stimulation-risk', title: 'Uterine Smooth Muscle Stimulation & Teratogenicity Risks', level: 2 },
@@ -355,7 +355,7 @@ export const HEALTH_SAFETY_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Review / Safety',
+    badge: 'Safety Summary',
     directAnswer: 'Yes, oral aloe vera juice has clinically significant drug interactions with several major prescription drug classes. Most critically: oral aloe amplifies potassium loss when taken with loop or thiazide diuretics (Lasix, HCTZ), dangerously increases digoxin toxicity risks, heightens hypoglycemia when paired with diabetes medications (metformin, insulin), and can increase bleeding risks when combined with anticoagulants.',
     tableOfContents: [
       { id: 'pharmacology-of-botanical-interactions', title: 'Pharmacokinetics of Aloe-Drug Interactions', level: 2 },

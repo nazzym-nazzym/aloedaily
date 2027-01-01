@@ -40,9 +40,11 @@ export function renderBaseLayout(options: BaseLayoutOptions): string {
     adsenseClient = SITE_CONFIG.adsensePublisherId,
   } = options;
 
-  const displayTitle = title.toLowerCase().includes(SITE_CONFIG.name.toLowerCase())
-    ? title
-    : `${title} | ${SITE_CONFIG.name}`;
+  const normalizedTitle = title
+    .replace(/\s*[-–—]\s*Aloe\s*Daily\s*$/i, '')
+    .replace(/\s*\|\s*Aloe\s*Daily\s*$/i, '')
+    .trim();
+  const displayTitle = `${normalizedTitle} | ${SITE_CONFIG.name}`;
 
   const hreflangTags = hreflangs && hreflangs.length > 0
     ? hreflangs.map(h => `<link rel="alternate" hreflang="${h.lang}" href="${h.url}" />`).join('\n  ')

@@ -13,7 +13,7 @@ export const SKINCARE_SUN_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Skincare Guide',
     directAnswer: 'Applying pure aloe vera gel accelerates superficial first-degree sunburn recovery from an average of 7–8 days down to 3–5 days. In systematic reviews (Maenthaisong et al., 2007), aloe vera reduced burn wound healing time by nearly 9 days compared to standard vaseline gauze by stimulating fibroblast proliferation, halting pain-inducing prostaglandins, and keeping damaged epidermis hydrated.',
     tableOfContents: [
       { id: 'sunburn-pathophysiology', title: 'The Pathophysiology of UV-Induced Erythema', level: 2 },
@@ -71,7 +71,7 @@ export const SKINCARE_SUN_ARTICLES: Article[] = [
     readTimeMinutes: 6,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Skincare Guide',
     directAnswer: 'When sunburned skin begins to peel (post-erythema desquamation), you must never pull, peel, or scrub off the shedding sheets of skin. Forcing dead skin off prematurely exposes raw, immature epidermis to infection, hyperpigmentation, and scarring. Instead, apply generous layers of pure aloe vera gel 4 times daily to hydrate the dead cells, soften edges, and allow natural shedding.',
     tableOfContents: [
       { id: 'why-skin-peels', title: 'Why Sunburned Skin Peels (Apoptosis Science)', level: 2 },
@@ -121,7 +121,7 @@ export const SKINCARE_SUN_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Review',
+    badge: 'Research Summary',
     directAnswer: 'For general sunburns covering large body surfaces, pure aloe vera gel is clinically superior and safer than hydrocortisone cream. Hydrocortisone is a topical corticosteroid that suppresses immune response and can cause systemic absorption, skin atrophy, and rebound erythema when spread over large body areas. Aloe vera delivers comparable anti-inflammatory relief via bradykinase without steroid risks.',
     tableOfContents: [
       { id: 'pharmacology-comparison', title: 'Topical Steroid Pharmacology vs. Botanical Polysaccharides', level: 2 },
@@ -191,7 +191,7 @@ export const SKINCARE_SUN_ARTICLES: Article[] = [
     readTimeMinutes: 7,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Skincare Guide',
     directAnswer: 'Pure aloe vera gel is highly effective for minor first-degree thermal burns (such as hot pan or curling iron touches), but it must NEVER be applied immediately to a fresh burn. First-line medical protocol requires running cool tap water over the burn for a full 10 to 20 minutes to dissipate trapped heat from deeper tissue. Only after the skin has fully cooled should pure aloe vera be applied to accelerate re-epithelialization.',
     tableOfContents: [
       { id: 'first-degree-vs-second-degree', title: 'Assessing Burn Depth: First-Degree vs. Blistering Burns', level: 2 },
@@ -240,7 +240,7 @@ export const SKINCARE_SUN_ARTICLES: Article[] = [
     pillar: 'skincare',
     title: 'Aloe Vera for Windburn & Winter Chapping: Soothing Dry, Raw Cold-Weather Skin',
     metaTitle: 'Aloe Vera for Windburn & Winter Chapping | Cold Weather Skin Guide',
-    metaDescription: 'Combat stinging windburn, raw cheeks, and winter chapping with pure aloe vera gel and squalane. The dermatologist cold-weather barrier recovery guide.',
+    metaDescription: 'Combat stinging windburn, raw cheeks, and winter chapping with pure aloe vera gel and squalane. A cold-weather barrier hydration guide.',
     publishedAt: '2025-02-23',
     updatedAt: '2025-02-22',
     readTimeMinutes: 6,
@@ -288,7 +288,7 @@ export const SKINCARE_SUN_ARTICLES: Article[] = [
   {
     slug: 'aloe-vera-radiation-dermatitis-relief',
     pillar: 'skincare',
-    title: 'Aloe Vera for Radiation Dermatitis: Oncology Research & Clinical Protocols',
+    title: 'Aloe Vera for Radiation Dermatitis: Published Oncology Research Summary',
     metaTitle: 'Aloe Vera for Radiation Dermatitis | Oncology Dermatology Review',
     metaDescription: 'Explore the oncology research on pure aloe vera for radiation-induced skin reactions. Application timing, safety rules, and clinical trial evidence.',
     publishedAt: '2025-02-24',
@@ -296,7 +296,7 @@ export const SKINCARE_SUN_ARTICLES: Article[] = [
     readTimeMinutes: 8,
     authorId: 'botanical-research-desk',
     reviewedById: 'formulation-desk',
-    badge: 'Clinical Review',
+    badge: 'Research Summary',
     directAnswer: 'Radiation dermatitis (erythema, desquamation, and skin pain resulting from radiotherapy) affects up to 95% of cancer patients undergoing radiation treatment. Clinical trials show pure aloe vera gel provides substantial symptomatic cooling, reduces burning sensations, and supports skin elasticity. However, aloe vera must never be applied within 2 to 4 hours immediately prior to a radiation session to prevent bolus effects.',
     tableOfContents: [
       { id: 'radiation-skin-damage', title: 'Mechanism of Radiation-Induced Skin Injury', level: 2 },
@@ -463,7 +463,7 @@ export const SKINCARE_SUN_ARTICLES: Article[] = [
     readTimeMinutes: 6,
     authorId: 'formulation-desk',
     reviewedById: 'botanical-research-desk',
-    badge: 'Clinical Protocol',
+    badge: 'Skincare Guide',
     directAnswer: 'Yes, pure aloe vera gel is one of the most effective post-shave treatments for razor burn (pseudofolliculitis barbae) and micro-nicks. While traditional alcohol-based aftershaves dehydrate cuticles and induce painful stinging, aloe vera delivers natural salicylic acid and lupeol to soothe inflamed follicular openings, inhibit bacterial entry, and stop post-shave itching.',
     tableOfContents: [
       { id: 'razor-burn-pathology', title: 'How Shaving Blades Damage the Stratum Corneum', level: 2 },

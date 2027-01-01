@@ -135,12 +135,12 @@ export function renderHomePage(searchQuery?: string): string {
     <!-- Hero Section -->
     <section style="background: linear-gradient(180deg, #ecfdf5 0%, #fafaf9 100%); padding: 4.5rem 0 3rem; border-bottom: 1px solid #e7e5e4;">
       <div class="container" style="text-align: center; max-width: 880px;">
-        <span class="badge-pill" style="margin-bottom: 1rem;">Evidence-Based Botanical Dermatology &amp; Horticulture</span>
+        <span class="badge-pill" style="margin-bottom: 1rem;">Botanical &amp; Ingredient Documentation (Non-Medical)</span>
         <h1 style="font-size: clamp(2.2rem, 5vw, 3.5rem); color: #064e3b; font-weight: 800; letter-spacing: -0.025em; line-height: 1.15; margin-bottom: 1.25rem;">
-          The Definitive Daily Authority on Pure Aloe Vera &amp; Botanical Science
+          Pure Aloe Vera Guides, Plant Care &amp; INCI Ingredient Audits
         </h1>
         <p style="font-size: 1.2rem; color: #44403c; line-height: 1.6; margin-bottom: 2rem;">
-          Cut through the noise of drugstore greenwashing and viral internet myths. We synthesize peer-reviewed clinical dermatology, pharmacological toxicology, and practical horticulture to show you how to safely use, harvest, and audit pure <em>Aloe barbadensis Miller</em>.
+          Cut through drugstore greenwashing and internet myths. We synthesize peer-reviewed PubMed/NTP literature, IASC standards, and university horticulture guides to explain how to safely handle, grow, and audit <em>Aloe barbadensis Miller</em>.
         </p>
         <div style="display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap;">
           <a href="/skincare/" style="background: #064e3b; color: #fff; padding: 0.85rem 1.75rem; border-radius: 9999px; font-weight: 700; text-decoration: none; box-shadow: 0 4px 14px rgba(6,78,59,0.25);">
@@ -191,14 +191,14 @@ export function renderHomePage(searchQuery?: string): string {
             <span style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: #6ee7b7; letter-spacing: 0.05em;">Interactive Utilities</span>
             <h2 style="color: #fff; font-size: 2.2rem; margin: 0.5rem 0 1rem;">Zero-Origin Botanical Tools</h2>
             <p style="color: #d1fae5; font-size: 1.05rem; line-height: 1.6; margin-bottom: 1.5rem;">
-              We build specialized, zero-dependency interactive tools to help you safely drain bitter aloin from fresh leaves, compute exact weight-based daily juice limits, and diagnose mushy houseplant roots in seconds.
+              We build lightweight, zero-dependency interactive tools to help you drain bitter aloin from fresh leaves, view general educational juice intake references, and diagnose mushy houseplant roots.
             </p>
             <div style="display: flex; flex-direction: column; gap: 0.85rem;">
               <a href="/health/how-to-remove-aloin-from-aloe-leaf/" style="color: #a7f3d0; font-weight: 600; display: flex; align-items: center; gap: 0.5rem;">
                 <span>⏳</span> <span>20-Minute Aloin Flush Countdown Timer &rarr;</span>
               </a>
               <a href="/health/aloe-vera-juice-dosage-calculator/" style="color: #a7f3d0; font-weight: 600; display: flex; align-items: center; gap: 0.5rem;">
-                <span>🧮</span> <span>Clinical Weight-Based Juice Dosage Calculator &rarr;</span>
+                <span>🧮</span> <span>Educational Aloe Juice Reference Estimator &rarr;</span>
               </a>
               <a href="/cultivation/fix-soft-mushy-aloe-leaves/" style="color: #a7f3d0; font-weight: 600; display: flex; align-items: center; gap: 0.5rem;">
                 <span>🌱</span> <span>Plant Root Rot Diagnostic &amp; Cinnamon Protocol &rarr;</span>
@@ -224,8 +224,8 @@ export function renderHomePage(searchQuery?: string): string {
       <div class="container">
         <div style="display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 2.5rem;">
           <div>
-            <span style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: #059669; letter-spacing: 0.05em;">Clinical Protocols</span>
-            <h2 style="font-size: 2.2rem; color: #064e3b; margin-top: 0.25rem;">Latest Evidence-Based Guides</h2>
+            <span style="font-size: 0.8rem; font-weight: 700; text-transform: uppercase; color: #059669; letter-spacing: 0.05em;">Botanical Guides</span>
+            <h2 style="font-size: 2.2rem; color: #064e3b; margin-top: 0.25rem;">Latest Literature-Referenced Guides</h2>
           </div>
         </div>
         <div class="grid-cols-3">
